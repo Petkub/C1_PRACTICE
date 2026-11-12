@@ -1,5 +1,6 @@
 POSN Practice Judge - changes
 
+3.4  New sets come with empty 1.cpp, 2.cpp, ... (your existing files are never changed); judging an empty file says so.
 3.3  A big test left over from an older version of a problem is rebuilt, so it is never judged with old data.
 3.2  Topic PDFs: the cover of Topics 12 and 13 fits on one page again, and sample boxes with long lines are
      printed full width so a line is never wrapped into what looks like two input lines.
