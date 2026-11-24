@@ -1,7 +1,8 @@
 # C1_PRACTICE: POSN Camp 1 Topic Practice Judge
 
 A terminal judge that students run on their own machines to practice for the POSN Computer Olympiad Camp 1,
-organised by topic: 13 topics x 20 problems (easy to hard), folders `Topic_K`. In the judge, the data files and
+organised by topic: 13 topics x 20 problems (easy to hard). Since 4.0 the student package has one folder per
+problem, like C2_PRACTICE: `03_Primes_and_Divisors/05/03-05.cpp` + `05_<EnglishTitle>.pdf` (names in `tools/layout.py`). In the judge, the data files and
 options keep the C1_MOCK names (`sets.json`, `--set K`): a "set" here is a topic.
 Sibling repos `C1_MOCK` (Camp 1 mock exams) and `C2_MOCK` (Camp 2) share the same judge; fix shared bugs in all three.
 
@@ -18,8 +19,9 @@ and it updates itself from this GitHub repo so bugs can be fixed without re-send
    Use `os.name == "nt"` guards like `judge.py` does. Never assume `/tmp`, `fork`, `resource`, or bash.
 3. **Never touch student code.** The updater writes only files listed in `manifest.json`: inside `Judge/`,
    plus the managed package files students do not edit (PDFs, Makefile, judge.bat, READMEs, `.vscode/`) and
-   missing `Topic_K/N.cpp` templates. It must never read, move, delete or overwrite an existing `Topic_*/*.cpp`
-   or `progress.json`.
+   missing code files `<topic>/<NN>/<KK>-<NN>.cpp`. It never overwrites or deletes a student's `.cpp` or
+   `progress.json`; the only thing it does with a written `.cpp` is move it once to follow its problem
+   (`moves`, by English title; a replaced problem's file to `<topic>/old/`; the 4.0 move from `Topic_K/N.cpp`).
 4. **Never delete files the updater does not own.** No "wipe and reinstall" step, ever.
 5. **Fail safe.** If the network is down, slow (>2 s), or a hash does not match, keep the current
    version and continue silently. A broken update must never stop a student from judging.
@@ -39,14 +41,15 @@ C1_PRACTICE/
     updater.py                  # self-update from GitHub (manifest + SHA-256), see below
     include/bits/stdc++.h       # macOS fallback header
   problems/
-    batch/Topic_K/N/*.in|out, gen.py, manifest.json   # see "Compact test data" below
-    batch/problems.json         # problem bank: id -> title, tier, dir (Topic_K/N), samples, subtasks, optional ml (MB)
-    batch/sets.json             # topic K -> list of 20 problem ids (id = 100*K + N)
+    batch/<topic>/N/*.in|out, gen.py, manifest.json   # <topic> = 03_Primes_and_Divisors; see "Compact test data"
+    batch/problems.json         # problem bank: id -> title, en, tier, dir (<topic>/N), samples, optional ml (MB)
+    batch/sets.json             # topic K -> dir, level_th, level_en, list of 20 problem ids (id = 100*K + N)
     interactive/<name>/{problem.json, interactor.cpp, tests/NN.in}
     communication/<name>/{problem.json, manager.cpp, stub/, tests/}
   student/                      # student-side files outside Judge/ (copied by build_dist.py)
-    README.txt, .vscode/, Topic_K/Topic_K.pdf
-    set_files/{Makefile, judge.bat, template.cpp}   # put in every Topic_K; template.cpp (empty) -> 1.cpp ... 20.cpp
+    README.txt, .vscode/, <topic>/Problems_<topic>.pdf, <topic>/<NN>/<NN>_<Title>.pdf
+    set_files/{Makefile, judge.bat, template.cpp}   # Makefile, judge.bat in every topic folder; template.cpp (empty)
+                                                    # -> <topic>/<NN>/<KK>-<NN>.cpp
   samples/                      # known-verdict programs used as regression tests
     batch/primes_ok.cpp, primes_offbyone.cpp, primes_loop.cpp, primes_crash.cpp, primes_syntax.cpp
     interactive/guess_ok.cpp, guess_noflush.cpp, guess_linear.cpp, guess_crash.cpp
@@ -54,8 +57,12 @@ C1_PRACTICE/
                                 # verdict: AC/WA/TLE/RE/MLE/CE (first failing test); "score" optional (runs all tests)
   tools/
     build_manifest.py           # writes manifest.json (VERSION + SHA-256 of every file in Judge/); --check for CI
-    update_problem_manifest.py  # refreshes problems/batch/Topic_K/N/manifest.json after adding tests; --check --all in CI
-    build_dist.py               # builds the student zip (C1_Practice/ layout with Judge/ and empty Topic_K/*.cpp)
+    update_problem_manifest.py  # refreshes problems/batch/<topic>/N/manifest.json after adding tests; --check --all in CI
+    build_dist.py               # builds the student zip (C1_Practice/ layout with Judge/ and the problem folders)
+    layout.py                   # the package's names; judge.py / updater.py hold the same rules (regression compares)
+    moves/problems_<v>.json     # problems.json of earlier releases (1.0, 2.2, 3.3: Topic_K); files follow by title
+    retired.json                # every shipped version of Topic_K/{Makefile, judge.bat, Topic_K.pdf}
+    legacy_manifest.json        # the last manifest the updaters before 3.0 read (never edit)
   tests/
     run_regression.py           # runs every sample, compares verdicts with expected.json
   .github/workflows/ci.yml      # matrix: windows-latest, macos-latest, ubuntu-latest
@@ -63,8 +70,10 @@ C1_PRACTICE/
   manifest.json                 # generated by build_manifest.py, committed, served by GitHub raw; do not edit by hand
 ```
 
-Student-side layout (what `build_dist.py` produces): `C1_Practice/Judge/` = `core/` + `problems/`,
-and `C1_Practice/Topic_K/1.cpp ... 20.cpp` = student files. The repo layout is **not** the student layout.
+Student-side layout (what `build_dist.py` produces): `C1_Practice/Judge/` = `core/` + `problems/`, and per topic
+`C1_Practice/03_Primes_and_Divisors/{Problems_03_Primes_and_Divisors.pdf, Makefile, judge.bat, 01/ ... 20/}`; a
+problem folder holds exactly its code file (`05/03-05.cpp`, the student's) and its PDF. Programs compile in
+`Judge/.build/`. The judge finds the problem from the file name (`03-05.cpp`) or its folder. The repo layout is **not** the student layout.
 `judge.py` finds batch data in the first existing of `Judge/problems/batch/` (student package),
 `../problems/batch/` (repo, run from `core/`) and `Judge/tests/` (older zips, JSON files next to judge.py).
 
@@ -127,10 +136,19 @@ Propose the design and wait for approval before writing it.
   -> write the new `Judge/manifest.json`. Any failure: remove the temp folder, keep the current version, silent.
 - Paths: only `Judge/`-relative, no absolute, no `..`, no `\`, no leading `.`, never `manifest.json` /
   `progress.json`. Outside `Judge/` only two kinds, each matched by a strict regex in `updater.py`:
-  *managed* files students do not edit (`Topic_K/Topic_K.pdf`, `Makefile`, `judge.bat`, `README.txt`, `Guide.pdf`,
-  `Progress.md`, `.vscode/*.json`) are replaced when their hash changes (old copy in `Judge/.backup/_package/`);
-  *create-only* files (`Topic_K/N.cpp` templates) are added only when missing. A `.cpp` can never be managed.
-  Nothing is ever deleted.
+  *managed* files students do not edit (`<topic>/Problems_<topic>.pdf`, `<topic>/<NN>/<NN>_<Title>.pdf`, the topic
+  folder's `Makefile` and `judge.bat`, `README.txt`, `Guide.pdf`, `Progress.md`, `.vscode/*.json`) are replaced
+  when their hash changes (old copy in `Judge/.backup/_package/`); *create-only* files (`<topic>/<NN>/<KK>-<NN>.cpp`)
+  are added only when missing. A `.cpp` can never be managed. Nothing is ever deleted (a re-titled problem's old
+  PDF is retired to `Judge/.backup/_package/` only when its bytes are the installed ones).
+- Only a strictly newer version is installed (version_key: 4.10 > 4.9, 4.0 = 4.0.0).
+- Format 3 (4.0, the move from `Topic_K`): the top level is the legacy view for the updaters before 3.0, `full` a
+  bootstrap view for the 3.x updaters (their path rules reject the new folders), `full_v4` the real manifest. An
+  old judge installs its view (new judge.py + updater.py, `"bootstrap": true`), restarts, and the new judge's
+  `finish_bootstrap()` installs `full_v4` at once; then `follow_moves()` moves the written `Topic_K/N.cpp` files
+  (`tools/moves/`) and `tidy_old_folders()` removes an old folder only when nothing of the student's is left (shipped
+  files, by `retired` hashes, go to `Judge/.backup/_package/`), else writes `README_MOVED.txt`. Regression
+  "From the Topic_K layout" updates real 3.3 and 2.2 packages built from git (CI checks out the full history).
 - Only an installed package updates (`Judge/judge.py` and `Judge/manifest.json` exist); `core/` in the repo never.
 - `--update` forces a check and prints the result; `--no-update` skips it; the header box shows `Judge vX.Y`
   (from `Judge/manifest.json`). Recovery when `judge.py` itself is broken: `python3 ../Judge/updater.py`.
@@ -143,12 +161,11 @@ Propose the design and wait for approval before writing it.
   checked against its own sha256 in `files`), and prints "Downloading ..." for big updates.
   `build_manifest.py` writes the bundles (deterministic zips, rewritten only when their content changes) and
   `manifest.json` lists them under `bundles`. Commit `bundles/` with the manifest.
-- Format 2 (because judges before this change still fetch one file at a time): `tools/legacy_manifest.json` is
-  the last manifest those old updaters understood. The top level of `manifest.json` is then a legacy view (that
-  release's unchanged entries plus the new `judge.py` and `updater.py`), and the real manifest is under `full`.
-  An old judge thus downloads two files, restarts with the new updater, and its next check installs `full`
-  quickly. The updater writes the `full` part as `Judge/manifest.json`. Keep `legacy_manifest.json`; never edit
-  it. `tests/fixtures/updater_v2.py` is that old updater, used by the regression test "Fast update".
+- Legacy view (since the fast updater): `tools/legacy_manifest.json` is the last manifest the one-file-at-a-time
+  updaters understood. The top level of `manifest.json` is a legacy view (that release's unchanged entries plus
+  the new `judge.py` and `updater.py`). Since 4.0 the real manifest is `full_v4` and `full` is a bootstrap view
+  (format 3, below/above); the updater writes the `full_v4` part as `Judge/manifest.json`. Keep `legacy_manifest.json`; never edit
+  it. The regression test "From the Topic_K layout" updates real 3.3 and 2.2 packages built from git (their own old updaters).
 
 ## Releasing a change to students
 

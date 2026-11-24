@@ -1,0 +1,152 @@
+{
+ "Topic_1/Makefile": [
+  "c7f008b34f7869ec7bbff069e12aca04a1c77616dd4a01e324b640739ecfe43e",
+  "efde017e79f3cc9f095e4599a3c8afd6c2be5502f71d3b8bf03c12f4dde85da5"
+ ],
+ "Topic_1/Topic_1.pdf": [
+  "118617a4093b3248aabb2fec2d7f8157e9f2b8ee2aacb528a8be249b175137c7",
+  "2daaec8aafca685b6a4cd32dc1e244c55157a93edde3fbf74520e30247619b5b",
+  "a38afe4e2a728ce594304a43fdf30c3d8b9634465b26ca25beb7acbf1a92cb7e"
+ ],
+ "Topic_1/judge.bat": [
+  "70bc4bbdfc1d053accd43a71287642a0d5f5a9d48cf33450c6d240f691fa05d0"
+ ],
+ "Topic_10/Makefile": [
+  "c7f008b34f7869ec7bbff069e12aca04a1c77616dd4a01e324b640739ecfe43e",
+  "efde017e79f3cc9f095e4599a3c8afd6c2be5502f71d3b8bf03c12f4dde85da5"
+ ],
+ "Topic_10/Topic_10.pdf": [
+  "d4f6212834ed623b1d714d84f8dca0a8389efd8153e5b935f2a3c225dab0aeca",
+  "faf48eadbf1ba5593b3026a8014f27e5f081c81e6e4b6a76320a7e83523c0423",
+  "fe9c03b94c0a69c9eec591eda57c229ca1c129426e059d08ba1219b58466fcd5"
+ ],
+ "Topic_10/judge.bat": [
+  "70bc4bbdfc1d053accd43a71287642a0d5f5a9d48cf33450c6d240f691fa05d0"
+ ],
+ "Topic_11/Makefile": [
+  "efde017e79f3cc9f095e4599a3c8afd6c2be5502f71d3b8bf03c12f4dde85da5"
+ ],
+ "Topic_11/Topic_11.pdf": [
+  "cdc1f8b9a0350204a38a41d0d1c9794e9464d7b61180869ac88d74c88daaee7e",
+  "e723af82107a65a45313284c5b9da0a8689f88210362ca242da5ce44b36c0f4e"
+ ],
+ "Topic_11/judge.bat": [
+  "70bc4bbdfc1d053accd43a71287642a0d5f5a9d48cf33450c6d240f691fa05d0"
+ ],
+ "Topic_12/Makefile": [
+  "efde017e79f3cc9f095e4599a3c8afd6c2be5502f71d3b8bf03c12f4dde85da5"
+ ],
+ "Topic_12/Topic_12.pdf": [
+  "8e987362b31bc3bfa2f5926e981243df5b8afa8ed4eeebd51abc8e92c1b04208",
+  "9665fb34c00101351405eed4c2fb3c19acb1cf8d1be6306a2d0e8103b494f001"
+ ],
+ "Topic_12/judge.bat": [
+  "70bc4bbdfc1d053accd43a71287642a0d5f5a9d48cf33450c6d240f691fa05d0"
+ ],
+ "Topic_13/Makefile": [
+  "efde017e79f3cc9f095e4599a3c8afd6c2be5502f71d3b8bf03c12f4dde85da5"
+ ],
+ "Topic_13/Topic_13.pdf": [
+  "07164f9fde70da5ca2ee59532361faaa22e3db614f59a49fa926d0523dff4332",
+  "5a84c8fff24da1b64afbd8c6b898ceb58505d4e29fbd45af00d7a36e4c69d30b"
+ ],
+ "Topic_13/judge.bat": [
+  "70bc4bbdfc1d053accd43a71287642a0d5f5a9d48cf33450c6d240f691fa05d0"
+ ],
+ "Topic_2/Makefile": [
+  "c7f008b34f7869ec7bbff069e12aca04a1c77616dd4a01e324b640739ecfe43e",
+  "efde017e79f3cc9f095e4599a3c8afd6c2be5502f71d3b8bf03c12f4dde85da5"
+ ],
+ "Topic_2/Topic_2.pdf": [
+  "94777d6a25b37ac384f4faf0debd03756347e723b056b49308627846ed75cb03",
+  "c0a83ccfe1295d244c4c749d732e977a6c6ca103917b9aba8ff516eb6fa26fa2",
+  "fdef130482ee913521ff95e62188929d1a43d36635f672b86c456d449e29510a"
+ ],
+ "Topic_2/judge.bat": [
+  "70bc4bbdfc1d053accd43a71287642a0d5f5a9d48cf33450c6d240f691fa05d0"
+ ],
+ "Topic_3/Makefile": [
+  "c7f008b34f7869ec7bbff069e12aca04a1c77616dd4a01e324b640739ecfe43e",
+  "efde017e79f3cc9f095e4599a3c8afd6c2be5502f71d3b8bf03c12f4dde85da5"
+ ],
+ "Topic_3/Topic_3.pdf": [
+  "245d02deaef4a0c1334f86fdaaac0c58dc1f6ae413d3df18f51969a2f7c7959b",
+  "9f2b4bb01c051930fb15f1e5e184780a31083ba74b3252ed224cd24dbfb6ae21",
+  "d16d05c1110d5d029da5d4c116ccce4cf3ad4ac58efcda90d84bd2e13974dc3e"
+ ],
+ "Topic_3/judge.bat": [
+  "70bc4bbdfc1d053accd43a71287642a0d5f5a9d48cf33450c6d240f691fa05d0"
+ ],
+ "Topic_4/Makefile": [
+  "c7f008b34f7869ec7bbff069e12aca04a1c77616dd4a01e324b640739ecfe43e",
+  "efde017e79f3cc9f095e4599a3c8afd6c2be5502f71d3b8bf03c12f4dde85da5"
+ ],
+ "Topic_4/Topic_4.pdf": [
+  "71876d28d251feee104181c7229525248f4b8eca6e0811d400a233d6bdbf9a6b",
+  "e907d55dd6e7895d8a658a93e9812c83378b068f74a7175f2381e572491ba4b0",
+  "f5d0c3e3bd5690d0c42b7bd22fe185090e5fa83cb7a00c824a887a4949c24d2b"
+ ],
+ "Topic_4/judge.bat": [
+  "70bc4bbdfc1d053accd43a71287642a0d5f5a9d48cf33450c6d240f691fa05d0"
+ ],
+ "Topic_5/Makefile": [
+  "c7f008b34f7869ec7bbff069e12aca04a1c77616dd4a01e324b640739ecfe43e",
+  "efde017e79f3cc9f095e4599a3c8afd6c2be5502f71d3b8bf03c12f4dde85da5"
+ ],
+ "Topic_5/Topic_5.pdf": [
+  "770dfb8f5fb8d90fcbe14fae493bdc0c4f9ed8f83cb580557b9874069cb90d6f",
+  "c7b849812e01bf81bd057e6f0b11c29e4eca5293c1ef7a44aa9149e0ca029332",
+  "eb0977908af797fa22bd44dd755d81c793ff8dd2fcec993099b9eec50aa8f7b9"
+ ],
+ "Topic_5/judge.bat": [
+  "70bc4bbdfc1d053accd43a71287642a0d5f5a9d48cf33450c6d240f691fa05d0"
+ ],
+ "Topic_6/Makefile": [
+  "c7f008b34f7869ec7bbff069e12aca04a1c77616dd4a01e324b640739ecfe43e",
+  "efde017e79f3cc9f095e4599a3c8afd6c2be5502f71d3b8bf03c12f4dde85da5"
+ ],
+ "Topic_6/Topic_6.pdf": [
+  "12787ef4c079a2e785892cf70041e71abe0b125c34448c3d1842faf1111000a1",
+  "bd462de6b519afbf6cfe0996018d36e2f7b134965f4174b1fb9265780f42d70b",
+  "c14ca5a5753093a7e35c6abcea328c410bbf049606b940fd6ae8545d65746090"
+ ],
+ "Topic_6/judge.bat": [
+  "70bc4bbdfc1d053accd43a71287642a0d5f5a9d48cf33450c6d240f691fa05d0"
+ ],
+ "Topic_7/Makefile": [
+  "c7f008b34f7869ec7bbff069e12aca04a1c77616dd4a01e324b640739ecfe43e",
+  "efde017e79f3cc9f095e4599a3c8afd6c2be5502f71d3b8bf03c12f4dde85da5"
+ ],
+ "Topic_7/Topic_7.pdf": [
+  "26a213ca241f0be770b65587f44a460f97ce2b6475e444fdaa61828d36d5b6e3",
+  "9486a831e272d611a53d7ea5e4fef8dd6356ce7d2da2df448884362b916b9315",
+  "9bbfa3513e8c37cc65a0dcb409050ea4ba703210f7f3aeb59e7db793ab957b91"
+ ],
+ "Topic_7/judge.bat": [
+  "70bc4bbdfc1d053accd43a71287642a0d5f5a9d48cf33450c6d240f691fa05d0"
+ ],
+ "Topic_8/Makefile": [
+  "c7f008b34f7869ec7bbff069e12aca04a1c77616dd4a01e324b640739ecfe43e",
+  "efde017e79f3cc9f095e4599a3c8afd6c2be5502f71d3b8bf03c12f4dde85da5"
+ ],
+ "Topic_8/Topic_8.pdf": [
+  "72c65b2e356f9c2c373d59abf8fb383e54632bc1cb412cc245b052c26789b9d1",
+  "9d6e55660f4e4bbc5c608e33d0bd916ba72d7c714dbeda54c9ac843cb1af4401",
+  "ef7725f06fabf3ad4123331edce82141146438b3ad5ca4144be365db7da30dbf"
+ ],
+ "Topic_8/judge.bat": [
+  "70bc4bbdfc1d053accd43a71287642a0d5f5a9d48cf33450c6d240f691fa05d0"
+ ],
+ "Topic_9/Makefile": [
+  "c7f008b34f7869ec7bbff069e12aca04a1c77616dd4a01e324b640739ecfe43e",
+  "efde017e79f3cc9f095e4599a3c8afd6c2be5502f71d3b8bf03c12f4dde85da5"
+ ],
+ "Topic_9/Topic_9.pdf": [
+  "46a2cc55e87cf3b91492573fad12bbfaa59b2a18ffdf3f4481c35ac0e1424724",
+  "ba8fce501b9dec694ddb75f9d0bde66a6457ffd560e993405f0087735a179ec8",
+  "c4985f4bee1a9c0a6df6ff138be66aa58e68c19354dd3010c8852422b7c4dd52"
+ ],
+ "Topic_9/judge.bat": [
+  "70bc4bbdfc1d053accd43a71287642a0d5f5a9d48cf33450c6d240f691fa05d0"
+ ]
+}

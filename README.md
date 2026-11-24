@@ -1,7 +1,8 @@
 # C1_PRACTICE — POSN Camp 1 Topic Practice (teacher's guide)
 
 This repo is the source of the judge and test data that students run on their own computers for Camp 1
-topic practice (13 topics × 20 problems, easy to hard, folders `Topic_1` ... `Topic_13`). Students never clone it: they download `C1_Practice.zip` once from
+topic practice (13 topics × 20 problems, easy to hard; since 4.0 one folder per problem, e.g.
+`03_Primes_and_Divisors/05/03-05.cpp` next to `05_<Title>.pdf`). Students never clone it: they download `C1_Practice.zip` once from
 [Releases](https://github.com/Petkub/C1_PRACTICE/releases/latest), and from then on their judge **updates itself from
 this repo** every time you push to `main`.
 
@@ -11,7 +12,7 @@ the differences). `CLAUDE.md` has the rules for working on the code with Claude 
 **Solutions are not in this repo** (it is public). Statements (Typst), official solutions, brute-force
 checkers, generators and the solution book are in the teacher-only folder `C1_PRACTICE_SRC/`:
 `python3 build.py check T3/5` rebuilds one problem's tests and checks sol against brute;
-`python3 build.py all` exports all test data, `problems.json`, `sets.json` and `Topic_K.pdf` into this repo
+`python3 build.py all` exports all test data, `problems.json`, `sets.json`, the topic PDFs and the per-problem PDFs into this repo
 and writes `build/C1_Practice_Solutions.pdf`. Never type an expected output by hand.
 
 ---
@@ -20,10 +21,14 @@ and writes `build/C1_Practice_Solutions.pdf`. Never type an expected output by h
 
 ```
 core/                  what students get inside Judge/   (judge.py, updater.py, include/, README.txt, CHANGELOG.txt)
-problems/batch/        test data: Topic_K/N/01.in, 01.out, ..., manifest.json (hashes), gen.py (rebuilds tests > 64 KB
+problems/batch/        test data: <topic>/N/01.in, 01.out, ..., manifest.json (hashes), gen.py (rebuilds tests > 64 KB
                        on the student's computer)   + problems.json (problem bank) + sets.json (topics)
-student/               the rest of the student package: README.txt, .vscode/, Topic_K/Topic_K.pdf,
-                       set_files/ (Makefile, judge.bat, template.cpp -> 1.cpp ... 20.cpp)
+student/               the rest of the student package: README.txt, .vscode/, <topic>/Problems_<topic>.pdf,
+                       <topic>/<NN>/<NN>_<Title>.pdf, set_files/ (Makefile, judge.bat, template.cpp -> <KK>-<NN>.cpp)
+tools/layout.py           the package's names (one folder per problem); judge.py and updater.py hold the same rules
+tools/moves/              problems.json of earlier releases (students' files follow their problems by English title)
+tools/retired.json        every shipped version of the old Topic_K files (Makefile, judge.bat, Topic_K.pdf)
+tools/legacy_manifest.json  the last manifest the updaters before 3.0 understood (never edit)
 samples/               known-verdict programs used by the tests (expected.json says which verdict each must get)
 tests/run_regression.py   the test suite: run before every push
 tools/build_manifest.py   writes manifest.json (hashes of everything students get)
@@ -33,8 +38,9 @@ manifest.json             generated, served to students by GitHub; never edit by
 bundles/                  generated zips of each problem folder (fast updates); commit them with manifest.json
 ```
 
-What a student has: `C1_Practice/Judge/` (= `core/` + `problems/` + `manifest.json`) and `C1_Practice/Topic_K/1.cpp ... 20.cpp`
-(their code, which the updater never touches).
+What a student has: `C1_Practice/Judge/` (= `core/` + `problems/` + `manifest.json`) and, per topic,
+`03_Primes_and_Divisors/` with `Problems_03_Primes_and_Divisors.pdf`, `Makefile`, `judge.bat` and the problem folders
+`01/` ... `20/`, each holding exactly the student's code file (`03-05.cpp`, never overwritten) and the problem's PDF.
 
 ## 2. One-time setup on a new computer
 
@@ -64,7 +70,7 @@ Linux and Python 3.7, and fails if `manifest.json` is stale).
 Students receive it automatically: their judge checks GitHub at most every 10 minutes, GitHub caches files for
 up to 5 minutes, so everyone who is judging gets the new version within ~15 minutes; a student who opens the judge
 later gets it on that first run. To see it immediately on any installed copy:
-`python3 ../Judge/judge.py --update` (inside a `Topic_K` folder).
+`python3 ../Judge/judge.py --update` (inside a topic folder).
 
 Add one line to `core/CHANGELOG.txt` for each version; students can read it.
 
@@ -84,16 +90,34 @@ that students already have). Outputs always come from sol.cpp.
 
 ### 4c. Add a new topic (e.g. topic 11)
 1. Add it to `C1_PRACTICE_SRC/topics.json` and write `topics/T11/1..20/`; check each problem.
-2. `python3 build.py all` writes `problems/batch/Topic_11/`, the new entries of `problems.json` / `sets.json`
-   and `student/Topic_11/Topic_11.pdf`.
-3. Release. Existing students get the test data, `Topic_11/Topic_11.pdf`, `Makefile`, `judge.bat`, and the
-   updater **creates** `Topic_11/1.cpp ... 20.cpp` (templates are only ever created, never overwritten).
+2. `python3 build.py all` writes `problems/batch/14_<Name>/`, the new entries of `problems.json` / `sets.json`,
+   `student/14_<Name>/Problems_14_<Name>.pdf` and the 20 problem PDFs (give the topic its `"dir"` in topics.json).
+3. Release. Existing students get the test data, the PDFs, `Makefile`, `judge.bat`, and the updater **creates**
+   `14_<Name>/01/14-01.cpp ... 20/14-20.cpp` (code files are only ever created, never overwritten).
 
 ### 4d. Change something students see outside Judge/ (README, Makefile, judge.bat, template)
 Edit it under `student/` and release. These are *managed* files: the updater replaces them on every student's
 computer when they change (the old copy goes to `Judge/.backup/_package/`), because students do not edit them.
-The only files that are never replaced are the `Topic_K/N.cpp` templates (created once, then the student's own)
-and `Judge/progress.json`.
+The only files that are never replaced are the code files `<topic>/<NN>/<KK>-<NN>.cpp` (created once, then the
+student's own) and `Judge/progress.json`.
+
+### 4f. Moving, replacing or re-titling problems (after 4.0)
+Before you change problems.json in a release that moves, replaces or re-titles problems, save the problems.json of
+the release students have as `tools/moves/problems_<that version>.json` (exact bytes:
+`git show <commit>:problems/batch/problems.json`), and list every re-titled problem in `RENAMED` in
+`tools/build_manifest.py` (otherwise a re-title counts as a replacement and the student's file goes to `old/`).
+The updater then moves each written file once to its problem's new folder; a replaced problem's file goes to
+`<topic>/old/<n>_<OldTitle>.cpp`; a re-titled problem's old PDF is retired to `Judge/.backup/_package/`.
+
+### 4g. The 4.0 move from Topic_K (what the updater does once on a 3.x / 2.x package)
+`manifest.json` has three views (format 3, `tools/build_manifest.py`): the top level for the updaters before 3.0,
+`full` (a bootstrap view) for the 3.x updaters, and `full_v4`, the real manifest. An old judge installs its view,
+which brings the new judge.py and updater.py, restarts, and the new judge installs `full_v4` at once. Then every
+written `Topic_K/N.cpp` moves to its problem's folder (`tools/moves/problems_1.0 / 2.2 / 3.3.json`, by English
+title); an old `Topic_K` folder is removed when nothing of the student's is left (its shipped Makefile, judge.bat
+and PDF go to `Judge/.backup/_package/`), else it stays with `README_MOVED.txt`. Keep the three views and
+`tools/moves/` as long as old packages may still be out there; the regression test "From the Topic_K layout" builds
+the 3.3 and 2.2 packages from git and updates them.
 
 ### 4e. A new zip for new students
 ```bash
@@ -109,8 +133,9 @@ release. You only need a new release for new students (or new sets); existing st
   SHA-256 of every file in `Judge/`, downloads the changed ones to a temp folder, verifies each hash, compiles
   the new `.py` files and test-runs the new `judge.py --help`, and only then swaps them in. The old file is kept
   in `Judge/.backup/`.
-- Outside `Judge/` it only replaces the managed files above and creates missing `Topic_K/N.cpp` templates; it
-  never deletes anything and never touches an existing `Topic_K/N.cpp`.
+- Outside `Judge/` it only replaces the managed files above and creates missing code files; it never deletes
+  a student's file and never overwrites one. It moves written code files only to follow their problems (4f, 4g).
+- It installs only a strictly newer version (an older or equal version on GitHub changes nothing).
 - No network, a slow network (> 2 s), a bad hash, a strange path: it keeps the current version and says nothing.
   A failed update never stops a student from judging.
 - Students with a zip from **before** the updater existed (before v1.2) must download the zip once; nothing can

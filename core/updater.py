@@ -9,20 +9,55 @@ keeping the old version of each file in Judge/.backup/. Anything wrong (no netwo
 an odd path) means: keep the current version and say nothing. A failed update never stops the judge.
 
 Rules
-  - writes only inside Judge/ and only the files listed in the manifest; never deletes anything
-  - never reads or writes student files (Topic_K/N.cpp, progress.json). Outside Judge/ it only handles
-    "managed" files the students do not edit (Topic_K.pdf, Makefile, judge.bat, README.txt, Guide.pdf,
-    Progress.md, .vscode/) and "create-only" files (Topic_K/N.cpp templates of a new set, added only when
-    missing). The old copy of every replaced file goes to Judge/.backup/ (package files under _package/)
+  - writes only inside Judge/ and only the files listed in the manifest; never deletes anything (a retired problem
+    PDF, below, goes to Judge/.backup/_package/, it is not deleted)
+  - never reads or writes student files (<topic>/<problem>/<topic no.>-<problem>.cpp), except the moves below.
+    Outside Judge/ it only handles "managed" files the students do not edit (the PDFs, a topic folder's Makefile
+    and judge.bat, README.txt, 00_Mixed/README.txt, Guide.pdf, Progress.md, .vscode/) and "create-only" files (the
+    empty code file of a problem, added only when missing). The old copy of every replaced file goes to Judge/.backup/ (package files under _package/)
   - updates only an installed package (Judge/judge.py and Judge/manifest.json exist), never the source repo
+  - updates only to a strictly newer version (manifest "version", compared as numbers: 4.10 > 4.9, 4.1 = 4.1.0).
+    An older release on GitHub never replaces a newer package, and the same version is left alone; a forced check
+    (--update, python3 updater.py) of the same version only puts back missing or damaged files whose hash in the
+    release is exactly the installed one (a build with other files keeps them)
+
+Package layout (v4.0, one folder per problem; tools/layout.py in the repo):
+  04_Digits_and_Number_Bases/Problems_04_Digits_and_Number_Bases.pdf, Makefile, judge.bat
+  04_Digits_and_Number_Bases/05/04-05.cpp, 05_<English_Title>.pdf     nothing else in a problem folder
+  00_Mixed/README.txt, 00_Mixed/M01/Problems_M01.pdf, Makefile, judge.bat, 00_Mixed/M01/3/M01-3.cpp, 3_<Title>.pdf
 
 Speed: files are downloaded in parallel (each one retried), and a whole problem folder comes as one zip ("bundle")
 when many of its files are needed, so a new set of problems takes a few requests instead of thousands. Every file
 taken from a bundle is still checked against its own hash in the manifest.
 
-Manifest format 2: the top level is what judges older than 2.3 read (their updater downloads one file at a time).
-For them it lists only the new judge.py / updater.py and the files that did not change since the last format-1
-release, so an old judge first takes this updater (two files) and this updater then reads "full", the real version.
+Moves (a later release moves or replaces problems): the manifest lists, for the problems.json of an earlier
+release, where each problem's code file goes ("moves": {sha256 of that problems.json: [[from, to], ...]}; the same
+English title = the same problem). After an update this updater finds the hash of the problems.json it replaced
+(Judge/.backup/) and moves the files once (Judge/.moves_done remembers it). A file moves only when the student
+wrote something in it (an empty starter stays); a written file is never overwritten (on a clash the incoming file
+goes to <topic>/old/ under a free name and the clash is reported); the file of a replaced problem goes to
+<topic>/old/<n>_<OldTitle>.cpp; nothing is deleted; files the updater did not ship are never touched.
+
+Retired PDFs: a problem's PDF is named after its English title. When the title changes, the new manifest no longer
+lists the old name; the old PDF is moved to Judge/.backup/_package/ only when its bytes are exactly what this
+updater installed (the hash in the installed Judge/manifest.json) and the new manifest manages another PDF in the
+same problem folder. A file with other bytes stays where it is.
+
+From the Topic_K layout (C1_PRACTICE 3.x and older, which students have): 4.0 moved every problem into its own
+folder (Topic_3/5.cpp -> 03_Primes_and_Divisors/05/03-05.cpp). Updaters before 4.0 reject the new paths, so the
+manifest has three views (format 3):
+  - the top level: what updaters before 3.0 (one file per request) read: the old release's unchanged files plus the
+    new judge.py and updater.py, with "bootstrap": true;
+  - "full": what the 3.x updaters read: every Judge/ file, only the package files their path rules accept, and
+    "bootstrap": true;
+  - "full_v4": the real manifest, read by this updater (view()).
+An old judge installs its view (so it gets this updater) and restarts; the new judge.py sees "bootstrap" in
+Judge/manifest.json and calls check() at once (even right after the restart), which installs "full_v4". Only then
+(no "bootstrap" left) follow_moves() moves the written Topic_K/N.cpp files to their problems' folders: the manifest's
+"moves" has the problems.json of every earlier release (Topic_K/N.cpp -> <topic>/<NN>/<KK>-<NN>.cpp). An old
+Topic_K folder is tidied once (tidy_old_folders): its Makefile, judge.bat and Topic_K.pdf go to Judge/.backup/_package/
+only when their bytes are a version we shipped ("retired": {path: [sha256, ...]}), an empty starter N.cpp is removed,
+and the folder is removed when nothing else is left; otherwise it keeps everything else and gets README_MOVED.txt.
 
 Recovery:  python3 ../Judge/updater.py      force a check and re-download changed or damaged files
 """
@@ -55,9 +90,25 @@ STAMP = ".update_check"             # Judge/.update_check: time of the last chec
 BACKUP = ".backup"
 TMP = ".update_tmp"
 NEVER_UPDATE = {"manifest.json", "progress.json", "progress.json.tmp"}
-SET_FILE = re.compile(r"^Topic_[0-9]+/[0-9]+\.cpp$")                 # create-only: a student's own files
-MANAGED_FILE = re.compile(r"^(Topic_[0-9]+/(Makefile|judge\.bat|Topic_[0-9]+\.pdf)|Guide\.pdf|README\.txt"
-                          r"|Progress\.md|\.vscode/(tasks|settings)\.json)$")   # replaced when they change
+TOPIC = r"(?!00_)[0-9]{2}_[A-Za-z0-9_]+"      # a topic folder: 04_Digits_and_Number_Bases (never 00_Mixed)
+MIXED_ROOT = "00_Mixed"                      # the folder of all Mixed sets (tools/layout.py MIXED_ROOT)
+MIXED = MIXED_ROOT + r"/M[0-9]{2}"           # a Mixed set folder: 00_Mixed/M01 (never M01 at the package root)
+# create-only: a student's own file, <topic>/<slot>/<topic no.>-<slot>.cpp (the numbers must agree)
+SET_FILE = re.compile(r"^(?:(?!00_)(?P<k>[0-9]{2})_[A-Za-z0-9_]+/(?P<n>[0-9]{2})/(?P=k)-(?P=n)"
+                      r"|" + MIXED_ROOT + r"/(?P<m>M[0-9]{2})/(?P<i>[1-9])/(?P=m)-(?P=i))\.cpp$")
+OLD_FILE = re.compile(r"^(?:" + TOPIC + "|" + MIXED + r")/old/[0-9A-Za-z_-]+\.cpp$")   # where a replaced problem's file goes
+OLD_SET_FILE = re.compile(r"^Topic_[1-9][0-9]?/[1-9][0-9]?\.cpp$")       # a student's file before 4.0: Topic_3/5.cpp
+OLD_SET_FOLDER = re.compile(r"^Topic_[1-9][0-9]?$")
+OLD_TOPIC_FILES = re.compile(r"^Topic_([1-9][0-9]?)/(?:Makefile|judge\.bat|Topic_\1\.pdf)$")   # "retired" entries
+MOVES_DONE = ".moves_done"          # Judge/.moves_done: hashes of the old problems.json whose moves were applied
+STARTER_BODY = "cin.tie(0);ios::sync_with_stdio(0);return0;}"
+PDF_TITLE = r"[A-Za-z0-9_]{1,60}"
+PROBLEM_PDF = re.compile(r"^(?:" + TOPIC + r"/(?P<n>[0-9]{2})|" + MIXED + r"/(?P<i>[1-9]))/(?P<s>[0-9]{1,2})_"
+                         + PDF_TITLE + r"\.pdf$")           # 04_Digits_and_Number_Bases/05/05_<Title>.pdf, 00_Mixed/M01/3/3_<Title>.pdf
+MANAGED_FILE = re.compile(                                  # replaced when they change
+    r"^(?:(?:(?P<d>" + TOPIC + r")|" + MIXED_ROOT + r"/(?P<m>M[0-9]{2}))"
+    r"/(?:Makefile|judge\.bat|Problems_(?:(?P=d)|(?P=m))\.pdf)"
+    r"|Guide\.pdf|README\.txt|" + MIXED_ROOT + r"/README\.txt|Progress\.md|\.vscode/(?:tasks|settings)\.json)$")
 
 
 class Result:
@@ -133,13 +184,20 @@ def judge_path(rel):
 
 
 def set_path(rel):
-    """Path (relative to the folder holding Judge/) of a create-only Topic_K file, or None."""
+    """Path (relative to the folder holding Judge/) of a create-only topic-folder file, or None."""
     return os.path.join(*rel.split("/")) if isinstance(rel, str) and SET_FILE.match(rel) else None
+
+
+def problem_pdf(rel):
+    """True for a problem's own PDF (<topic>/<slot>/<slot>_<Title>.pdf, the slot written the same way twice)."""
+    m = PROBLEM_PDF.match(rel) if isinstance(rel, str) else None
+    return bool(m) and m.group("s") == (m.group("n") or m.group("i"))
 
 
 def managed_path(rel):
     """Path (relative to the folder holding Judge/) of a managed package file, or None."""
-    return os.path.join(*rel.split("/")) if isinstance(rel, str) and MANAGED_FILE.match(rel) else None
+    ok = isinstance(rel, str) and (MANAGED_FILE.match(rel) or problem_pdf(rel))
+    return os.path.join(*rel.split("/")) if ok else None
 
 
 def good_spec(spec):
@@ -160,12 +218,6 @@ def source_of(rel, sources):
 
 def is_hash(s):
     return isinstance(s, str) and len(s) == 64 and all(c in "0123456789abcdef" for c in s)
-
-
-def view(manifest):
-    """The part of a manifest this updater acts on: "full" in format 2, else the manifest itself."""
-    full = manifest.get("full") if isinstance(manifest, dict) else None
-    return full if isinstance(full, dict) else manifest
 
 
 def plan_bundles(remote):
@@ -228,6 +280,38 @@ def plan(judge_dir, remote, local, force):
         if not os.path.exists(os.path.join(base, p)):
             creates.append((p, spec[1], spec[0]))
     return updates, managed, creates
+
+
+def plan_retired(judge_dir, remote, local):
+    """Problem PDFs to move to Judge/.backup/_package/: [path]. A PDF that the installed manifest manages and the
+    new one does not (the problem's title changed), only when its bytes are still the ones this updater installed
+    and the new manifest manages another PDF in the same problem folder."""
+    new = remote.get("managed") or {}
+    old = local.get("managed") if isinstance(local, dict) else None
+    if not isinstance(old, dict):
+        return []
+    folders = {rel.rsplit("/", 1)[0] for rel in new if problem_pdf(rel)}
+    base = os.path.dirname(judge_dir)
+    out = []
+    for rel, spec in old.items():
+        if rel in new or not problem_pdf(rel) or not good_spec(spec) or rel.rsplit("/", 1)[0] not in folders:
+            continue
+        p = os.path.join(*rel.split("/"))
+        if os.path.isfile(os.path.join(base, p)) and file_sha(os.path.join(base, p)) == spec[0]:
+            out.append(p)
+    return out
+
+
+def retire(judge_dir, paths):
+    """Move each retired PDF to Judge/.backup/_package/ (after the new files are in place). Never raises."""
+    base = os.path.dirname(judge_dir)
+    for p in paths:
+        try:
+            bak = os.path.join(judge_dir, BACKUP, "_package", p)
+            os.makedirs(os.path.dirname(bak), exist_ok=True)
+            os.replace(os.path.join(base, p), bak)
+        except OSError:
+            pass
 
 
 def from_bundles(items, url, fresh, bundles, pool):
@@ -333,14 +417,207 @@ def checked_recently(judge_dir):
         return False
 
 
+# ----------------------------------------------------------------------------- moves (student files follow problems)
+def is_starter(path):
+    """True for an empty file or the untouched main() template (same test as judge.py)."""
+    try:
+        with open(path, "rb") as f:
+            data = f.read(65537)
+    except OSError:
+        return False
+    if len(data) > 65536:
+        return False
+    text = "".join(data.decode("utf-8", "replace").lstrip("\ufeff").split())
+    return not text or text.endswith("intmain(){" + STARTER_BODY) or text.endswith("int32_tmain(){" + STARTER_BODY)
+
+
+def good_moves(pairs):
+    return (isinstance(pairs, list) and all(isinstance(m, list) and len(m) == 2 and isinstance(m[0], str)
+            and isinstance(m[1], str) and (SET_FILE.match(m[0]) or OLD_SET_FILE.match(m[0])) and (SET_FILE.match(m[1]) or OLD_FILE.match(m[1]))
+            for m in pairs))
+
+
+def free_name(path):
+    """path, or path with -2, -3 ... before .cpp when it is taken."""
+    stem, i = path[:-4], 2
+    while os.path.exists(path):
+        path, i = f"{stem}-{i}.cpp", i + 1
+    return path
+
+
+def apply_moves(base, pairs):
+    """Move each written code file to its destination; returns [(from, to, clash)] as package paths. clash: the
+    planned place held written code, so the incoming file went to <topic>/old/ instead (nothing is overwritten)."""
+    held = []
+    for src, dst in pairs:                       # 1. every file that moves goes to a hidden name first (swaps)
+        s = os.path.join(base, *src.split("/"))
+        t = os.path.join(os.path.dirname(s), ".moving_" + os.path.basename(s))
+        if os.path.exists(t):                    # an earlier run stopped half-way
+            held.append((src, dst, t))
+        elif os.path.isfile(s) and not is_starter(s):
+            os.replace(s, t)
+            held.append((src, dst, t))
+    done = []
+    for src, dst, t in held:                     # 2. into place; never over written code
+        d = os.path.join(base, *dst.split("/"))
+        clash = False
+        if os.path.exists(d) and not (os.path.isfile(d) and is_starter(d)):
+            if OLD_FILE.match(dst):              # that name in old/ is taken: the next free one
+                d = free_name(d)
+            else:                                # the place holds written code: the incoming file goes to old/
+                top = dst.split("/")[:-2]         # the topic / Mixed-set folder: 04_Digits_and_Number_Bases, 00_Mixed/M01
+                d = free_name(os.path.join(base, *top, "old", src.split("/")[-1][:-4] + "_moved.cpp"))
+                clash = True
+        os.makedirs(os.path.dirname(d), exist_ok=True)
+        os.replace(t, d)
+        done.append((src, os.path.relpath(d, base).replace(os.sep, "/"), clash))
+    return done
+
+
+def refill_starters(base, manifest, vacated):
+    """Put an empty starter back where a file moved away (the slot now holds another problem)."""
+    empty = sha256(b"")
+    for rel in vacated:
+        spec = (manifest.get("create_only") or {}).get(rel)
+        p = os.path.join(base, *rel.split("/"))
+        if good_spec(spec) and spec[0] == empty and not os.path.exists(p):
+            open(p, "wb").close()
+
+
+def follow_moves(judge_dir=ROOT):
+    """Once after an update that moved or replaced problems: move the student's written files to their problems'
+    new places. Returns [(from, to, clash)]; never raises (a failure leaves the files where they are)."""
+    try:
+        if bootstrapped(judge_dir):         # the new layout is not installed yet (Judge/.backup is not final)
+            return []
+        old = file_sha(os.path.join(judge_dir, BACKUP, "problems", "batch", "problems.json"))
+        if old is None:
+            return []
+        marker = os.path.join(judge_dir, MOVES_DONE)
+        try:
+            with open(marker, encoding="utf-8") as f:
+                if old in f.read().split():
+                    return []
+        except OSError:
+            pass
+        manifest = load_json(os.path.join(judge_dir, "manifest.json"))
+        pairs = ((manifest or {}).get("moves") or {}).get(old)
+        done = []
+        if good_moves(pairs):
+            base = os.path.dirname(judge_dir)
+            done = apply_moves(base, pairs)
+            refill_starters(base, manifest, [src for src, _, _ in done])
+            tidy_old_folders(base, judge_dir, manifest, pairs, done)
+        with open(marker, "a", encoding="utf-8") as f:
+            f.write(old + "\n")
+        return done
+    except Exception:
+        return []
+
+
+TIDIED = []                 # old Topic_K folders tidied in this run: [(folder, "removed" | "empty" | "README_MOVED.txt")]
+README_MOVED = "README_MOVED.txt"
+
+
+def retired_ours(rel, path, retired):
+    """True when the old package file at path (Topic_3/Makefile, judge.bat, Topic_3.pdf) is a version we shipped."""
+    shas = retired.get(rel) if isinstance(retired, dict) else None
+    return (bool(OLD_TOPIC_FILES.match(rel)) and isinstance(shas, list) and os.path.isfile(path)
+            and file_sha(path) in shas)
+
+
+def tidy_old_folders(base, judge_dir, manifest, pairs, done):
+    """Once, after the moves from the Topic_K layout: in each old Topic_K folder that the moves name, our files
+    (Makefile, judge.bat, Topic_K.pdf, only in a shipped version) go to Judge/.backup/_package/ and the empty
+    starters are removed; the folder is removed when nothing is left. Anything else stays, and the folder gets
+    README_MOVED.txt saying where the written files went. The folder the judge runs in is never removed."""
+    retired = manifest.get("retired") or {}
+    try:
+        here = os.path.abspath(os.getcwd())
+    except OSError:
+        here = ""
+    for folder in sorted({src.split("/")[0] for src, _ in pairs if OLD_SET_FILE.match(src)}):
+        d = os.path.join(base, folder)
+        if not OLD_SET_FOLDER.match(folder) or not os.path.isdir(d):
+            continue
+        for name in sorted(os.listdir(d)):
+            p, rel = os.path.join(d, name), folder + "/" + name
+            if retired_ours(rel, p, retired):
+                bak = os.path.join(judge_dir, BACKUP, "_package", folder, name)
+                os.makedirs(os.path.dirname(bak), exist_ok=True)
+                os.replace(p, bak)
+            elif OLD_SET_FILE.match(rel) and os.path.isfile(p) and is_starter(p):
+                os.remove(p)
+        inside = here == os.path.abspath(d) or here.startswith(os.path.abspath(d) + os.sep)
+        if not os.listdir(d) and not inside:
+            os.rmdir(d)
+            TIDIED.append((folder, "removed"))
+            continue
+        if not os.listdir(d):               # empty, but the judge runs in it: the student can delete it
+            TIDIED.append((folder, "empty"))
+            continue
+        note = os.path.join(d, README_MOVED)
+        if not os.path.exists(note):
+            lines = [f"{src} -> {dst}" for src, dst, _ in done if src.startswith(folder + "/")]
+            with open(note, "w", encoding="utf-8") as f:
+                f.write("ตั้งแต่ v4.0 โจทย์แต่ละข้อมีโฟลเดอร์ของตัวเอง เช่น 03_Primes_and_Divisors/05/03-05.cpp\n"
+                        "โฟลเดอร์นี้ไม่ใช้แล้ว ไฟล์ที่เขียนไว้ย้ายไปอยู่กับโจทย์ของมัน ไฟล์อื่นที่เหลือที่นี่เป็นของคุณ ไม่ได้ถูกแตะ\n"
+                        "Since v4.0 every problem has its own folder (e.g. 03_Primes_and_Divisors/05/03-05.cpp).\n"
+                        "This folder is no longer used: written files moved with their problems; anything left\n"
+                        "here is yours and was not touched.\n\n" + "\n".join(lines) + ("\n" if lines else ""))
+        TIDIED.append((folder, README_MOVED))
+
+
+# ----------------------------------------------------------------------------- the old-layout bootstrap (format 3)
+def view(manifest):
+    """The part of a manifest this updater acts on: "full_v4" (the 4.0 layout), else "full", else the manifest
+    itself. Older updaters read "full" (3.x) or the top level (before 3.0): bootstrap views for them."""
+    if not isinstance(manifest, dict):
+        return manifest
+    for key in ("full_v4", "full"):
+        if isinstance(manifest.get(key), dict):
+            return manifest[key]
+    return manifest
+
+
+def bootstrapped(judge_dir=ROOT):
+    """True when an updater before 4.0 installed a bootstrap view: the new topic folders are still to come."""
+    local = load_json(os.path.join(judge_dir, "manifest.json"))
+    return isinstance(local, dict) and bool(local.get("bootstrap"))
+
+
+# ----------------------------------------------------------------------------- versions
+def version_key(v):
+    """(4, 1) for "4.1.0" and "4.1" (trailing zeros dropped, so they are equal), or None when v is not a version."""
+    s = str(v).strip()
+    if not re.fullmatch(r"[0-9]+(\.[0-9]+)*", s):
+        return None
+    key = [int(x) for x in s.split(".")]
+    while len(key) > 1 and key[-1] == 0:
+        key.pop()
+    return tuple(key)
+
+
+def installed_view(remote, local):
+    """The part of the release manifest that is exactly what is installed (the same hash in both): a forced check of
+    the same version repairs only these files, so nothing the installed version does not have comes in or goes."""
+    view = dict(remote)
+    for key in ("files", "managed", "create_only"):
+        mine = local.get(key) or {}
+        view[key] = {k: v for k, v in (remote.get(key) or {}).items() if mine.get(k) == v}
+    view.pop("bundles", None)
+    return view
+
+
 # ----------------------------------------------------------------------------- main entry
 def check(judge_dir=ROOT, force=False, notify=None):
-    """Update Judge/ if the repo has a newer version. Returns a Result; never raises. notify(text) is called
+    """Update Judge/ if the repo has a strictly newer version (same version + force: repair only; an older
+    release: nothing). Returns a Result; never raises. notify(text) is called
     once before a big download (NOTIFY_MIN files or more), so the student knows why the judge waits."""
     local = load_json(os.path.join(judge_dir, "manifest.json"))
     if not os.path.isfile(os.path.join(judge_dir, "judge.py")) or local is None:
         return Result("skipped", "not an installed Judge package (no manifest.json next to judge.py)")
-    if not force and checked_recently(judge_dir):
+    if not force and checked_recently(judge_dir) and not local.get("bootstrap"):
         return Result("skipped", "checked recently")
     version = str(local.get("version", "?"))
     tmp = os.path.join(judge_dir, TMP)
@@ -349,10 +626,25 @@ def check(judge_dir=ROOT, force=False, notify=None):
         url = base_url()
         data = fetch(url + "manifest.json", MAX_MANIFEST, force)
         remote = view(json.loads(data.decode("utf-8")))
+        if not isinstance(remote, dict):
+            raise ValueError("bad manifest")
+        new, old = version_key(remote.get("version")), version_key(version)
+        if new is None:
+            raise ValueError("bad version in manifest")
+        if old is not None and new < old:      # e.g. a newer build than the last release: never go back
+            return Result("current", f"Judge v{version} is newer than the published v{remote['version']}: kept",
+                          version)
+        same = old is not None and new == old and not local.get("bootstrap")    # a bootstrap view: finish it
+        if same and not force:
+            return Result("current", f"Judge v{version} is up to date", version)
+        if same:
+            remote = installed_view(remote, local)      # repair what is installed, change nothing else
         updates, managed, creates = plan(judge_dir, remote, local, force)
         bundles = plan_bundles(remote)
-        if not updates and not managed and not creates and remote["version"] == version:
-            return Result("current", f"Judge v{version} is up to date", version)
+        retired = [] if same else plan_retired(judge_dir, remote, local)
+        if not updates and not managed and not creates and not retired:
+            if same or remote["version"] == version:
+                return Result("current", f"Judge v{version} is up to date", version)
         count = len(updates) + len(managed) + len(creates)
         if notify is not None and count >= NOTIFY_MIN:
             notify(f"Downloading Judge v{remote['version']} ({count} files) ...")
@@ -364,11 +656,15 @@ def check(judge_dir=ROOT, force=False, notify=None):
             download(creates, os.path.join(tmp, "_sets"), url, force, pool)
         test_new_judge(tmp)
         apply(judge_dir, updates, managed, creates, tmp)
+        retire(judge_dir, retired)
+        names = [p.replace(os.sep, "/") for p, _, _ in updates + managed + creates]
+        if same:                                        # the installed manifest stays as it is
+            return Result("updated", f"repaired {len(names)} files of v{version}", version, names)
         with open(os.path.join(tmp, "manifest.json"), "w", encoding="utf-8") as f:
-            json.dump(remote, f, indent=0, sort_keys=True)      # what is installed now (format 2: its "full" part)
+            json.dump(remote, f, indent=0, sort_keys=True)      # what is installed now
             f.write("\n")
         os.replace(os.path.join(tmp, "manifest.json"), os.path.join(judge_dir, "manifest.json"))
-        names = [p.replace(os.sep, "/") for p, _, _ in updates + managed + creates]
+        names += [p.replace(os.sep, "/") + " (old title, moved to Judge/.backup/_package/)" for p in retired]
         return Result("updated", f"updated to v{remote['version']} ({len(names)} files)", remote["version"], names)
     except Exception as ex:          # network, hash, bad manifest, read-only folder, ...: keep what we have
         return Result("failed", f"{type(ex).__name__}: {ex}", version)

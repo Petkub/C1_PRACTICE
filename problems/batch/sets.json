@@ -1,6 +1,7 @@
 [
  {
   "set": 1,
+  "dir": "01_Conditions_and_Arithmetic",
   "level_th": "เงื่อนไขและการคำนวณ",
   "level_en": "Conditions and Arithmetic",
   "problems": [
@@ -28,6 +29,7 @@
  },
  {
   "set": 2,
+  "dir": "02_Loops_and_Patterns",
   "level_th": "loop และรูปแบบ",
   "level_en": "Loops and Patterns",
   "problems": [
@@ -55,6 +57,7 @@
  },
  {
   "set": 3,
+  "dir": "03_Primes_and_Divisors",
   "level_th": "จำนวนเฉพาะและตัวหาร",
   "level_en": "Primes and Divisors",
   "problems": [
@@ -82,6 +85,7 @@
  },
  {
   "set": 4,
+  "dir": "04_Digits_and_Number_Bases",
   "level_th": "เลขโดดและเลขฐาน",
   "level_en": "Digits and Number Bases",
   "problems": [
@@ -109,6 +113,7 @@
  },
  {
   "set": 5,
+  "dir": "05_One_Dimensional_Arrays",
   "level_th": "array หนึ่งมิติ",
   "level_en": "One-Dimensional Arrays",
   "problems": [
@@ -136,6 +141,7 @@
  },
  {
   "set": 6,
+  "dir": "06_Grids_and_2D_Arrays",
   "level_th": "array สองมิติและตาราง",
   "level_en": "Grids and 2D Arrays",
   "problems": [
@@ -163,6 +169,7 @@
  },
  {
   "set": 7,
+  "dir": "07_Strings",
   "level_th": "string",
   "level_en": "Strings",
   "problems": [
@@ -190,6 +197,7 @@
  },
  {
   "set": 8,
+  "dir": "08_Simulation_and_Calendars",
   "level_th": "simulation และปฏิทิน",
   "level_en": "Simulation and Calendars",
   "problems": [
@@ -217,6 +225,7 @@
  },
  {
   "set": 9,
+  "dir": "09_Sets_Matrices_and_Logic",
   "level_th": "set, matrix และตรรกศาสตร์",
   "level_en": "Sets, Matrices and Logic",
   "problems": [
@@ -244,6 +253,7 @@
  },
  {
   "set": 10,
+  "dir": "10_Recurrences_and_Counting",
   "level_th": "ความสัมพันธ์เวียนเกิดและการนับ",
   "level_en": "Recurrences and Counting",
   "problems": [
@@ -271,6 +281,7 @@
  },
  {
   "set": 11,
+  "dir": "11_Sorting",
   "level_th": "การเรียงลำดับ",
   "level_en": "Sorting",
   "problems": [
@@ -298,6 +309,7 @@
  },
  {
   "set": 12,
+  "dir": "12_Stacks_and_Queues",
   "level_th": "stack และ queue",
   "level_en": "Stacks and Queues",
   "problems": [
@@ -325,6 +337,7 @@
  },
  {
   "set": 13,
+  "dir": "13_Maps_and_Sets",
   "level_th": "map และ set",
   "level_en": "Maps and Sets",
   "problems": [

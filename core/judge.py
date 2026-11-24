@@ -3,15 +3,22 @@
 POSN Camp 1 Practice Judge
 ==========================
 
-Usage (inside a Topic_K folder, e.g. Topic_3, with the judge in ../Judge)
-  python3 ../Judge/judge.py                    judge the whole topic (1.cpp ... 20.cpp in this folder)
-  python3 ../Judge/judge.py 5.cpp              judge problem 5 of this topic   (or just: python3 ../Judge/judge.py 5)
+Layout of the package: one folder per problem, holding its code file and its statement PDF
+  04_Digits_and_Number_Bases/05/04-05.cpp      topic 4, problem 5
+
+Usage (the judge is in Judge/ next to the topic folders)
+  python3 ../../Judge/judge.py                 inside a problem folder (04_Digits_and_Number_Bases/05): judge that problem
+  python3 ../Judge/judge.py                    inside a topic folder: judge the whole topic
+  python3 ../Judge/judge.py 5                  inside a topic folder: judge problem 5 (also 05)
+  python3 <path>/Judge/judge.py FILE.cpp       anywhere: the problem comes from the file's name (04-05.cpp) or from
+                                               its folder (04_Digits_and_Number_Bases/05/)
 
 Usage (anywhere)
   python3 judge.py SOLUTION.cpp K-P            judge one solution for topic K, problem P   (e.g. 3-5)
-  python3 judge.py --set K FOLDER              judge a whole practice topic (files 1.cpp ... 20.cpp in FOLDER)
+  python3 judge.py --set K FOLDER              judge a whole practice topic (FOLDER laid out like a topic folder)
   python3 judge.py --set K                     show the problems of practice topic K
   python3 judge.py --list                      list all topics and problems
+(The judge also knows the C2-style "Mixed sets" (00_Mixed/M01/3/M01-3.cpp); C1 has none today.)
 
 Options
   --tl SECONDS     time limit per test (default 1.0)
@@ -26,6 +33,7 @@ Options
 Requirements: Python 3.7+ and g++ in PATH (Linux / macOS / Windows).
 Output comparison: line by line, ignoring trailing spaces and trailing empty lines.
 Score: share of tests passed (with subtasks: each subtask's points x share of its tests passed).
+Compiled programs go to Judge/.build/ (removed after the run), never into a topic or problem folder.
 """
 import glob
 import hashlib
@@ -136,6 +144,8 @@ def bar(st, frac, width=24):
 
 def stars(st, tier):
     ch = st.chars
+    if not tier:                        # a Mixed set shows no level
+        return "   "
     return st.yellow(ch["star"] * tier) + st.dim(ch["nostar"] * (3 - tier))
 
 
@@ -194,7 +204,7 @@ class AsciiOut:
 
 
 # ----------------------------------------------------------------------------- data
-# test data folders Topic_K/P, first found wins: Judge/problems/batch (student package), ../problems/batch
+# test data folders <topic>/P, first found wins: Judge/problems/batch (student package), ../problems/batch
 # (judge.py run from core/ in the repo), Judge/tests (older student packages)
 DATA_DIRS = (os.path.join(ROOT, "problems", "batch"),
              os.path.normpath(os.path.join(ROOT, os.pardir, "problems", "batch")),
@@ -215,6 +225,33 @@ def load_meta():
     return {}
 
 
+def set_of(k, sets=None):
+    """The topic numbered k in sets.json ("set": k), else None. Older packages list topics 1..K in order."""
+    sets = load_sets() if sets is None else sets
+    for s in sets:
+        if s.get("set") == k:
+            return s
+    return None
+
+
+def is_mixed(s):
+    """A Mixed set (sets.json "group": "Mixed", folder 00_Mixed/M01 ...): problems of different topics, no topic shown."""
+    return s.get("group") == "Mixed"
+
+
+MIXED_ROOT = "00_Mixed"     # the package folder of all Mixed sets (sorts first); sets.json "dir" is M01 ...
+
+
+def set_folder(s):
+    """The package folder of a topic or Mixed set: 04_Digits_and_Number_Bases, 00_Mixed/M01 (tools/layout.py folder)."""
+    return f"{MIXED_ROOT}/{s.get('dir')}" if is_mixed(s) else str(s.get("dir", f"Topic_{s['set']}"))
+
+
+def set_label(s):
+    """"Topic 4", or "Mixed M01" for a Mixed set."""
+    return f"Mixed {s.get('dir', s['set'])}" if is_mixed(s) else f"Topic {s['set']}"
+
+
 def load_sets():
     p = data_file("sets.json")
     if os.path.exists(p):
@@ -223,8 +260,61 @@ def load_sets():
     return []
 
 
+# One folder per problem (v4.0): <topic folder>/<slot>/<prefix>-<slot>.cpp, e.g. 04_Digits_and_Number_Bases/05/04-05.cpp and
+# 00_Mixed/M01/3/M01-3.cpp. The slot is the problem's number in the topic: two digits in a topic, one digit in a Mixed set.
+# tools/layout.py in the repo builds the package with the same names (the regression test compares them).
+CODE_NAME = re.compile(r"^([0-9]{1,2}|[Mm][0-9]{1,2})-([0-9]{1,2})\.cpp$")
+
+
+def set_prefix(s):
+    """The first part of a code file's name: "04" for topic 4, "M01" for a Mixed set."""
+    return str(s.get("dir")) if is_mixed(s) else f"{s['set']:02d}"
+
+
+def slot_name(s, i):
+    """The folder of problem i inside its topic folder: "05" (topics), "5" (Mixed sets)."""
+    return str(i) if is_mixed(s) else f"{i:02d}"
+
+
+def code_name(s, i):
+    """The code file of problem i: 04-05.cpp, M01-3.cpp."""
+    return f"{set_prefix(s)}-{slot_name(s, i)}.cpp"
+
+
+def code_path(folder, s, i):
+    """Where problem i's code file is inside the topic folder `folder`."""
+    return os.path.join(folder, slot_name(s, i), code_name(s, i))
+
+
+def problem_of_name(name):
+    """(set, i) for a code file name such as 04-05.cpp or M01-3.cpp (4-5.cpp too), else None."""
+    m = CODE_NAME.match(name)
+    if not m:
+        return None
+    key, i = m.group(1), int(m.group(2))
+    for s in load_sets():
+        if is_mixed(s) != key[0].isdigit() and (
+                (is_mixed(s) and s.get("dir") == f"M{int(key[1:]):02d}") or
+                (not is_mixed(s) and s.get("set") == int(key))):
+            return (s, i) if 1 <= i <= len(s["problems"]) else None
+    return None
+
+
+def problem_of_folder(folder):
+    """(set, i) when folder is a problem folder (04_Digits_and_Number_Bases/05, 00_Mixed/M01/3; "5" works too), else None."""
+    d = os.path.abspath(folder).rstrip("/\\")
+    base = os.path.basename(d)
+    if not base.isdecimal():
+        return None
+    k = topic_set_of(os.path.dirname(d))
+    s = set_of(k) if k is not None else None
+    if s is None or not 1 <= int(base) <= len(s["problems"]):
+        return None
+    return s, int(base)
+
+
 def student_layout():
-    """True when the test data is in Topic_K/P folders (student package or repo), not the source tree's work/."""
+    """True when the test data is in <topic>/P folders (student package or repo), not the source tree's work/."""
     return any(os.path.isdir(d) for d in DATA_DIRS)
 
 
@@ -248,11 +338,16 @@ def has_tests(d):
 
 def find_problem(arg, meta):
     parts = arg.split("-")
+    m = re.match(r"^[Mm]([0-9]{1,2})$", parts[0]) if len(parts) == 2 else None
+    if m and parts[1].isdecimal():      # M01-3: problem 3 of the Mixed set M01
+        hit = [s for s in load_sets() if is_mixed(s) and s.get("dir") == f"M{int(m.group(1)):02d}"]
+        return find_problem(f"{hit[0]['set']}-{parts[1]}", meta) if hit else (None, None)
     if len(parts) == 2 and all(x.isdecimal() for x in parts):
         k, p = int(parts[0]), int(parts[1])
         sets = load_sets()
-        if 1 <= k <= len(sets) and 1 <= p <= len(sets[k - 1]["problems"]):
-            return find_problem(str(sets[k - 1]["problems"][p - 1]), meta)
+        s = set_of(k, sets)
+        if s is not None and 1 <= p <= len(s["problems"]):
+            return find_problem(str(s["problems"][p - 1]), meta)
         return None, None
     if arg.isdecimal():                 # a bank id: never a folder of the current directory
         n = int(arg)
@@ -371,7 +466,7 @@ def expected_matches(fin, got, man_out):
 def where_in_sets(num):
     for s in load_sets():
         if num in s["problems"]:
-            return f"Topic {s['set']} · #{s['problems'].index(num) + 1}"
+            return f"{set_label(s)} · #{s['problems'].index(num) + 1}"
     return f"{num:02d}" if num is not None else "?"
 
 
@@ -511,6 +606,24 @@ def compile_source(src, outdir):
                    "(<iostream>, <vector>, ...) or install GNU g++.", ""] + msg
         return None, dt, msg or [f"g++ exited with code {p.returncode}"], []
     return exe, dt, [], [ln for ln in text.splitlines() if ": warning:" in ln]
+
+
+BUILD_DIR = os.path.join(ROOT, ".build")    # Judge/.build/: compiled programs of the run in progress
+BUILD_KEEP = 24 * 3600                      # seconds; an older sub-folder was left by a run that was killed
+
+
+def make_build_dir():
+    """A fresh folder for this run's compiled program: Judge/.build/<new>, or one in the system temp folder when
+    Judge/ cannot be written. Nothing is ever compiled into a topic or problem folder."""
+    try:
+        os.makedirs(BUILD_DIR, exist_ok=True)
+        for name in os.listdir(BUILD_DIR):          # left-overs of a run that was killed
+            d = os.path.join(BUILD_DIR, name)
+            if time.time() - os.path.getmtime(d) > BUILD_KEEP:
+                shutil.rmtree(d, ignore_errors=True)
+        return tempfile.mkdtemp(prefix="run_", dir=BUILD_DIR)
+    except OSError:
+        return tempfile.mkdtemp(prefix="judge_")
 
 
 def compiler_text(out, src_abs):
@@ -862,7 +975,7 @@ COL = 26            # width of the "expected" and "your output" columns
 
 
 def rel_path(p):
-    """p relative to the current folder when that is shorter (e.g. ../Judge/tests/Topic_3/5/01.in)."""
+    """p relative to the current folder when that is shorter (e.g. ../../Judge/problems/batch/04_Digits_and_Number_Bases/5/01.in)."""
     try:
         r = os.path.relpath(p)
     except ValueError:          # Windows: another drive
@@ -1116,7 +1229,7 @@ def judge_one(src, pdir, num, meta, st, tl, show_diff, stop):
         print()
         return 0
     print("  " + st.dim("Compiling ..."), end="" if st.tty else "\n", flush=True)
-    tmp = tempfile.mkdtemp(prefix="judge_")
+    tmp = make_build_dir()
     try:
         exe, ct, msg, warns = compile_source(src, tmp)
         print("\r  " if st.tty else "  ", end="")
@@ -1188,14 +1301,18 @@ def summary(st, passed, total, results, tl):
 
 def cmd_list(meta, st):
     sets = load_sets()
+    sets = [s for s in sets if is_mixed(s)] + [s for s in sets if not is_mixed(s)]     # as on disk: 00_Mixed first
+    mixed = sum(1 for s in sets if is_mixed(s))
     box(st, [st.bold(st.cyan("POSN Camp 1 · Practice topics")),
-             f"{len(sets)} topics · {sum(len(s['problems']) for s in sets)} problems"], st.dim)
+             f"{len(sets) - mixed} topics" + (f" · {mixed} mixed sets" if mixed else "")
+             + f" · {sum(len(s['problems']) for s in sets)} problems"], st.dim)
     for s in sets:
         print()
-        print("  " + st.bold(f"Topic {s['set']}") + st.dim(f"  {s.get('level_en', '')}"))
+        print("  " + st.bold(set_label(s)) + st.dim(f"  {s.get('level_en', '')}")
+              + st.dim(f"   {set_folder(s)}/{slot_name(s, 1)} ... {slot_name(s, len(s['problems']))}"))
         for i, n in enumerate(s["problems"], 1):
             m = meta.get(n, {})
-            print(f"    {s['set']}-{i:<3} {stars(st, m.get('tier', 0))}  {m.get('en', '?')}")
+            print(f"    {code_name(s, i)[:-4]:<6} {stars(st, m.get('tier', 0))}  {m.get('en', '?')}")
 
 
 TEMPLATE_WORDS = ("#include <bits/stdc++.h> using namespace std; int32_t main() { "
@@ -1227,15 +1344,15 @@ def is_template(src):
 
 
 def cmd_set(k, folder, meta, sets, st, tl, show_diff):
-    if not (1 <= k <= len(sets)):
-        print(st.red(f"Topic {k} does not exist (1-{len(sets)})."))
+    if set_of(k, sets) is None:
+        print(st.red(f"Topic {k} does not exist (1-{max_topic(sets)}; see --list)."))
         return 1
     if folder is not None and not os.path.isdir(folder):
         print(st.red(f"Folder not found: {folder}"))
         return 1
-    s = sets[k - 1]
+    s = set_of(k, sets)
     probs = s["problems"]
-    head = [title(st, f"POSN Camp 1 · Practice Topic {k}"),
+    head = [title(st, f"POSN Camp 1 · Practice {set_label(s)}"),
             f"{s.get('level_en', '')}",
             f"{len(probs)} problems · {100 * len(probs)} points · easy to hard"]
     box(st, head, st.dim)
@@ -1246,10 +1363,11 @@ def cmd_set(k, folder, meta, sets, st, tl, show_diff):
     if folder is None:
         print()
         if student_layout():
-            print(st.dim(f"  Save your solutions as 1.cpp ... {len(probs)}.cpp in folder Topic_{k}, then run there:"))
-            print(f"  {PY} ../Judge/judge.py")
+            print(st.dim(f"  Each problem has its folder: write problem 1 in {topic_folder(k)}/{slot_name(s, 1)}/{code_name(s, 1)}"))
+            print(st.dim(f"  (... {code_name(s, len(probs))}), then run in the folder {topic_folder(k)}:"))
+            print(f"  {PY} {'../' * len(topic_folder(k).split('/'))}Judge/judge.py")
         else:
-            print(st.dim(f"  Save your solutions as 1.cpp ... {len(probs)}.cpp in one folder, then run:"))
+            print(st.dim(f"  Lay FOLDER out like a topic folder ({slot_name(s, 1)}/{code_name(s, 1)} ...), then run:"))
             print(f"  {PY} judge.py --set {k} FOLDER")
         return 0
     scores = []
@@ -1257,15 +1375,16 @@ def cmd_set(k, folder, meta, sets, st, tl, show_diff):
     print("  " + st.dim("legend  ") + st.green(st.chars["ok"]) + st.dim(" accepted   ") + st.red("W") + st.dim(" wrong answer   ")
           + st.yellow("T") + st.dim(" time limit   ") + st.magenta("R") + st.dim(" runtime error   ") + st.blue("M") + st.dim(" memory"))
     for i, n in enumerate(probs, 1):
-        src = os.path.join(folder, f"{i}.cpp")
+        src = code_path(folder, s, i)
+        where = f"{slot_name(s, i)}/{code_name(s, i)}"
         print()
         rule(st, f"Problem {i} · {meta.get(n, {}).get('en', '?')}")
         if not os.path.isfile(src):
-            print("  " + st.dim(f"{i}.cpp not found - skipped (0 points)"))
+            print("  " + st.dim(f"{where} not found - skipped (0 points)"))
             scores.append(0)
             continue
         if is_template(src):
-            print("  " + st.dim(f"{i}.cpp is still empty - skipped (0 points)"))
+            print("  " + st.dim(f"{where} is still empty - skipped (0 points)"))
             scores.append(0)
             continue
         pdir, _ = find_problem(str(n), meta)
@@ -1274,7 +1393,7 @@ def cmd_set(k, folder, meta, sets, st, tl, show_diff):
             print("  " + st.red(f"Test data for problem {n} not found - skipped"))
             scores.append(0)
             continue
-        tmp = tempfile.mkdtemp(prefix="judge_")
+        tmp = make_build_dir()
         try:
             exe, _, msg, warns = compile_source(src, tmp)
             if not exe:
@@ -1309,13 +1428,32 @@ def cmd_set(k, folder, meta, sets, st, tl, show_diff):
     return 0
 
 
-TOPIC_DIR = re.compile(r"^topic[ _-]?0*([0-9]+)$", re.IGNORECASE)
+TOPIC_DIR = re.compile(r"^([0-9]{2})_[A-Za-z0-9_]+")     # v4 topic folders: 04_Digits_and_Number_Bases (also "... - Copy")
+MIXED_DIR = re.compile(r"^(M[0-9]{2})(?![A-Za-z0-9_])")  # Mixed set folders: M01 (also "M01 - Copy")
+
+
+def max_topic(sets):
+    """The largest topic number (Mixed sets, numbered 41 and up, are not counted)."""
+    return max([x.get("set", 0) for x in sets if not is_mixed(x)] or [0])
+
+
+def topic_folder(k):
+    """The package folder of topic k (04_Digits_and_Number_Bases; a Mixed set: 00_Mixed/M01)."""
+    s = set_of(k)
+    return set_folder(s) if s is not None else f"Topic_{k}"
 
 
 def topic_set_of(folder):
-    """Set number K of a folder named Topic_K (Topic_3, topic-03, ...), else None."""
-    m = TOPIC_DIR.match(os.path.basename(os.path.abspath(folder).rstrip("/\\")))
-    return int(m.group(1)) if m else None
+    """Topic number K of a topic folder (04_Digits_and_Number_Bases -> 4, 00_Mixed/M01 -> its set number), else None."""
+    base = os.path.basename(os.path.abspath(folder).rstrip("/\\"))
+    mx = MIXED_DIR.match(base)
+    if mx:                              # M01 -> the set whose folder (sets.json "dir") is M01
+        return next((s["set"] for s in load_sets() if is_mixed(s) and s.get("dir") == mx.group(1)), None)
+    m = TOPIC_DIR.match(base)
+    if not m:
+        return None
+    k = int(m.group(1))
+    return k if set_of(k) is not None else None
 
 
 def prog_name():
@@ -1324,14 +1462,23 @@ def prog_name():
 
 
 def not_a_topic_folder(st, folder, name):
-    """The set number comes from the folder name Topic_K; explain what to do when the folder has another name."""
+    """The problem comes from the file name (04-05.cpp) or the folders (04_Digits_and_Number_Bases/05); say what to do when
+    neither tells it."""
     base = os.path.basename(os.path.abspath(folder).rstrip("/\\"))
-    print(st.red(f"Cannot tell which topic this is: the folder '{base}' is not named Topic_K (e.g. Topic_3)."))
-    print(st.dim("  Rename the folder to Topic_K (K = topic number), or give the topic yourself, e.g. for topic 3:"))
+    old = re.match(r"^Topic_([0-9]+)$", base)
+    if old and set_of(int(old.group(1))) is not None and set_of(int(old.group(1))).get("dir"):
+        k = int(old.group(1))
+        print(st.yellow(f"Since v4.0 topic {k} is the folder {topic_folder(k)}, with one folder per problem"))
+        print(st.yellow(f"  (problem 5: {topic_folder(k)}/{code_path('', set_of(k), 5).lstrip('/')}). "
+                        "Your written files moved there; this old folder is no longer used."))
+    print(st.red(f"Cannot tell which problem this is from the folder '{base}'" + (f" and the file '{name}'." if name else ".")))
+    print(st.dim("  A problem's code file is <topic>/<problem>/<topic no.>-<problem>.cpp, e.g. 04_Digits_and_Number_Bases/05/04-05.cpp."))
+    print(st.dim("  Put the file back there (do not rename the folders or the .cpp files), or give the problem yourself,"))
+    print(st.dim("  e.g. topic 4, problem 5:"))
     if name is None:
-        print(f"  {PY} {prog_name()} --set 3 .")
+        print(f"  {PY} {prog_name()} --set 4 .")
     else:
-        print(f"  {PY} {prog_name()} \"{name}\" 3-{name[:-4] if name[:-4].isdecimal() else 5}")
+        print(f"  {PY} {prog_name()} \"{name}\" 4-5")
     return 1
 
 
@@ -1391,6 +1538,51 @@ def self_update(st, argv):
         return None
 
 
+MOVED = []                              # [(from, to)] moved by show_moves in this run (paths from the package folder)
+
+
+def moved_to(path):
+    """Where this run's moves took the file at path, or None."""
+    rel = os.path.relpath(os.path.abspath(path), os.path.dirname(ROOT)).replace(os.sep, "/")
+    return next((dst for src, dst in MOVED if src == rel), None)
+
+
+def show_moves(st):
+    """After an update that moved or replaced problems, the student's written files follow their problems (once).
+    From the Topic_K layout (before 4.0): every written N.cpp goes to its problem's folder, and the old Topic_K folders
+    are tidied (updater.tidy_old_folders)."""
+    if updater is None or not hasattr(updater, "follow_moves") or not student_layout():
+        return
+    moved = updater.follow_moves(ROOT)
+    tidied = list(getattr(updater, "TIDIED", []))
+    if not moved and not tidied:
+        return
+    if moved:
+        MOVED.extend((src, dst) for src, dst, _ in moved)
+        print("  " + st.yellow(st.bold("Problems changed in this update: your written files moved with their problems")))
+        w = max(len(src) for src, _, _ in moved)
+        for src, dst, clash in moved:
+            print("    " + f"{src:<{w}} -> {dst}" + (st.yellow("   (the planned place already held your code)") if clash else ""))
+    if tidied:
+        print("  " + st.yellow(st.bold("Since v4.0 every problem has its own folder, e.g. 03_Primes_and_Divisors/05/03-05.cpp")))
+        for folder, what in tidied:
+            print("    " + f"{folder:<9} " + {"removed": "removed (nothing of yours was left in it)",
+                                             "empty": "now empty (the judge was running in it): you can delete it"}.get(
+                what, f"kept: it holds other files of yours (see {what})"))
+    print("  " + st.dim("(nothing you wrote was deleted or overwritten; a replaced problem's file is in <topic>/old/)"))
+
+
+def finish_bootstrap(st):
+    """An updater before 4.0 could install only the judge itself (its path rules reject the new folders): this run's
+    updater adds the new topic and problem folders at once, even right after the restart (JUDGE_NO_UPDATE) or a
+    recent check."""
+    if updater is None or not hasattr(updater, "bootstrapped") or not updater.bootstrapped(ROOT):
+        return
+    r = updater.check(ROOT, notify=lambda text: print("  " + st.dim(text), flush=True))
+    if r.status == "updated":
+        print("  " + st.dim(f"Judge {r.message}: the new topic and problem folders are in place"))
+
+
 def main():
     argv = sys.argv[1:]
     original_argv = list(argv)
@@ -1437,6 +1629,8 @@ def main():
     code = self_update(st, original_argv)
     if code is not None:
         return code
+    finish_bootstrap(st)
+    show_moves(st)
     meta = load_meta()
     if os.name != "nt":
         raise_stack_limit()     # Windows: the stack size is set when linking (compile_source)
@@ -1475,40 +1669,52 @@ def main():
             return 1
         return cmd_set(int(opts["--set"]), pos[0] if pos else None, meta, load_sets(), st, tl, show_diff)
     if not pos:
-        k = topic_set_of(os.getcwd())
-        if k is None:
-            if glob.glob("[1-9].cpp"):  # a topic folder that was copied or renamed, e.g. "Topic_3 - Copy"
-                return not_a_topic_folder(st, os.getcwd(), None)
+        here = problem_of_folder(os.getcwd())
+        if here is not None:            # inside a problem folder (04_Digits_and_Number_Bases/05): judge its code file
+            pos = [code_name(*here)]
+        elif topic_set_of(os.getcwd()) is not None:
+            pos = ["."]                 # inside a topic folder: judge the whole topic
+        elif glob.glob("*.cpp"):        # e.g. a renamed folder
+            return not_a_topic_folder(st, os.getcwd(), None)
+        else:
             return usage()
-        pos = ["."]                     # run inside Topic_K: judge the whole set
     if len(pos) == 1:
         a = pos[0]
-        if a.isdecimal() and not os.path.exists(a) and topic_set_of(os.getcwd()) is not None:
-            a = pos[0] = f"{int(a)}.cpp"    # inside Topic_3: 'judge.py 5' = 'judge.py 5.cpp' (like make 5 / judge 5)
+        cwd_set = set_of(topic_set_of(os.getcwd())) if topic_set_of(os.getcwd()) is not None else None
+        if a.isdecimal() and not os.path.exists(a) and cwd_set is not None and 1 <= int(a) <= len(cwd_set["problems"]):
+            a = pos[0] = code_path(".", cwd_set, int(a))    # inside 04_Digits_and_Number_Bases: 'judge.py 5' (like make 5)
+        elif a.isdecimal() and os.path.isdir(a) and cwd_set is not None and problem_of_folder(a) is not None:
+            a = pos[0] = code_path(".", *problem_of_folder(a))     # 'judge.py 05' inside the topic folder
+        elif os.path.isdir(a) and problem_of_folder(a) is not None:
+            a = pos[0] = os.path.join(a, code_name(*problem_of_folder(a)))      # judge.py 04_Digits_and_Number_Bases/05
         k = topic_set_of(a) if os.path.isdir(a) else None
-        if k is not None:               # judge.py Topic_3  ->  --set 3 Topic_3
+        if k is not None:               # judge.py 04_Digits_and_Number_Bases  ->  --set 4 04_Digits_and_Number_Bases
             if not shutil.which("g++"):
                 print(st.red("g++ not found. Please install a C++ compiler and add it to PATH."))
                 return 1
             return cmd_set(k, a, meta, load_sets(), st, tl, show_diff)
-        k = topic_set_of(os.path.dirname(os.path.abspath(a))) if os.path.isfile(a) else None
         name = os.path.basename(a)
-        if k is not None and name.lower().endswith(".cpp") and name[:-4].isdecimal():
-            pos = [a, f"{k}-{int(name[:-4])}"]      # Topic_3/5.cpp  ->  5.cpp 3-5
-        elif not os.path.exists(a) and (a.lower().endswith(".cpp") or topic_set_of(os.getcwd()) is not None):
+        hit = None
+        if name.lower().endswith(".cpp"):       # the name first (04-05.cpp), then the folder (04_Digits_and_Number_Bases/05/)
+            hit = problem_of_name(name) or problem_of_folder(os.path.dirname(os.path.abspath(a)))
+        if hit is not None and os.path.isfile(a):
+            pos = [a, f"{hit[0]['set']}-{hit[1]}"]
+        elif not os.path.exists(a) and (a.lower().endswith(".cpp") or cwd_set is not None
+                                        or problem_of_folder(os.getcwd()) is not None):
             print(st.red(f"Source file not found: {a}"))
-            print(st.dim("  Check the file name (e.g. 5.cpp, not 5.cpp.txt) and that you are in the Topic_K folder."))
+            dst = moved_to(a)
+            if dst:
+                print(st.yellow(f"  It just moved with its problem to {dst}: open it there."))
+            else:
+                print(st.dim("  A problem's code file is <topic>/<problem>/<topic no.>-<problem>.cpp, e.g. "
+                             "04_Digits_and_Number_Bases/05/04-05.cpp"))
+                print(st.dim("  (check the name: 04-05.cpp, not 04-05.cpp.txt)."))
             return 1
         elif os.path.isfile(a) and name.lower().endswith(".cpp"):
-            if k is None:               # e.g. Topic_3 - Copy/5.cpp
-                return not_a_topic_folder(st, os.path.dirname(os.path.abspath(a)), name)
-            print(st.red(f"Cannot tell the problem number from the file name '{name}'."))   # e.g. 5_brute.cpp
-            print(st.dim(f"  Name it 1.cpp, 2.cpp, ..., or give the problem as K-P, e.g.:"))
-            print(f"  {PY} {prog_name()} \"{name}\" {k}-5")
-            return 1
+            return not_a_topic_folder(st, os.path.dirname(os.path.abspath(a)), name)
         else:
             return usage("expected SOLUTION.cpp and a problem (e.g. 3-5), "
-                         "or run it inside a Topic_K folder (files 1.cpp, 2.cpp, ...)")
+                         "or run it inside a problem folder such as 04_Digits_and_Number_Bases/05")
     if len(pos) != 2:
         return usage("expected SOLUTION.cpp and a problem (e.g. 3-5)")
     src, parg = pos
@@ -1517,17 +1723,22 @@ def main():
         src, parg = parg, src           # arguments given in the other order
     if not os.path.isfile(src):
         print(st.red(f"Source file not found: {src}"))
+        if moved_to(src):
+            print(st.yellow(f"  It just moved with its problem to {moved_to(src)}: open it there."))
         return 1
     if student_layout() and parg.isdecimal():
-        k = topic_set_of(os.path.dirname(os.path.abspath(src)))
+        d = os.path.dirname(os.path.abspath(src))
+        k = topic_set_of(d)
+        if k is None and problem_of_folder(d) is not None:
+            k = problem_of_folder(d)[0]["set"]
         if k is None:
             return usage(f"use K-P to name a problem (e.g. 3-{parg} for topic 3, problem {parg})")
-        parg = f"{k}-{int(parg)}"         # inside Topic_3: '5.cpp 5' means problem 3-5
+        parg = f"{k}-{int(parg)}"         # inside 04_Digits_and_Number_Bases: 'x.cpp 5' means problem 4-5
     pdir, num = find_problem(parg, meta)
     if not pdir:
         sets = load_sets()
         print(st.red(f"Problem not found: {parg}"))
-        print(st.dim(f"  Use K-P with topic K = 1-{len(sets)} and problem P = 1-{max(len(s['problems']) for s in sets)} (e.g. 3-5); see --list."))
+        print(st.dim(f"  Use K-P with topic K = 1-{max_topic(sets)} and problem P = 1-{max(len(s['problems']) for s in sets)} (e.g. 3-5); see --list."))
         return 1
     if not shutil.which("g++"):
         print(st.red("g++ not found. Please install a C++ compiler and add it to PATH."))

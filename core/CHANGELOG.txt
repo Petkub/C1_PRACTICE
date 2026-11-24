@@ -1,5 +1,12 @@
 POSN Practice Judge - changes
 
+4.0  One folder per problem: 03_Primes_and_Divisors/05/03-05.cpp (your code) next to 05_<Title>.pdf (that problem's
+     statement alone); the whole topic is still in Problems_03_Primes_and_Divisors.pdf. Topic folders have English
+     names 01_Conditions_and_Arithmetic ... 13_Maps_and_Sets. The update moves every file you wrote
+     (Topic_3/5.cpp -> 03_Primes_and_Divisors/05/03-05.cpp) and prints each move; nothing is overwritten or
+     deleted. An old Topic_K folder is removed when nothing of yours is left in it, else it stays with
+     README_MOVED.txt. Judge a problem with Ctrl+Shift+B, or make 5 / judge 5 in the topic folder.
+     Programs are compiled in Judge/.build/, never in your folders. Problems and tests are unchanged.
 3.4  New sets come with empty 1.cpp, 2.cpp, ... (your existing files are never changed); judging an empty file says so.
 3.3  A big test left over from an older version of a problem is rebuilt, so it is never judged with old data.
 3.2  Topic PDFs: the cover of Topics 12 and 13 fits on one page again, and sample boxes with long lines are
