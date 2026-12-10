@@ -66,7 +66,7 @@
 "create_only": {},
 "files": {
 "CHANGELOG.txt": "14cbeb4cb45f9638714681788470a66819724f4860ab0035124c1d36090ac846",
-"README.txt": "3af143ad0f3813bec691ec5437f86fcbf3031c7cdc03401f699b93717b82d78f",
+"README.txt": "5eb5b2a2fdd1fa06af3fe41efacd64130723d1e3527fc6edf04c7596571f6e44",
 "include/bits/stdc++.h": "1545f1f4b55b3acb866effca73203f3a9131773f147331cbf4e983ebf36d6cc9",
 "judge.cmd": "84038f11038804a85edc6df3e3c64f10a72891fad6b98ac7a7ae08e358ed7f44",
 "judge.py": "ae50c640df2e6bf708a6460504d56ff1a6b08549cf9a11149bf9f4da334ed2a4",
@@ -8786,7 +8786,7 @@
 "student/.vscode/tasks.json"
 ],
 "README.txt": [
-"53b520493d7343ba8662bc145960ccc73ea863a2170dedced70d464bcd2419e3",
+"f1430177a3f9a040ada2ff67869694c8eef122be64662bb19ce5bef8676a1769",
 "student/README.txt"
 ]
 },
@@ -9895,7 +9895,7 @@
 },
 "files": {
 "CHANGELOG.txt": "14cbeb4cb45f9638714681788470a66819724f4860ab0035124c1d36090ac846",
-"README.txt": "3af143ad0f3813bec691ec5437f86fcbf3031c7cdc03401f699b93717b82d78f",
+"README.txt": "5eb5b2a2fdd1fa06af3fe41efacd64130723d1e3527fc6edf04c7596571f6e44",
 "include/bits/stdc++.h": "1545f1f4b55b3acb866effca73203f3a9131773f147331cbf4e983ebf36d6cc9",
 "judge.cmd": "84038f11038804a85edc6df3e3c64f10a72891fad6b98ac7a7ae08e358ed7f44",
 "judge.py": "ae50c640df2e6bf708a6460504d56ff1a6b08549cf9a11149bf9f4da334ed2a4",
@@ -18695,7 +18695,7 @@
 "student/01_Conditions_and_Arithmetic/20/20_Equal_Full_Boxes.pdf"
 ],
 "01_Conditions_and_Arithmetic/Makefile": [
-"837bb8fb80fb64f17d653f77e3af6d4bc052f4ce9d7e930667675ff264ba2066",
+"9091175deda55305fc389c25c8bbe45fdfa13ebbce649f7e958fda9d93082a64",
 "student/set_files/Makefile"
 ],
 "01_Conditions_and_Arithmetic/Problems_01_Conditions_and_Arithmetic.pdf": [
@@ -18703,7 +18703,7 @@
 "student/01_Conditions_and_Arithmetic/Problems_01_Conditions_and_Arithmetic.pdf"
 ],
 "01_Conditions_and_Arithmetic/judge.bat": [
-"1d544e1da38eb0d709cca7c7a2505d2563854827c4e963fdc18c56172a13a72e",
+"ff1410b84825655171a0ae5faa305fc5d8bc07b6fafd595c168d500552399c40",
 "student/set_files/judge.bat"
 ],
 "02_Loops_and_Patterns/01/01_Starburst.pdf": [
@@ -18787,7 +18787,7 @@
 "student/02_Loops_and_Patterns/20/20_SelfCounting_Sequence.pdf"
 ],
 "02_Loops_and_Patterns/Makefile": [
-"837bb8fb80fb64f17d653f77e3af6d4bc052f4ce9d7e930667675ff264ba2066",
+"9091175deda55305fc389c25c8bbe45fdfa13ebbce649f7e958fda9d93082a64",
 "student/set_files/Makefile"
 ],
 "02_Loops_and_Patterns/Problems_02_Loops_and_Patterns.pdf": [
@@ -18795,7 +18795,7 @@
 "student/02_Loops_and_Patterns/Problems_02_Loops_and_Patterns.pdf"
 ],
 "02_Loops_and_Patterns/judge.bat": [
-"1d544e1da38eb0d709cca7c7a2505d2563854827c4e963fdc18c56172a13a72e",
+"ff1410b84825655171a0ae5faa305fc5d8bc07b6fafd595c168d500552399c40",
 "student/set_files/judge.bat"
 ],
 "03_Primes_and_Divisors/01/01_Primes_in_a_Range.pdf": [
@@ -18879,7 +18879,7 @@
 "student/03_Primes_and_Divisors/20/20_GCD_Sum.pdf"
 ],
 "03_Primes_and_Divisors/Makefile": [
-"837bb8fb80fb64f17d653f77e3af6d4bc052f4ce9d7e930667675ff264ba2066",
+"9091175deda55305fc389c25c8bbe45fdfa13ebbce649f7e958fda9d93082a64",
 "student/set_files/Makefile"
 ],
 "03_Primes_and_Divisors/Problems_03_Primes_and_Divisors.pdf": [
@@ -18887,7 +18887,7 @@
 "student/03_Primes_and_Divisors/Problems_03_Primes_and_Divisors.pdf"
 ],
 "03_Primes_and_Divisors/judge.bat": [
-"1d544e1da38eb0d709cca7c7a2505d2563854827c4e963fdc18c56172a13a72e",
+"ff1410b84825655171a0ae5faa305fc5d8bc07b6fafd595c168d500552399c40",
 "student/set_files/judge.bat"
 ],
 "04_Digits_and_Number_Bases/01/01_Next_Harshad_Number.pdf": [
@@ -18971,7 +18971,7 @@
 "student/04_Digits_and_Number_Bases/20/20_Counting_Palindromes_in_Base_b.pdf"
 ],
 "04_Digits_and_Number_Bases/Makefile": [
-"837bb8fb80fb64f17d653f77e3af6d4bc052f4ce9d7e930667675ff264ba2066",
+"9091175deda55305fc389c25c8bbe45fdfa13ebbce649f7e958fda9d93082a64",
 "student/set_files/Makefile"
 ],
 "04_Digits_and_Number_Bases/Problems_04_Digits_and_Number_Bases.pdf": [
@@ -18979,7 +18979,7 @@
 "student/04_Digits_and_Number_Bases/Problems_04_Digits_and_Number_Bases.pdf"
 ],
 "04_Digits_and_Number_Bases/judge.bat": [
-"1d544e1da38eb0d709cca7c7a2505d2563854827c4e963fdc18c56172a13a72e",
+"ff1410b84825655171a0ae5faa305fc5d8bc07b6fafd595c168d500552399c40",
 "student/set_files/judge.bat"
 ],
 "05_One_Dimensional_Arrays/01/01_Shoe_Pairs.pdf": [
@@ -19063,7 +19063,7 @@
 "student/05_One_Dimensional_Arrays/20/20_Ring_Road_Trip.pdf"
 ],
 "05_One_Dimensional_Arrays/Makefile": [
-"837bb8fb80fb64f17d653f77e3af6d4bc052f4ce9d7e930667675ff264ba2066",
+"9091175deda55305fc389c25c8bbe45fdfa13ebbce649f7e958fda9d93082a64",
 "student/set_files/Makefile"
 ],
 "05_One_Dimensional_Arrays/Problems_05_One_Dimensional_Arrays.pdf": [
@@ -19071,7 +19071,7 @@
 "student/05_One_Dimensional_Arrays/Problems_05_One_Dimensional_Arrays.pdf"
 ],
 "05_One_Dimensional_Arrays/judge.bat": [
-"1d544e1da38eb0d709cca7c7a2505d2563854827c4e963fdc18c56172a13a72e",
+"ff1410b84825655171a0ae5faa305fc5d8bc07b6fafd595c168d500552399c40",
 "student/set_files/judge.bat"
 ],
 "06_Grids_and_2D_Arrays/01/01_Cross_Cleaner.pdf": [
@@ -19155,7 +19155,7 @@
 "student/06_Grids_and_2D_Arrays/20/20_Lights_Out.pdf"
 ],
 "06_Grids_and_2D_Arrays/Makefile": [
-"837bb8fb80fb64f17d653f77e3af6d4bc052f4ce9d7e930667675ff264ba2066",
+"9091175deda55305fc389c25c8bbe45fdfa13ebbce649f7e958fda9d93082a64",
 "student/set_files/Makefile"
 ],
 "06_Grids_and_2D_Arrays/Problems_06_Grids_and_2D_Arrays.pdf": [
@@ -19163,7 +19163,7 @@
 "student/06_Grids_and_2D_Arrays/Problems_06_Grids_and_2D_Arrays.pdf"
 ],
 "06_Grids_and_2D_Arrays/judge.bat": [
-"1d544e1da38eb0d709cca7c7a2505d2563854827c4e963fdc18c56172a13a72e",
+"ff1410b84825655171a0ae5faa305fc5d8bc07b6fafd595c168d500552399c40",
 "student/set_files/judge.bat"
 ],
 "07_Strings/01/01_Password_Checker.pdf": [
@@ -19247,7 +19247,7 @@
 "student/07_Strings/20/20_Nested_Expansion.pdf"
 ],
 "07_Strings/Makefile": [
-"837bb8fb80fb64f17d653f77e3af6d4bc052f4ce9d7e930667675ff264ba2066",
+"9091175deda55305fc389c25c8bbe45fdfa13ebbce649f7e958fda9d93082a64",
 "student/set_files/Makefile"
 ],
 "07_Strings/Problems_07_Strings.pdf": [
@@ -19255,7 +19255,7 @@
 "student/07_Strings/Problems_07_Strings.pdf"
 ],
 "07_Strings/judge.bat": [
-"1d544e1da38eb0d709cca7c7a2505d2563854827c4e963fdc18c56172a13a72e",
+"ff1410b84825655171a0ae5faa305fc5d8bc07b6fafd595c168d500552399c40",
 "student/set_files/judge.bat"
 ],
 "08_Simulation_and_Calendars/01/01_Arrival_Time.pdf": [
@@ -19339,7 +19339,7 @@
 "student/08_Simulation_and_Calendars/20/20_Ants_on_a_Branch.pdf"
 ],
 "08_Simulation_and_Calendars/Makefile": [
-"837bb8fb80fb64f17d653f77e3af6d4bc052f4ce9d7e930667675ff264ba2066",
+"9091175deda55305fc389c25c8bbe45fdfa13ebbce649f7e958fda9d93082a64",
 "student/set_files/Makefile"
 ],
 "08_Simulation_and_Calendars/Problems_08_Simulation_and_Calendars.pdf": [
@@ -19347,7 +19347,7 @@
 "student/08_Simulation_and_Calendars/Problems_08_Simulation_and_Calendars.pdf"
 ],
 "08_Simulation_and_Calendars/judge.bat": [
-"1d544e1da38eb0d709cca7c7a2505d2563854827c4e963fdc18c56172a13a72e",
+"ff1410b84825655171a0ae5faa305fc5d8bc07b6fafd595c168d500552399c40",
 "student/set_files/judge.bat"
 ],
 "09_Sets_Matrices_and_Logic/01/01_Three_Clubs.pdf": [
@@ -19431,7 +19431,7 @@
 "student/09_Sets_Matrices_and_Logic/20/20_Matrix_Products_over_Ranges.pdf"
 ],
 "09_Sets_Matrices_and_Logic/Makefile": [
-"837bb8fb80fb64f17d653f77e3af6d4bc052f4ce9d7e930667675ff264ba2066",
+"9091175deda55305fc389c25c8bbe45fdfa13ebbce649f7e958fda9d93082a64",
 "student/set_files/Makefile"
 ],
 "09_Sets_Matrices_and_Logic/Problems_09_Sets_Matrices_and_Logic.pdf": [
@@ -19439,7 +19439,7 @@
 "student/09_Sets_Matrices_and_Logic/Problems_09_Sets_Matrices_and_Logic.pdf"
 ],
 "09_Sets_Matrices_and_Logic/judge.bat": [
-"1d544e1da38eb0d709cca7c7a2505d2563854827c4e963fdc18c56172a13a72e",
+"ff1410b84825655171a0ae5faa305fc5d8bc07b6fafd595c168d500552399c40",
 "student/set_files/judge.bat"
 ],
 "10_Recurrences_and_Counting/01/01_TwoTerm_Recurrence.pdf": [
@@ -19523,7 +19523,7 @@
 "student/10_Recurrences_and_Counting/20/20_Carpet_of_Thirds.pdf"
 ],
 "10_Recurrences_and_Counting/Makefile": [
-"837bb8fb80fb64f17d653f77e3af6d4bc052f4ce9d7e930667675ff264ba2066",
+"9091175deda55305fc389c25c8bbe45fdfa13ebbce649f7e958fda9d93082a64",
 "student/set_files/Makefile"
 ],
 "10_Recurrences_and_Counting/Problems_10_Recurrences_and_Counting.pdf": [
@@ -19531,7 +19531,7 @@
 "student/10_Recurrences_and_Counting/Problems_10_Recurrences_and_Counting.pdf"
 ],
 "10_Recurrences_and_Counting/judge.bat": [
-"1d544e1da38eb0d709cca7c7a2505d2563854827c4e963fdc18c56172a13a72e",
+"ff1410b84825655171a0ae5faa305fc5d8bc07b6fafd595c168d500552399c40",
 "student/set_files/judge.bat"
 ],
 "11_Sorting/01/01_Class_Photo_Line.pdf": [
@@ -19615,7 +19615,7 @@
 "student/11_Sorting/20/20_University_Admission.pdf"
 ],
 "11_Sorting/Makefile": [
-"837bb8fb80fb64f17d653f77e3af6d4bc052f4ce9d7e930667675ff264ba2066",
+"9091175deda55305fc389c25c8bbe45fdfa13ebbce649f7e958fda9d93082a64",
 "student/set_files/Makefile"
 ],
 "11_Sorting/Problems_11_Sorting.pdf": [
@@ -19623,7 +19623,7 @@
 "student/11_Sorting/Problems_11_Sorting.pdf"
 ],
 "11_Sorting/judge.bat": [
-"1d544e1da38eb0d709cca7c7a2505d2563854827c4e963fdc18c56172a13a72e",
+"ff1410b84825655171a0ae5faa305fc5d8bc07b6fafd595c168d500552399c40",
 "student/set_files/judge.bat"
 ],
 "12_Stacks_and_Queues/01/01_Plate_Stack.pdf": [
@@ -19707,7 +19707,7 @@
 "student/12_Stacks_and_Queues/20/20_People_Who_See_Each_Other.pdf"
 ],
 "12_Stacks_and_Queues/Makefile": [
-"837bb8fb80fb64f17d653f77e3af6d4bc052f4ce9d7e930667675ff264ba2066",
+"9091175deda55305fc389c25c8bbe45fdfa13ebbce649f7e958fda9d93082a64",
 "student/set_files/Makefile"
 ],
 "12_Stacks_and_Queues/Problems_12_Stacks_and_Queues.pdf": [
@@ -19715,7 +19715,7 @@
 "student/12_Stacks_and_Queues/Problems_12_Stacks_and_Queues.pdf"
 ],
 "12_Stacks_and_Queues/judge.bat": [
-"1d544e1da38eb0d709cca7c7a2505d2563854827c4e963fdc18c56172a13a72e",
+"ff1410b84825655171a0ae5faa305fc5d8bc07b6fafd595c168d500552399c40",
 "student/set_files/judge.bat"
 ],
 "13_Maps_and_Sets/01/01_Phone_Book.pdf": [
@@ -19799,7 +19799,7 @@
 "student/13_Maps_and_Sets/20/20_Autocomplete.pdf"
 ],
 "13_Maps_and_Sets/Makefile": [
-"837bb8fb80fb64f17d653f77e3af6d4bc052f4ce9d7e930667675ff264ba2066",
+"9091175deda55305fc389c25c8bbe45fdfa13ebbce649f7e958fda9d93082a64",
 "student/set_files/Makefile"
 ],
 "13_Maps_and_Sets/Problems_13_Maps_and_Sets.pdf": [
@@ -19807,11 +19807,11 @@
 "student/13_Maps_and_Sets/Problems_13_Maps_and_Sets.pdf"
 ],
 "13_Maps_and_Sets/judge.bat": [
-"1d544e1da38eb0d709cca7c7a2505d2563854827c4e963fdc18c56172a13a72e",
+"ff1410b84825655171a0ae5faa305fc5d8bc07b6fafd595c168d500552399c40",
 "student/set_files/judge.bat"
 ],
 "README.txt": [
-"53b520493d7343ba8662bc145960ccc73ea863a2170dedced70d464bcd2419e3",
+"f1430177a3f9a040ada2ff67869694c8eef122be64662bb19ce5bef8676a1769",
 "student/README.txt"
 ]
 },
