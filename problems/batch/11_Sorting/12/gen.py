@@ -1,47 +1,46 @@
-# Writes tests/NN.in for this problem. Samples first (01..05), then hidden tests.
+# Writes tests/NN.in for this problem. Samples first (01..06), then hidden tests.
 import os, random
 
-random.seed(1212)
+random.seed(1515)
 V = 10**9
 tests = []
 
-def add(rows, cmds):
-    n, m, q = len(rows), len(rows[0]), len(cmds)
-    assert 1 <= n <= 1000 and 1 <= m <= 10 and 1 <= q <= 10
-    assert all(len(r) == m and all(-V <= x <= V for x in r) for r in rows)
-    assert all(1 <= c <= m and d in "AD" for c, d in cmds)
-    s = f"{n} {m}\n" + "".join(" ".join(map(str, r)) + "\n" for r in rows)
-    s += f"{q}\n" + "".join(f"{c} {d}\n" for c, d in cmds)
-    tests.append(s)
+def add(g):
+    n = len(g)
+    assert 1 <= n <= 100_000
+    assert all(1 <= a < b <= V for a, b in g)
+    tests.append(f"{n}\n" + "".join(f"{a} {b}\n" for a, b in g))
 
-def table(n, m, lo, hi):
-    return [[random.randint(lo, hi) for _ in range(m)] for _ in range(n)]
-
-def cmds(q, m):
-    return [(random.randint(1, m), random.choice("AD")) for _ in range(q)]
+def rg(n, lo, hi, maxlen):
+    out = []
+    for _ in range(n):
+        a = random.randint(lo, hi - 1)
+        b = random.randint(a + 1, min(hi, a + maxlen))
+        out.append((a, b))
+    return out
 
 # samples
-add([[3, 10], [1, 20], [3, 5], [2, 7]], [(1, "A")])
-add([[1, 50, 7], [2, 40, 7], [1, 30, 8], [2, 20, 8]], [(1, "D"), (3, "A")])
-add([[-5]], [(1, "D")])
-add([[0, 1, 2], [0, 2, 1], [0, 1, 1]], [(2, "A")])
-add([[-3, 4], [-1, -4]], [(1, "D")])
-# hidden
-add([[V, -V], [-V, V]], [(1, "A")])
-add([[7, 7, 7]] * 1 + [[7, 7, 8], [7, 7, 7], [7, 6, 7]], [(1, "D"), (2, "D"), (3, "A")])
-# every row has the same key: nothing may move
-add([[5, i] for i in range(1, 11)], [(1, "D")] * 3 + [(1, "A")] * 3)
-add(table(30, 3, 1, 3), cmds(10, 3))
-add(table(200, 5, -2, 2), cmds(10, 5))
-# many equal keys, descending sort after ascending (breaks reverse-of-ascending)
-rows = [[random.randint(1, 4), i] for i in range(1, 1001)]
-add(rows, [(1, "A"), (1, "D")])
-add(table(1000, 10, 1, 5), cmds(10, 10))
-add(table(1000, 10, -V, V), cmds(10, 10))
-add([[random.choice([-V, 0, V]) for _ in range(10)] for _ in range(1000)], cmds(10, 10))
-add(table(1000, 1, -3, 3), [(1, "D"), (1, "A"), (1, "D")])
-add(table(999, 4, 0, 1), [(4, "A"), (3, "A"), (2, "A"), (1, "A")])
-add([[i, -i] for i in range(1000, 0, -1)], [(2, "D"), (1, "D")])
+add([(1, 4), (2, 5), (4, 6)])
+add([(1, 3), (3, 5), (3, 4)])
+add([(V - 1, V)])
+add([(7, 10)] * 4)
+add([(10, 12), (11, 13), (1, 3), (2, 4)])
+add([(1, V), (500, 501), (500, 600), (2, 3)])
+# hidden: small day ranges (brute counts every night)
+add([(1, 2)])
+add([(i, i + 1) for i in range(1, 300)])                 # chain: check-out day = next check-in day
+add([(i, i + 2) for i in range(200, 0, -1)])             # every night after the first has 2
+add([(1, 100)] + [(j, j + 1) for j in range(99, 0, -1)])
+add(rg(50, 1, 30, 10))
+add(rg(1000, 1, 500, 50))
+add(rg(2000, 1, 2000, 2000))
+# max N with small day numbers (keeps the files small), then big day numbers
+add(rg(100_000, 1, 99_999, 99_999))
+add([(i, 100_001 - i) for i in range(1, 50_001)])       # nested: peak 50000 on the night of day 50000
+add(rg(20_000, 1, V, V))
+add(rg(10_000, 1, V, 1000))
+add([(V - 1 - i, V) if i % 2 else (1, 2 + i) for i in range(10_000)])
+add([(i, i + 1) for i in range(V - 10_000, V)])
 
 os.makedirs("tests", exist_ok=True)
 for i, t in enumerate(tests, 1):

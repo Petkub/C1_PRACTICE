@@ -1,64 +1,72 @@
 # Writes tests/NN.in for this problem. Samples first (01..05), then hidden tests.
-import os, random, string
+import os, random
 
-random.seed(814)
+random.seed(804)
 tests = []
-ALNUM = string.ascii_uppercase + string.digits
 
-def add(W, K, fares, taps):
-    M, N = len(fares), len(taps)
-    assert 1 <= M <= 100 and 1 <= W <= 10**6 and 0 <= K <= 10 and 1 <= N <= 100000
-    assert all(1 <= f <= 1000 for f in fares)
-    for t, c, l in taps:
-        assert 0 <= t <= 10**9 and 1 <= len(c) <= 8 and all(ch in ALNUM for ch in c) and 1 <= l <= M
-    assert all(taps[i][0] <= taps[i + 1][0] for i in range(N - 1))
-    tests.append(f"{M} {W} {K}\n" + " ".join(map(str, fares)) + f"\n{N}\n"
-                 + "".join(f"{t} {c} {l}\n" for t, c, l in taps))
+def is_leap(y, A, B):
+    return y % A == 0 and y % B != 0
 
-def ids(n):
-    out = set()
-    while len(out) < n:
-        out.add("".join(random.choice(ALNUM) for _ in range(random.randint(1, 8))))
-    return sorted(out)
+def mlen(L, A, B, mo, y):
+    return L[mo - 1] + (1 if mo == len(L) and is_leap(y, A, B) else 0)
 
-def rnd(N, cards, M, gap, W):
-    cs = ids(cards)
-    t, taps = 0, []
-    for _ in range(N):
-        t += random.randint(0, gap)
-        taps.append((t, random.choice(cs), random.randint(1, M)))
-    assert t <= 10**9
-    return taps
+def key(dt):
+    d, m, y = dt
+    return (y, m, d)
+
+def add(L, A, B, qs):
+    M = len(L)
+    assert 1 <= M <= 100 and all(1 <= l <= 100 for l in L)
+    assert 1 <= A <= B <= 10**9 and B % A == 0
+    assert 1 <= len(qs) <= 10**4
+    lines = [f"{M} {A} {B}", " ".join(map(str, L)), str(len(qs))]
+    for a, b in qs:
+        for d, m, y in (a, b):
+            assert 1 <= y <= 10**9 and 1 <= m <= M and 1 <= d <= mlen(L, A, B, m, y)
+        assert key(a) <= key(b)
+        lines.append(" ".join(map(str, a + b)))
+    tests.append("\n".join(lines) + "\n")
+
+def rdate(L, A, B, ylo, yhi):
+    y = random.randint(ylo, yhi)
+    m = random.randint(1, len(L))
+    d = random.randint(1, mlen(L, A, B, m, y))
+    return (d, m, y)
+
+def rq(L, A, B, ylo, yhi, gap):
+    a = rdate(L, A, B, ylo, yhi)
+    b = rdate(L, A, B, a[2], min(10**9, a[2] + gap))
+    if key(b) < key(a):
+        a, b = b, a
+    return (a, b)
+
+def leapday(L, A, B, y):     # last day of a leap year y
+    return (L[-1] + 1, len(L), y)
 
 # samples
-add(60, 2, [20, 30, 45], [(0, "P", 1), (10, "P", 2), (40, "P", 1), (100, "P", 3)])
-add(100, 1, [50, 20, 20], [(0, "A", 1), (5, "A", 2), (9, "A", 3), (9, "B7", 3)])
-add(30, 0, [15, 25], [(0, "X", 1), (0, "X", 2), (0, "Y", 2), (31, "Y", 1)])
-add(30, 3, [10, 40], [(0, "C", 1), (30, "C", 2), (31, "D", 1), (62, "D", 2)])
-add(5, 1, [7], [(3, "Z", 1)])
-# hidden
-add(60, 2, [20, 30, 45], [(0, "P", 1), (10, "P", 2), (15, "Q", 2), (40, "P", 1), (76, "Q", 1), (100, "P", 3)])
-add(30, 3, [10, 40, 25, 60], [(0, "C1", 1), (10, "C2", 2), (20, "C1", 3), (30, "C1", 2), (31, "C1", 4),
-                              (40, "C2", 4), (41, "C2", 1)])
-add(1, 10, [1000] * 100, [(10**9, "Q" * 8, 100)])
-add(1000, 10, list(range(10, 120, 10)), [(i, "UP", i + 1) for i in range(11)] * 1 + [(11, "UP", 1)])   # climbing fares
-add(10**6, 10, [random.randint(1, 1000) for _ in range(100)], [(i // 3, "A", random.randint(1, 100)) for i in range(100000)])   # one card
-add(90, 3, [random.randint(10, 60) for _ in range(12)], rnd(25000, 300, 12, 2, 90))
-add(45, 2, [random.randint(1, 1000) for _ in range(5)], rnd(25000, 10000, 5, 1, 45))
-add(10**6, 10, [1000] * 100, [(i * 10000, c, 1 + i % 100) for i, c in enumerate(ids(30000))])   # all different cards
-short = [a + b for a in ALNUM for b in ALNUM][:400]
-mx, t = [], 0
-for _ in range(50000):                                           # many cards, short card codes
-    t += random.randint(0, 1)
-    mx.append((t, random.choice(short), random.randint(1, 9)))
-add(30, 2, [random.randint(1, 1000) for _ in range(9)], mx)
-add(60, 4, [random.randint(1, 50) for _ in range(6)], rnd(2000, 20, 6, 15, 60))
-add(20, 2, [5, 9, 3, 12], rnd(60, 4, 4, 6, 20))
-add(10, 1, [3, 8, 6], rnd(40, 3, 3, 4, 10))
-add(15, 0, [4, 6, 2], rnd(30, 3, 3, 5, 15))
-add(50, 10, [7, 7, 7, 7], rnd(50, 2, 4, 9, 50))
-add(1000, 3, [100, 200, 300, 400, 500],
-    [(0, "K", 5), (1, "K", 4), (2, "K", 3), (3, "K", 2), (4, "K", 1), (1000, "K", 1), (1001, "K", 2), (2001, "K", 3), (2002, "K", 3)])
+add([10, 20, 30], 4, 100, [((30, 3, 4), (1, 1, 5)), ((1, 1, 1), (1, 1, 2)), ((5, 2, 7), (5, 2, 7))])
+add([7], 3, 6, [((1, 1, 1), (1, 1, 11)), ((7, 1, 3), (8, 1, 3)), ((8, 1, 9), (1, 1, 10))])
+add([5, 5], 2, 2, [((5, 2, 1), (1, 1, 2)), ((1, 1, 1), (5, 2, 10))])
+add([31, 28], 4, 100, [((28, 2, 1900), (1, 1, 1901)), ((28, 2, 1904), (1, 1, 1905))])
+add([100], 1, 10**9, [((1, 1, 999999998), (101, 1, 999999999)), ((1, 1, 1), (100, 1, 10**9))])
+add([31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31], 4, 100,
+    [((1, 1, 2000), (1, 1, 2001)), ((1, 1, 2100), (1, 1, 2101)), ((25, 12, 1999), (2, 1, 2000))])
+# hidden: brute walks month by month, so these keep dates close
+Lg = [31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31]
+add(Lg, 4, 100, [rq(Lg, 4, 100, 1, 3000, 20) for _ in range(300)])
+add([1], 1, 2, [rq([1], 1, 2, 1, 10**9, 1000) for _ in range(300)])
+L3 = [random.randint(1, 100) for _ in range(100)]
+add(L3, 7, 49, [rq(L3, 7, 49, 10**9 - 5000, 10**9, 30) for _ in range(300)])
+add(L3, 7, 49, [(leapday(L3, 7, 49, 7 * k), (1, 1, 7 * k + 1)) for k in range(1, 200) if (7 * k) % 49] [:150])
+add([1, 1], 10**9, 10**9, [((1, 1, 1), (1, 2, 10**9)), ((1, 2, 10**9), (1, 2, 10**9))])
+add([2, 3], 1, 10**9, [((1, 1, 999999999), (3, 2, 10**9)), ((4, 2, 999999999), (1, 1, 10**9))])
+# big (brute too slow)
+L4 = [100] * 100
+add(L4, 1, 10**9, [((1, 1, 1), (100, 100, 10**9))] + [rq(L4, 1, 10**9, 1, 10**9, 10**9) for _ in range(9999)])
+L5 = [random.randint(1, 100) for _ in range(37)]
+add(L5, 3, 300, [rq(L5, 3, 300, 1, 10**9, 10**9) for _ in range(10**4)])
+add(Lg, 4, 100, [rq(Lg, 4, 100, 1, 10**9, 10**6) for _ in range(10**4)])
+add([13], 5, 5000, [((1, 1, 1), rdate([13], 5, 5000, 1, 10**9)) for _ in range(10**4)])
 
 os.makedirs("tests", exist_ok=True)
 for i, t in enumerate(tests, 1):

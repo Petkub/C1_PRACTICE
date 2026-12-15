@@ -1,41 +1,41 @@
 # Writes tests/NN.in for this problem. Samples first (01..06), then hidden tests.
 import os, random
 
-random.seed(1109)
+random.seed(1104)
 V = 10**9
 tests = []
 
-def add(W, w):
-    n = len(w)
-    assert 1 <= n <= 100_000
-    assert 1 <= W <= V and all(1 <= x <= W for x in w)
-    tests.append(f"{n} {W}\n" + " ".join(map(str, w)) + "\n")
+def add(k, s):
+    n = len(s)
+    assert 1 <= k <= n <= 100_000
+    assert all(0 <= x <= V for x in s)
+    tests.append(f"{n} {k}\n" + " ".join(map(str, s)) + "\n")
 
-def rnd(n, lo, hi):
+def ri(lo, hi, n):
     return [random.randint(lo, hi) for _ in range(n)]
 
 # samples
-add(100, [70, 50, 30, 80])
-add(10, [10, 10, 10])
-add(5, [5])
-add(6, [1, 2, 3, 4, 5])
-add(4, [2, 2, 2, 2])
-add(20, [20, 1, 19, 2, 10, 10])
-# hidden: small (checked by exhaustive search)
-add(10, [1, 2, 8, 9])                         # neighbours after sorting pair badly
-add(10, [5, 5, 5, 6, 6, 4])
-add(V, [V, 1, 999999999, 2, 500000000, 500000000])
-add(100, rnd(12, 1, 100))
-add(50, rnd(14, 10, 40))
-add(V, rnd(16, 1, V))
-add(30, rnd(18, 1, 30))
-# hidden: medium and large (medium checked by the O(N^2) brute)
-add(1000, rnd(2000, 1, 1000))
-add(V, rnd(100_000, 1, V))                                  # max N
-add(V, [V] * 30_000)                                        # nobody can share
-add(2, [1] * 99_999)                                        # odd count of light people
-add(V, rnd(20_000, 1, V // 2 - 1) + rnd(10_000, V // 2 + 1, V))
-add(999_999_999, rnd(30_000, 499_999_000, 500_001_000))     # pairs only just fit or not
+add(2, [70, 90, 85, 90, 70, 70])
+add(4, [50, 80, 50, 80, 60])
+add(4, [0, 100, 0, 55, 100, 0, 20])
+add(1, [0])
+add(1, [1000000000, 1000000000, 3, 1000000000])
+add(3, [5, 5, 5])
+# hidden
+add(2, [7, 7])
+add(2, [3, 9])
+s = ri(0, 10, 40); add(len(set(s)), s)                          # smallest distinct value
+s = ri(0, 10, 40); add(len(set(s)) + 1, s)                      # one too many
+add(5, ri(0, 20, 60))
+add(17, ri(0, 30, 200))
+add(250, ri(0, 1000, 2000))
+add(1, ri(0, V, 30_000))
+s = random.sample(range(10**6), 100_000); add(100_000, s)        # all distinct, K = N
+s = random.sample(range(100_000), 99_999); s.append(s[0]); random.shuffle(s); add(100_000, s)  # one duplicate -> '-'
+add(2, [V] * 20_000)
+add(1, [0] * 100_000)
+s = ri(0, 100, 100_000); add(random.randint(50, 101), s)
+s = ri(V - 5000, V, 40_000); add(3000, s)
 
 os.makedirs("tests", exist_ok=True)
 for i, t in enumerate(tests, 1):

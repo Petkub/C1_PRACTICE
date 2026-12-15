@@ -1,49 +1,49 @@
 {
  "101": {
-  "title": "ซื้อไข่ไก่",
-  "en": "Buying Eggs",
+  "title": "เวรล้างจาน",
+  "en": "Dish Duty",
   "tier": 1,
   "dir": "01_Conditions_and_Arithmetic/1",
   "samples": 5
  },
  "102": {
-  "title": "นาฬิกาต่างดาว",
-  "en": "Alien Clock",
+  "title": "เรียงสามจำนวน",
+  "en": "Sort Three Numbers",
   "tier": 1,
   "dir": "01_Conditions_and_Arithmetic/2",
   "samples": 5
  },
  "103": {
-  "title": "ค่าส่งพัสดุ",
-  "en": "Parcel Postage",
+  "title": "ตั๋วเข้าสวนสัตว์",
+  "en": "Zoo Tickets",
   "tier": 1,
   "dir": "01_Conditions_and_Arithmetic/3",
   "samples": 5
  },
  "104": {
-  "title": "เลขที่นั่งสลับทิศ",
-  "en": "Zigzag Seat Numbers",
+  "title": "กระดาษถ่ายเอกสาร",
+  "en": "Photocopy Reams",
   "tier": 1,
   "dir": "01_Conditions_and_Arithmetic/4",
   "samples": 5
  },
  "105": {
-  "title": "ปิ้งขนมปัง",
-  "en": "Toasting Bread",
+  "title": "นัดเจอกลางทาง",
+  "en": "Meeting on the Road",
   "tier": 1,
   "dir": "01_Conditions_and_Arithmetic/5",
   "samples": 5
  },
  "106": {
-  "title": "เปรียบเทียบเศษส่วน",
-  "en": "Comparing Fractions",
+  "title": "นาฬิกาต่างดาว",
+  "en": "Alien Clock",
   "tier": 1,
   "dir": "01_Conditions_and_Arithmetic/6",
   "samples": 5
  },
  "107": {
-  "title": "เติมน้ำมันระหว่างทาง",
-  "en": "Refuelling on the Road",
+  "title": "ค่าส่งพัสดุ",
+  "en": "Parcel Postage",
   "tier": 1,
   "dir": "01_Conditions_and_Arithmetic/7",
   "samples": 5
@@ -51,1164 +51,1416 @@
  "108": {
   "title": "ไฟกะพริบ",
   "en": "Blinking Light",
-  "tier": 2,
+  "tier": 1,
   "dir": "01_Conditions_and_Arithmetic/8",
   "samples": 5
  },
  "109": {
-  "title": "กบกระโดดไปกลับ",
-  "en": "Back-and-Forth Frog",
-  "tier": 2,
+  "title": "กล่องเต็มเท่ากัน",
+  "en": "Equal Full Boxes",
+  "tier": 1,
   "dir": "01_Conditions_and_Arithmetic/9",
   "samples": 5
  },
  "110": {
-  "title": "เดินอ้อมตึก",
-  "en": "Around the Building",
-  "tier": 2,
+  "title": "ซื้อไข่ไก่",
+  "en": "Buying Eggs",
+  "tier": 1,
   "dir": "01_Conditions_and_Arithmetic/10",
   "samples": 5
  },
  "111": {
-  "title": "แบ่งกลุ่ม",
-  "en": "Splitting into Groups",
-  "tier": 2,
+  "title": "เลขที่นั่งสลับทิศ",
+  "en": "Zigzag Seat Numbers",
+  "tier": 1,
   "dir": "01_Conditions_and_Arithmetic/11",
   "samples": 5
  },
  "112": {
-  "title": "อสมการเชิงเส้น",
-  "en": "Linear Inequalities",
-  "tier": 2,
+  "title": "แบ่งกลุ่ม",
+  "en": "Splitting into Groups",
+  "tier": 1,
   "dir": "01_Conditions_and_Arithmetic/12",
   "samples": 5
  },
  "113": {
-  "title": "คอกแพะริมกำแพง",
-  "en": "Pen by the Wall",
-  "tier": 2,
+  "title": "อสมการเชิงเส้น",
+  "en": "Linear Inequalities",
+  "tier": 1,
   "dir": "01_Conditions_and_Arithmetic/13",
   "samples": 5
  },
  "114": {
-  "title": "แลกขวดเปล่า",
-  "en": "Empty Bottle Exchange",
-  "tier": 2,
+  "title": "คอกแพะริมกำแพง",
+  "en": "Pen by the Wall",
+  "tier": 1,
   "dir": "01_Conditions_and_Arithmetic/14",
   "samples": 5
  },
  "115": {
-  "title": "เป่ายิ้งฉุบ",
-  "en": "Rock, Paper, Scissors",
-  "tier": 2,
+  "title": "แจกลูกอมเป็นวง",
+  "en": "Candy Rounds",
+  "tier": 1,
   "dir": "01_Conditions_and_Arithmetic/15",
   "samples": 5
  },
  "116": {
-  "title": "พับแถบกระดาษ",
-  "en": "Folding a Paper Strip",
-  "tier": 2,
+  "title": "ประตูเปิดปิดพร้อมกัน",
+  "en": "Synchronized Doors",
+  "tier": 1,
   "dir": "01_Conditions_and_Arithmetic/16",
-  "samples": 5
+  "samples": 6
  },
  "117": {
-  "title": "แจกลูกอมเป็นวง",
-  "en": "Candy Rounds",
-  "tier": 3,
+  "title": "ปิ้งขนมปัง",
+  "en": "Toasting Bread",
+  "tier": 2,
   "dir": "01_Conditions_and_Arithmetic/17",
   "samples": 5
  },
  "118": {
-  "title": "ม้าหมากรุกบนกระดานไม่สิ้นสุด",
-  "en": "Knight on an Endless Board",
-  "tier": 3,
+  "title": "เปรียบเทียบเศษส่วน",
+  "en": "Comparing Fractions",
+  "tier": 2,
   "dir": "01_Conditions_and_Arithmetic/18",
   "samples": 5
  },
  "119": {
-  "title": "ประตูเปิดปิดพร้อมกัน",
-  "en": "Synchronized Doors",
-  "tier": 3,
+  "title": "เติมน้ำมันระหว่างทาง",
+  "en": "Refuelling on the Road",
+  "tier": 2,
   "dir": "01_Conditions_and_Arithmetic/19",
-  "samples": 6
+  "samples": 5
  },
  "120": {
-  "title": "กล่องเต็มเท่ากัน",
-  "en": "Equal Full Boxes",
-  "tier": 3,
+  "title": "กบกระโดดไปกลับ",
+  "en": "Back-and-Forth Frog",
+  "tier": 2,
   "dir": "01_Conditions_and_Arithmetic/20",
   "samples": 5
  },
+ "121": {
+  "title": "แลกขวดเปล่า",
+  "en": "Empty Bottle Exchange",
+  "tier": 2,
+  "dir": "01_Conditions_and_Arithmetic/21",
+  "samples": 5
+ },
+ "122": {
+  "title": "เป่ายิ้งฉุบ",
+  "en": "Rock, Paper, Scissors",
+  "tier": 2,
+  "dir": "01_Conditions_and_Arithmetic/22",
+  "samples": 5
+ },
+ "123": {
+  "title": "สมุดเย็บกลางเล่ม",
+  "en": "Stapled Booklet",
+  "tier": 2,
+  "dir": "01_Conditions_and_Arithmetic/23",
+  "samples": 5
+ },
+ "124": {
+  "title": "พับแถบกระดาษ",
+  "en": "Folding a Paper Strip",
+  "tier": 3,
+  "dir": "01_Conditions_and_Arithmetic/24",
+  "samples": 5
+ },
  "201": {
-  "title": "ดาวกระจาย",
-  "en": "Starburst",
+  "title": "บันไดตัวเลข",
+  "en": "Number Staircase",
   "tier": 1,
   "dir": "02_Loops_and_Patterns/1",
   "samples": 5
  },
  "202": {
-  "title": "หน้าต่างบานกระจก",
-  "en": "Window Panes",
+  "title": "กระปุกออมสิน",
+  "en": "Savings Jar",
   "tier": 1,
   "dir": "02_Loops_and_Patterns/2",
   "samples": 5
  },
  "203": {
-  "title": "ผ่อนหนี้",
-  "en": "Paying Off a Loan",
+  "title": "เกมตบมือ",
+  "en": "Clap Game",
   "tier": 1,
   "dir": "02_Loops_and_Patterns/3",
-  "samples": 6
+  "samples": 5
  },
  "204": {
-  "title": "ผลบวกเลขซ้ำ",
-  "en": "Repdigit Sum",
+  "title": "นาฬิกาทราย",
+  "en": "Hourglass",
   "tier": 1,
   "dir": "02_Loops_and_Patterns/4",
   "samples": 5
  },
  "205": {
-  "title": "กรอบซ้อนกรอบ",
-  "en": "Nested Frames",
+  "title": "ธงตาหมากรุก",
+  "en": "Checkerboard Flag",
   "tier": 1,
   "dir": "02_Loops_and_Patterns/5",
   "samples": 5
  },
  "206": {
-  "title": "ปิรามิดส้ม",
-  "en": "Orange Pyramids",
+  "title": "ดาวกระจาย",
+  "en": "Starburst",
   "tier": 1,
   "dir": "02_Loops_and_Patterns/6",
   "samples": 5
  },
  "207": {
-  "title": "ลำดับลูกเห็บ",
-  "en": "Hailstone Sequences",
+  "title": "หน้าต่างบานกระจก",
+  "en": "Window Panes",
   "tier": 1,
   "dir": "02_Loops_and_Patterns/7",
   "samples": 5
  },
  "208": {
-  "title": "ป้ายตัวเลขเจ็ดส่วน",
-  "en": "Seven-Segment Sign",
-  "tier": 2,
+  "title": "ผลบวกเลขซ้ำ",
+  "en": "Repdigit Sum",
+  "tier": 1,
   "dir": "02_Loops_and_Patterns/8",
   "samples": 5
  },
  "209": {
-  "title": "ตารางสูตรคูณยักษ์",
-  "en": "Giant Multiplication Table",
-  "tier": 2,
+  "title": "ปิรามิดส้ม",
+  "en": "Orange Pyramids",
+  "tier": 1,
   "dir": "02_Loops_and_Patterns/9",
   "samples": 5
  },
  "210": {
-  "title": "ตัดกระดาษเป็นจัตุรัส",
-  "en": "Cutting Squares",
-  "tier": 2,
+  "title": "ตารางสูตรคูณยักษ์",
+  "en": "Giant Multiplication Table",
+  "tier": 1,
   "dir": "02_Loops_and_Patterns/10",
   "samples": 5
  },
  "211": {
-  "title": "คูณแบบตั้งหลัก",
-  "en": "Long Multiplication",
-  "tier": 2,
+  "title": "ตัดกระดาษเป็นจัตุรัส",
+  "en": "Cutting Squares",
+  "tier": 1,
   "dir": "02_Loops_and_Patterns/11",
   "samples": 5
  },
  "212": {
   "title": "จำนวน 2-3-5",
   "en": "2-3-5 Numbers",
-  "tier": 2,
+  "tier": 1,
   "dir": "02_Loops_and_Patterns/12",
   "samples": 5
  },
  "213": {
   "title": "ลูกศรหมุนนำโชค",
   "en": "Lucky Spinner",
-  "tier": 2,
+  "tier": 1,
   "dir": "02_Loops_and_Patterns/13",
-  "samples": 5
+  "samples": 6
  },
  "214": {
-  "title": "ผลบวกของจำนวนเรียงกัน",
-  "en": "Consecutive Sums",
-  "tier": 2,
+  "title": "บรรทัดที่ K",
+  "en": "The K-th Line",
+  "tier": 1,
   "dir": "02_Loops_and_Patterns/14",
   "samples": 5
  },
  "215": {
-  "title": "พื้นกระเบื้อง",
-  "en": "Tiled Floor",
-  "tier": 2,
+  "title": "อนุกรมสลับเครื่องหมายเป็นช่วง",
+  "en": "Block-Alternating Series",
+  "tier": 1,
   "dir": "02_Loops_and_Patterns/15",
   "samples": 5
  },
  "216": {
-  "title": "บรรทัดที่ K",
-  "en": "The K-th Line",
-  "tier": 2,
+  "title": "ผ่อนหนี้",
+  "en": "Paying Off a Loan",
+  "tier": 1,
   "dir": "02_Loops_and_Patterns/16",
-  "samples": 5
+  "samples": 6
  },
  "217": {
-  "title": "อนุกรมสลับเครื่องหมายเป็นช่วง",
-  "en": "Block-Alternating Series",
-  "tier": 3,
+  "title": "กรอบซ้อนกรอบ",
+  "en": "Nested Frames",
+  "tier": 1,
   "dir": "02_Loops_and_Patterns/17",
   "samples": 5
  },
  "218": {
-  "title": "งูขดในตาราง",
-  "en": "Coiled Snake",
-  "tier": 3,
+  "title": "ลำดับลูกเห็บ",
+  "en": "Hailstone Sequences",
+  "tier": 1,
   "dir": "02_Loops_and_Patterns/18",
   "samples": 5
  },
  "219": {
-  "title": "กองลูกบาศก์",
-  "en": "Stacked Cubes",
-  "tier": 3,
+  "title": "ผลบวกของจำนวนเรียงกัน",
+  "en": "Consecutive Sums",
+  "tier": 1,
   "dir": "02_Loops_and_Patterns/19",
   "samples": 5
  },
  "220": {
-  "title": "ลำดับนับตัวเอง",
-  "en": "Self-Counting Sequence",
-  "tier": 3,
+  "title": "พื้นกระเบื้อง",
+  "en": "Tiled Floor",
+  "tier": 1,
   "dir": "02_Loops_and_Patterns/20",
   "samples": 5
  },
+ "221": {
+  "title": "ป้ายตัวเลขเจ็ดส่วน",
+  "en": "Seven-Segment Sign",
+  "tier": 2,
+  "dir": "02_Loops_and_Patterns/21",
+  "samples": 5
+ },
+ "222": {
+  "title": "ลำดับนับตัวเอง",
+  "en": "Self-Counting Sequence",
+  "tier": 2,
+  "dir": "02_Loops_and_Patterns/22",
+  "samples": 5
+ },
+ "223": {
+  "title": "คูณแบบตั้งหลัก",
+  "en": "Long Multiplication",
+  "tier": 2,
+  "dir": "02_Loops_and_Patterns/23",
+  "samples": 5
+ },
+ "224": {
+  "title": "งูขดในตาราง",
+  "en": "Coiled Snake",
+  "tier": 2,
+  "dir": "02_Loops_and_Patterns/24",
+  "samples": 5
+ },
+ "225": {
+  "title": "กองลูกบาศก์",
+  "en": "Stacked Cubes",
+  "tier": 3,
+  "dir": "02_Loops_and_Patterns/25",
+  "samples": 5
+ },
  "301": {
-  "title": "จำนวนเฉพาะในช่วง",
-  "en": "Primes in a Range",
+  "title": "เป็นจำนวนเฉพาะหรือไม่",
+  "en": "Is It Prime?",
   "tier": 1,
   "dir": "03_Primes_and_Divisors/1",
-  "samples": 6
+  "samples": 5
  },
  "302": {
-  "title": "แบ่งผลไม้ใส่ถุง",
-  "en": "Fruit Bags",
+  "title": "ดินสอใส่กล่อง",
+  "en": "Pencil Boxes",
   "tier": 1,
   "dir": "03_Primes_and_Divisors/2",
   "samples": 5
  },
  "303": {
-  "title": "แปลงผักสี่เหลี่ยม",
-  "en": "Rectangular Plots",
+  "title": "ตัวหารร่วม",
+  "en": "Common Divisors",
   "tier": 1,
   "dir": "03_Primes_and_Divisors/3",
-  "samples": 6
+  "samples": 5
  },
  "304": {
-  "title": "ไข่ในตะกร้า",
-  "en": "Eggs in a Basket",
+  "title": "อายุเป็นจำนวนเฉพาะ",
+  "en": "Prime Ages",
   "tier": 1,
   "dir": "03_Primes_and_Divisors/4",
   "samples": 5
  },
  "305": {
-  "title": "กบกระโดดรอบบ่อ",
-  "en": "Frog Around the Pond",
+  "title": "จำนวนเฉพาะในช่วง",
+  "en": "Primes in a Range",
   "tier": 1,
   "dir": "03_Primes_and_Divisors/5",
   "samples": 6
  },
  "306": {
-  "title": "ทำให้เป็นกำลังสองสมบูรณ์",
-  "en": "Make It a Perfect Square",
+  "title": "แบ่งผลไม้ใส่ถุง",
+  "en": "Fruit Bags",
   "tier": 1,
   "dir": "03_Primes_and_Divisors/6",
-  "samples": 6
+  "samples": 5
  },
  "307": {
-  "title": "ช่วงสั้นที่สุดที่มีจำนวนเฉพาะ K ตัว",
-  "en": "Shortest Range with K Primes",
+  "title": "แปลงผักสี่เหลี่ยม",
+  "en": "Rectangular Plots",
   "tier": 1,
   "dir": "03_Primes_and_Divisors/7",
   "samples": 6
  },
  "308": {
-  "title": "ผลบวกของจำนวนเฉพาะสองตัว",
-  "en": "Sum of Two Primes",
-  "tier": 2,
+  "title": "กบกระโดดรอบบ่อ",
+  "en": "Frog Around the Pond",
+  "tier": 1,
   "dir": "03_Primes_and_Divisors/8",
   "samples": 6
  },
  "309": {
   "title": "ไฟกะพริบสามดวง",
   "en": "Three Blinking Lights",
-  "tier": 2,
+  "tier": 1,
   "dir": "03_Primes_and_Divisors/9",
   "samples": 6
  },
  "310": {
-  "title": "เศษส่วนอย่างต่ำ",
-  "en": "Reduced Fractions",
-  "tier": 2,
+  "title": "ผลรวมของ ห.ร.ม.",
+  "en": "GCD Sum",
+  "tier": 1,
   "dir": "03_Primes_and_Divisors/10",
-  "samples": 5
- },
- "311": {
-  "title": "สำรวจตัวประกอบเฉพาะ",
-  "en": "Prime Factor Census",
-  "tier": 2,
-  "dir": "03_Primes_and_Divisors/11",
   "samples": 6
  },
+ "311": {
+  "title": "ไข่ในตะกร้า",
+  "en": "Eggs in a Basket",
+  "tier": 1,
+  "dir": "03_Primes_and_Divisors/11",
+  "samples": 5
+ },
  "312": {
-  "title": "คู่ที่มี ห.ร.ม. มากที่สุด",
-  "en": "Largest Pair GCD",
-  "tier": 2,
+  "title": "ทำให้เป็นกำลังสองสมบูรณ์",
+  "en": "Make It a Perfect Square",
+  "tier": 1,
   "dir": "03_Primes_and_Divisors/12",
   "samples": 6
  },
  "313": {
-  "title": "ห.ร.ม. และ ค.ร.น. ที่กำหนด",
-  "en": "Given GCD and LCM",
-  "tier": 2,
+  "title": "ผลบวกของจำนวนเฉพาะสองตัว",
+  "en": "Sum of Two Primes",
+  "tier": 1,
   "dir": "03_Primes_and_Divisors/13",
   "samples": 6
  },
  "314": {
-  "title": "ตัวหารของ factorial",
-  "en": "Smallest Factorial Multiple",
-  "tier": 2,
+  "title": "เศษส่วนอย่างต่ำ",
+  "en": "Reduced Fractions",
+  "tier": 1,
   "dir": "03_Primes_and_Divisors/14",
-  "samples": 6
+  "samples": 5
  },
  "315": {
-  "title": "ช่องว่างระหว่างจำนวนเฉพาะ",
-  "en": "Largest Prime Gap",
-  "tier": 2,
+  "title": "คู่ที่มี ห.ร.ม. มากที่สุด",
+  "en": "Largest Pair GCD",
+  "tier": 1,
   "dir": "03_Primes_and_Divisors/15",
   "samples": 6
  },
  "316": {
-  "title": "ค.ร.น. ของ 1 ถึง n",
-  "en": "LCM of 1 to n",
-  "tier": 2,
-  "dir": "03_Primes_and_Divisors/16",
-  "samples": 5
- },
- "317": {
   "title": "จำนวนที่มีตัวหาร K ตัว",
   "en": "Exactly K Divisors",
-  "tier": 3,
+  "tier": 1,
+  "dir": "03_Primes_and_Divisors/16",
+  "samples": 6
+ },
+ "317": {
+  "title": "ผลรวมจำนวนตัวหาร",
+  "en": "Total Number of Divisors",
+  "tier": 1,
   "dir": "03_Primes_and_Divisors/17",
   "samples": 6
  },
  "318": {
-  "title": "ผลรวมจำนวนตัวหาร",
-  "en": "Total Number of Divisors",
-  "tier": 3,
+  "title": "ช่วงสั้นที่สุดที่มีจำนวนเฉพาะ K ตัว",
+  "en": "Shortest Range with K Primes",
+  "tier": 2,
   "dir": "03_Primes_and_Divisors/18",
   "samples": 6
  },
  "319": {
-  "title": "โซ่ตัวหารที่ยาวที่สุด",
-  "en": "Longest Divisor Chains",
-  "tier": 3,
+  "title": "สำรวจตัวประกอบเฉพาะ",
+  "en": "Prime Factor Census",
+  "tier": 2,
   "dir": "03_Primes_and_Divisors/19",
   "samples": 6
  },
  "320": {
-  "title": "ผลรวมของ ห.ร.ม.",
-  "en": "GCD Sum",
-  "tier": 3,
+  "title": "ห.ร.ม. และ ค.ร.น. ที่กำหนด",
+  "en": "Given GCD and LCM",
+  "tier": 2,
   "dir": "03_Primes_and_Divisors/20",
   "samples": 6
  },
+ "321": {
+  "title": "ตัวหารของ factorial",
+  "en": "Smallest Factorial Multiple",
+  "tier": 2,
+  "dir": "03_Primes_and_Divisors/21",
+  "samples": 6
+ },
+ "322": {
+  "title": "ช่องว่างระหว่างจำนวนเฉพาะ",
+  "en": "Largest Prime Gap",
+  "tier": 2,
+  "dir": "03_Primes_and_Divisors/22",
+  "samples": 6
+ },
+ "323": {
+  "title": "โซ่ตัวหารที่ยาวที่สุด",
+  "en": "Longest Divisor Chains",
+  "tier": 2,
+  "dir": "03_Primes_and_Divisors/23",
+  "samples": 5
+ },
  "401": {
-  "title": "จำนวน Harshad ถัดไป",
-  "en": "Next Harshad Number",
+  "title": "เลขโดดคู่และเลขโดดคี่",
+  "en": "Even and Odd Digits",
   "tier": 1,
   "dir": "04_Digits_and_Number_Bases/1",
-  "samples": 6
+  "samples": 5
  },
  "402": {
-  "title": "ระยะ Hamming",
-  "en": "Hamming Distance",
+  "title": "สลับหลักแรกกับหลักสุดท้าย",
+  "en": "Swap the End Digits",
   "tier": 1,
   "dir": "04_Digits_and_Number_Bases/2",
-  "samples": 6
+  "samples": 5
  },
  "403": {
-  "title": "ฐานที่เป็น palindrome",
-  "en": "Palindromic Bases",
+  "title": "ทดสอบการหารด้วย 11",
+  "en": "Divisible by 11?",
   "tier": 1,
   "dir": "04_Digits_and_Number_Bases/3",
-  "samples": 6
+  "samples": 5
  },
  "404": {
-  "title": "คูณเลขโดดจนเหลือหลักเดียว",
-  "en": "Multiply the Digits Down",
+  "title": "เลขขั้นบันได",
+  "en": "Climbing Numbers",
   "tier": 1,
   "dir": "04_Digits_and_Number_Bases/4",
-  "samples": 6
+  "samples": 5
  },
  "405": {
-  "title": "หมุนเลขฐานสอง",
-  "en": "Rotating the Bits",
+  "title": "เลขไมล์ palindrome",
+  "en": "Odometer Palindrome",
   "tier": 1,
   "dir": "04_Digits_and_Number_Bases/5",
-  "samples": 6
+  "samples": 5
  },
  "406": {
-  "title": "จำนวนที่มีผลรวมเลขโดดตามกำหนด",
-  "en": "Given Length and Digit Sum",
+  "title": "จำนวน Harshad ถัดไป",
+  "en": "Next Harshad Number",
   "tier": 1,
   "dir": "04_Digits_and_Number_Bases/6",
   "samples": 6
  },
  "407": {
-  "title": "ชื่อคอลัมน์ในตารางคำนวณ",
-  "en": "Spreadsheet Column Names",
+  "title": "ระยะ Hamming",
+  "en": "Hamming Distance",
   "tier": 1,
   "dir": "04_Digits_and_Number_Bases/7",
   "samples": 6
  },
  "408": {
-  "title": "เลขชุดเดิมที่ถัดไป",
-  "en": "Next Number with the Same Digits",
-  "tier": 2,
+  "title": "ฐานที่เป็น palindrome",
+  "en": "Palindromic Bases",
+  "tier": 1,
   "dir": "04_Digits_and_Number_Bases/8",
   "samples": 6
  },
  "409": {
-  "title": "รหัสพัสดุพิมพ์สลับ",
-  "en": "Swapped Parcel Code",
-  "tier": 2,
+  "title": "คูณเลขโดดจนเหลือหลักเดียว",
+  "en": "Multiply the Digits Down",
+  "tier": 1,
   "dir": "04_Digits_and_Number_Bases/9",
   "samples": 6
  },
  "410": {
-  "title": "รหัส Gray",
-  "en": "Gray Code",
-  "tier": 2,
+  "title": "จำนวนที่มีผลรวมเลขโดดตามกำหนด",
+  "en": "Given Length and Digit Sum",
+  "tier": 1,
   "dir": "04_Digits_and_Number_Bases/10",
-  "samples": 5
+  "samples": 6
  },
  "411": {
-  "title": "เลขตรวจสอบของรหัสบัญชี",
-  "en": "Account Code Check Digits",
-  "tier": 2,
+  "title": "เลขชุดเดิมที่ถัดไป",
+  "en": "Next Number with the Same Digits",
+  "tier": 1,
   "dir": "04_Digits_and_Number_Bases/11",
   "samples": 6
  },
  "412": {
-  "title": "เลขฐาน Fibonacci",
-  "en": "Fibonacci Base",
-  "tier": 2,
+  "title": "รหัสพัสดุพิมพ์สลับ",
+  "en": "Swapped Parcel Code",
+  "tier": 1,
   "dir": "04_Digits_and_Number_Bases/12",
   "samples": 6
  },
  "413": {
-  "title": "เลขหนึ่งล้วน",
-  "en": "All Ones",
-  "tier": 2,
+  "title": "ผลรวม XOR ทุกคู่",
+  "en": "Sum of Pairwise XOR",
+  "tier": 1,
   "dir": "04_Digits_and_Number_Bases/13",
   "samples": 6
  },
  "414": {
-  "title": "ผลรวม XOR ทุกคู่",
-  "en": "Sum of Pairwise XOR",
-  "tier": 2,
+  "title": "ฐานที่เลขโดดเหมือนกันหมด",
+  "en": "Repdigit Base",
+  "tier": 1,
   "dir": "04_Digits_and_Number_Bases/14",
   "samples": 6
  },
  "415": {
-  "title": "หมุนตัวเลขให้หารลงตัว",
-  "en": "Divisible Rotations",
-  "tier": 2,
+  "title": "หลักที่ K ของสายเลขฐาน",
+  "en": "K-th Symbol of the Counting String",
+  "tier": 1,
   "dir": "04_Digits_and_Number_Bases/15",
-  "samples": 6
+  "samples": 5
  },
  "416": {
-  "title": "ฐานที่เลขโดดเหมือนกันหมด",
-  "en": "Repdigit Base",
-  "tier": 2,
+  "title": "สุ่มเลขแบบยกกำลังสองตรงกลาง",
+  "en": "Middle-Square Generator",
+  "tier": 1,
   "dir": "04_Digits_and_Number_Bases/16",
   "samples": 6
  },
  "417": {
-  "title": "หลักที่ K ของสายเลขฐาน",
-  "en": "K-th Symbol of the Counting String",
-  "tier": 3,
+  "title": "นับ palindrome ในฐาน b",
+  "en": "Counting Palindromes in Base b",
+  "tier": 1,
   "dir": "04_Digits_and_Number_Bases/17",
   "samples": 5
  },
  "418": {
-  "title": "สุ่มเลขแบบยกกำลังสองตรงกลาง",
-  "en": "Middle-Square Generator",
-  "tier": 3,
+  "title": "หมุนเลขฐานสอง",
+  "en": "Rotating the Bits",
+  "tier": 2,
   "dir": "04_Digits_and_Number_Bases/18",
   "samples": 6
  },
  "419": {
-  "title": "มาตรนับวงล้อ",
-  "en": "Wheel Counter",
-  "tier": 3,
+  "title": "หมุนตัวเลขให้หารลงตัว",
+  "en": "Divisible Rotations",
+  "tier": 2,
   "dir": "04_Digits_and_Number_Bases/19",
-  "samples": 5
+  "samples": 6
  },
  "420": {
-  "title": "นับ palindrome ในฐาน b",
-  "en": "Counting Palindromes in Base b",
-  "tier": 3,
+  "title": "มาตรนับวงล้อ",
+  "en": "Wheel Counter",
+  "tier": 2,
   "dir": "04_Digits_and_Number_Bases/20",
   "samples": 5
  },
+ "421": {
+  "title": "ชื่อคอลัมน์ในตารางคำนวณ",
+  "en": "Spreadsheet Column Names",
+  "tier": 2,
+  "dir": "04_Digits_and_Number_Bases/21",
+  "samples": 6
+ },
+ "422": {
+  "title": "เลขตรวจสอบของรหัสบัญชี",
+  "en": "Account Code Check Digits",
+  "tier": 2,
+  "dir": "04_Digits_and_Number_Bases/22",
+  "samples": 6
+ },
+ "423": {
+  "title": "เลขฐาน Fibonacci",
+  "en": "Fibonacci Base",
+  "tier": 2,
+  "dir": "04_Digits_and_Number_Bases/23",
+  "samples": 6
+ },
+ "424": {
+  "title": "เลขหนึ่งล้วน",
+  "en": "All Ones",
+  "tier": 2,
+  "dir": "04_Digits_and_Number_Bases/24",
+  "samples": 6
+ },
+ "425": {
+  "title": "รหัส Gray",
+  "en": "Gray Code",
+  "tier": 3,
+  "dir": "04_Digits_and_Number_Bases/25",
+  "samples": 5
+ },
  "501": {
-  "title": "จับคู่รองเท้า",
-  "en": "Shoe Pairs",
+  "title": "ผู้โดยสารบนรถเมล์",
+  "en": "Bus Passengers",
   "tier": 1,
   "dir": "05_One_Dimensional_Arrays/1",
   "samples": 5
  },
  "502": {
-  "title": "ช่วงเลขคณิตที่ยาวที่สุด",
-  "en": "Longest Arithmetic Segment",
+  "title": "บัตรที่หายไป",
+  "en": "Missing Ticket",
   "tier": 1,
   "dir": "05_One_Dimensional_Arrays/2",
-  "samples": 6
+  "samples": 5
  },
  "503": {
-  "title": "หมุน array",
-  "en": "Rotating an Array",
+  "title": "วันที่ราคาขึ้นมากที่สุด",
+  "en": "Biggest One-Day Jump",
   "tier": 1,
   "dir": "05_One_Dimensional_Arrays/3",
   "samples": 5
  },
  "504": {
-  "title": "แบ่งลูกอมให้เท่ากัน",
-  "en": "Equal Shares",
+  "title": "แบ่งแถวคี่คู่",
+  "en": "Odd and Even Lines",
   "tier": 1,
   "dir": "05_One_Dimensional_Arrays/4",
-  "samples": 6
+  "samples": 5
  },
  "505": {
-  "title": "ลานจอดรถวงกลม",
-  "en": "Circular Parking Lot",
+  "title": "ปรับค่าให้เรียบ",
+  "en": "Smoothing the Readings",
   "tier": 1,
   "dir": "05_One_Dimensional_Arrays/5",
   "samples": 5
  },
  "506": {
+  "title": "จับคู่รองเท้า",
+  "en": "Shoe Pairs",
+  "tier": 1,
+  "dir": "05_One_Dimensional_Arrays/6",
+  "samples": 5
+ },
+ "507": {
+  "title": "หมุน array",
+  "en": "Rotating an Array",
+  "tier": 1,
+  "dir": "05_One_Dimensional_Arrays/7",
+  "samples": 5
+ },
+ "508": {
+  "title": "แบ่งลูกอมให้เท่ากัน",
+  "en": "Equal Shares",
+  "tier": 1,
+  "dir": "05_One_Dimensional_Arrays/8",
+  "samples": 6
+ },
+ "509": {
   "title": "แบ่งแถวเป็นสองทีม",
   "en": "Splitting the Line",
   "tier": 1,
-  "dir": "05_One_Dimensional_Arrays/6",
-  "samples": 6
- },
- "507": {
-  "title": "สลับครั้งเดียว",
-  "en": "One Swap to Sort",
-  "tier": 1,
-  "dir": "05_One_Dimensional_Arrays/7",
-  "samples": 6
- },
- "508": {
-  "title": "เดินขึ้นเขา",
-  "en": "Hiking Ascent",
-  "tier": 2,
-  "dir": "05_One_Dimensional_Arrays/8",
-  "samples": 5
- },
- "509": {
-  "title": "จุดแบ่ง",
-  "en": "Dividing Points",
-  "tier": 2,
   "dir": "05_One_Dimensional_Arrays/9",
   "samples": 6
  },
  "510": {
-  "title": "playlist ไม่ซ้ำ",
-  "en": "Varied Playlist",
-  "tier": 2,
+  "title": "เดินขึ้นเขา",
+  "en": "Hiking Ascent",
+  "tier": 1,
   "dir": "05_One_Dimensional_Arrays/10",
   "samples": 5
  },
  "511": {
-  "title": "เรียงตามความถี่",
-  "en": "Sort by Frequency",
-  "tier": 2,
+  "title": "ช่วงเลขคณิตที่ยาวที่สุด",
+  "en": "Longest Arithmetic Segment",
+  "tier": 1,
   "dir": "05_One_Dimensional_Arrays/11",
-  "samples": 5
- },
- "512": {
-  "title": "ที่ตั้งร้านค้า",
-  "en": "Shop Location",
-  "tier": 2,
-  "dir": "05_One_Dimensional_Arrays/12",
   "samples": 6
  },
+ "512": {
+  "title": "ลานจอดรถวงกลม",
+  "en": "Circular Parking Lot",
+  "tier": 1,
+  "dir": "05_One_Dimensional_Arrays/12",
+  "samples": 5
+ },
  "513": {
-  "title": "ช่วงสั้นที่สุดที่ถึงเป้า",
-  "en": "Shortest Segment Reaching the Target",
-  "tier": 2,
+  "title": "สลับครั้งเดียว",
+  "en": "One Swap to Sort",
+  "tier": 1,
   "dir": "05_One_Dimensional_Arrays/13",
   "samples": 6
  },
  "514": {
-  "title": "จัดลูกปัดสองสี",
-  "en": "Two-Colour Beads",
-  "tier": 2,
+  "title": "จุดแบ่ง",
+  "en": "Dividing Points",
+  "tier": 1,
   "dir": "05_One_Dimensional_Arrays/14",
   "samples": 6
  },
  "515": {
-  "title": "ซื้อขายทองสองรอบ",
-  "en": "Two Gold Trades",
-  "tier": 2,
+  "title": "playlist ไม่ซ้ำ",
+  "en": "Varied Playlist",
+  "tier": 1,
   "dir": "05_One_Dimensional_Arrays/15",
-  "samples": 6
+  "samples": 5
  },
  "516": {
-  "title": "ตัดเป็นสามส่วนเท่ากัน",
-  "en": "Three Equal Parts",
-  "tier": 2,
+  "title": "เรียงตามความถี่",
+  "en": "Sort by Frequency",
+  "tier": 1,
   "dir": "05_One_Dimensional_Arrays/16",
-  "samples": 6
+  "samples": 5
  },
  "517": {
-  "title": "จัดหนังสือบนชั้น",
-  "en": "Shelving Books",
-  "tier": 3,
+  "title": "ที่ตั้งร้านค้า",
+  "en": "Shop Location",
+  "tier": 1,
   "dir": "05_One_Dimensional_Arrays/17",
   "samples": 6
  },
  "518": {
-  "title": "ช่างทาสีรั้ว",
-  "en": "Fence Painters",
-  "tier": 3,
+  "title": "ช่วงสั้นที่สุดที่ถึงเป้า",
+  "en": "Shortest Segment Reaching the Target",
+  "tier": 1,
   "dir": "05_One_Dimensional_Arrays/18",
-  "samples": 5
+  "samples": 6
  },
  "519": {
-  "title": "แจกขนมตามคะแนน",
-  "en": "Candy by Score",
-  "tier": 3,
+  "title": "ตัดเป็นสามส่วนเท่ากัน",
+  "en": "Three Equal Parts",
+  "tier": 1,
   "dir": "05_One_Dimensional_Arrays/19",
   "samples": 6
  },
  "520": {
+  "title": "ช่างทาสีรั้ว",
+  "en": "Fence Painters",
+  "tier": 1,
+  "dir": "05_One_Dimensional_Arrays/20",
+  "samples": 5
+ },
+ "521": {
   "title": "ขับรถรอบถนนวงแหวน",
   "en": "Ring Road Trip",
+  "tier": 1,
+  "dir": "05_One_Dimensional_Arrays/21",
+  "samples": 6
+ },
+ "522": {
+  "title": "ซื้อขายทองสองรอบ",
+  "en": "Two Gold Trades",
+  "tier": 2,
+  "dir": "05_One_Dimensional_Arrays/22",
+  "samples": 6
+ },
+ "523": {
+  "title": "จัดลูกปัดสองสี",
+  "en": "Two-Colour Beads",
+  "tier": 2,
+  "dir": "05_One_Dimensional_Arrays/23",
+  "samples": 6
+ },
+ "524": {
+  "title": "แจกขนมตามคะแนน",
+  "en": "Candy by Score",
+  "tier": 2,
+  "dir": "05_One_Dimensional_Arrays/24",
+  "samples": 6
+ },
+ "525": {
+  "title": "จัดหนังสือบนชั้น",
+  "en": "Shelving Books",
   "tier": 3,
-  "dir": "05_One_Dimensional_Arrays/20",
+  "dir": "05_One_Dimensional_Arrays/25",
   "samples": 6
  },
  "601": {
-  "title": "robot ดูดฝุ่นแนวกากบาท",
-  "en": "Cross Cleaner",
+  "title": "ตารางยอดขายรายสัปดาห์",
+  "en": "Weekly Sales Table",
   "tier": 1,
   "dir": "06_Grids_and_2D_Arrays/1",
   "samples": 5
  },
  "602": {
-  "title": "ยอดเขาในแผนที่",
-  "en": "Peaks on the Map",
+  "title": "ลายตารางหมากรุก",
+  "en": "Chessboard Pattern Check",
   "tier": 1,
   "dir": "06_Grids_and_2D_Arrays/2",
   "samples": 5
  },
  "603": {
-  "title": "ภาพสะท้อนกระจก",
-  "en": "Mirror Pictures",
+  "title": "ขอบและด้านใน",
+  "en": "Frame and Inside",
   "tier": 1,
   "dir": "06_Grids_and_2D_Arrays/3",
-  "samples": 6
+  "samples": 5
  },
  "604": {
-  "title": "ผลรวมแนวทแยง",
-  "en": "Diagonal Sums",
+  "title": "บัตรบิงโก",
+  "en": "Bingo Card",
   "tier": 1,
   "dir": "06_Grids_and_2D_Arrays/4",
   "samples": 5
  },
  "605": {
-  "title": "ตรวจเส้นทางม้า",
-  "en": "Knight's Tour Checker",
+  "title": "ขยายภาพ",
+  "en": "Enlarge the Picture",
   "tier": 1,
   "dir": "06_Grids_and_2D_Arrays/5",
-  "samples": 6
+  "samples": 5
  },
  "606": {
-  "title": "ยามเฝ้าหอศิลป์",
-  "en": "Gallery Guards",
+  "title": "ยอดเขาในแผนที่",
+  "en": "Peaks on the Map",
   "tier": 1,
   "dir": "06_Grids_and_2D_Arrays/6",
   "samples": 5
  },
  "607": {
-  "title": "แสงเลเซอร์กับกระจก",
-  "en": "Laser and Mirrors",
+  "title": "robot ดูดฝุ่นแนวกากบาท",
+  "en": "Cross Cleaner",
   "tier": 1,
   "dir": "06_Grids_and_2D_Arrays/7",
   "samples": 5
  },
  "608": {
-  "title": "ค้นหาคำ 8 ทิศ",
-  "en": "Word Search",
-  "tier": 2,
+  "title": "ภาพสะท้อนกระจก",
+  "en": "Mirror Pictures",
+  "tier": 1,
   "dir": "06_Grids_and_2D_Arrays/8",
-  "samples": 5
+  "samples": 6
  },
  "609": {
-  "title": "เอียงกล่องทราย",
-  "en": "Tilting the Sand Box",
-  "tier": 2,
+  "title": "ผลรวมแนวทแยง",
+  "en": "Diagonal Sums",
+  "tier": 1,
   "dir": "06_Grids_and_2D_Arrays/9",
   "samples": 5
  },
  "610": {
-  "title": "รหัสก้นหอย",
-  "en": "Spiral Cipher",
-  "tier": 2,
+  "title": "ตรวจเส้นทางม้า",
+  "en": "Knight's Tour Checker",
+  "tier": 1,
   "dir": "06_Grids_and_2D_Arrays/10",
   "samples": 6
  },
  "611": {
-  "title": "ลายตราประทับซ้อน",
-  "en": "Fractal Stamp",
-  "tier": 2,
+  "title": "ยามเฝ้าหอศิลป์",
+  "en": "Gallery Guards",
+  "tier": 1,
   "dir": "06_Grids_and_2D_Arrays/11",
   "samples": 5
  },
  "612": {
-  "title": "เครื่องหมายบวกที่ใหญ่ที่สุด",
-  "en": "Largest Plus Sign",
-  "tier": 2,
+  "title": "ทาสีผนัง",
+  "en": "Painting the Wall",
+  "tier": 1,
   "dir": "06_Grids_and_2D_Arrays/12",
   "samples": 5
  },
  "613": {
-  "title": "ทาสีผนัง",
-  "en": "Painting the Wall",
+  "title": "แสงเลเซอร์กับกระจก",
+  "en": "Laser and Mirrors",
   "tier": 2,
   "dir": "06_Grids_and_2D_Arrays/13",
   "samples": 5
  },
  "614": {
-  "title": "วางชิ้นส่วนลงกระดาน",
-  "en": "Fitting the Piece",
+  "title": "ค้นหาคำ 8 ทิศ",
+  "en": "Word Search",
   "tier": 2,
   "dir": "06_Grids_and_2D_Arrays/14",
   "samples": 5
  },
  "615": {
-  "title": "พับกระดาษเจาะรู",
-  "en": "Fold and Punch",
+  "title": "เอียงกล่องทราย",
+  "en": "Tilting the Sand Box",
   "tier": 2,
   "dir": "06_Grids_and_2D_Arrays/15",
   "samples": 5
  },
  "616": {
-  "title": "สลับแถว สลับหลัก",
-  "en": "Swap and Transpose",
+  "title": "รหัสก้นหอย",
+  "en": "Spiral Cipher",
   "tier": 2,
   "dir": "06_Grids_and_2D_Arrays/16",
-  "samples": 5
+  "samples": 6
  },
  "617": {
-  "title": "ที่ดินผืนใหญ่ที่สุด",
-  "en": "Largest Clear Plot",
-  "tier": 3,
+  "title": "เครื่องหมายบวกที่ใหญ่ที่สุด",
+  "en": "Largest Plus Sign",
+  "tier": 2,
   "dir": "06_Grids_and_2D_Arrays/17",
   "samples": 5
  },
  "618": {
-  "title": "หมุนวงแหวน",
-  "en": "Rotating Rings",
-  "tier": 3,
+  "title": "สลับแถว สลับหลัก",
+  "en": "Swap and Transpose",
+  "tier": 2,
   "dir": "06_Grids_and_2D_Arrays/18",
   "samples": 5
  },
  "619": {
-  "title": "นับพื้นที่ว่างสี่เหลี่ยม",
-  "en": "Empty Rectangles",
-  "tier": 3,
+  "title": "ที่ดินผืนใหญ่ที่สุด",
+  "en": "Largest Clear Plot",
+  "tier": 2,
   "dir": "06_Grids_and_2D_Arrays/19",
   "samples": 5
  },
  "620": {
+  "title": "นับพื้นที่ว่างสี่เหลี่ยม",
+  "en": "Empty Rectangles",
+  "tier": 2,
+  "dir": "06_Grids_and_2D_Arrays/20",
+  "samples": 5
+ },
+ "621": {
+  "title": "ลายตราประทับซ้อน",
+  "en": "Fractal Stamp",
+  "tier": 2,
+  "dir": "06_Grids_and_2D_Arrays/21",
+  "samples": 5
+ },
+ "622": {
+  "title": "วางชิ้นส่วนลงกระดาน",
+  "en": "Fitting the Piece",
+  "tier": 2,
+  "dir": "06_Grids_and_2D_Arrays/22",
+  "samples": 5
+ },
+ "623": {
+  "title": "หมุนวงแหวน",
+  "en": "Rotating Rings",
+  "tier": 2,
+  "dir": "06_Grids_and_2D_Arrays/23",
+  "samples": 5
+ },
+ "624": {
+  "title": "พับกระดาษเจาะรู",
+  "en": "Fold and Punch",
+  "tier": 3,
+  "dir": "06_Grids_and_2D_Arrays/24",
+  "samples": 5
+ },
+ "625": {
   "title": "ปิดไฟให้หมด",
   "en": "Lights Out",
   "tier": 3,
-  "dir": "06_Grids_and_2D_Arrays/20",
+  "dir": "06_Grids_and_2D_Arrays/25",
   "samples": 6
  },
  "701": {
-  "title": "ตรวจรหัสผ่าน",
-  "en": "Password Checker",
+  "title": "สลับตัวพิมพ์",
+  "en": "Swap the Case",
   "tier": 1,
   "dir": "07_Strings/1",
   "samples": 5
  },
  "702": {
-  "title": "รูปแบบชื่อตัวแปร",
-  "en": "Naming Styles",
+  "title": "อักษรย่อชื่อ",
+  "en": "Initials",
   "tier": 1,
   "dir": "07_Strings/2",
   "samples": 5
  },
  "703": {
-  "title": "ประโยคกลับหน้ากลับหลัง",
-  "en": "Palindrome Sentences",
+  "title": "กลับทีละคำ",
+  "en": "Reverse Each Word",
   "tier": 1,
   "dir": "07_Strings/3",
   "samples": 5
  },
  "704": {
-  "title": "พิมพ์ด้วยแป้นโทรศัพท์",
-  "en": "Keypad Typing",
+  "title": "คำที่ยาวที่สุด",
+  "en": "Longest Word",
   "tier": 1,
   "dir": "07_Strings/4",
   "samples": 5
  },
  "705": {
-  "title": "ต่อคำแบบซ้อนทับ",
-  "en": "Overlapping Join",
+  "title": "ใส่จุลภาคคั่นหลัก",
+  "en": "Thousands Separator",
   "tier": 1,
   "dir": "07_Strings/5",
   "samples": 5
  },
  "706": {
-  "title": "คำที่ซ่อนอยู่",
-  "en": "Hidden Words",
+  "title": "ตรวจรหัสผ่าน",
+  "en": "Password Checker",
   "tier": 1,
   "dir": "07_Strings/6",
   "samples": 5
  },
  "707": {
-  "title": "เลขรุ่นของ program",
-  "en": "Version Numbers",
+  "title": "ประโยคกลับหน้ากลับหลัง",
+  "en": "Palindrome Sentences",
   "tier": 1,
   "dir": "07_Strings/7",
   "samples": 5
  },
  "708": {
-  "title": "รวมเวลา",
-  "en": "Adding Durations",
-  "tier": 2,
+  "title": "รูปแบบชื่อตัวแปร",
+  "en": "Naming Styles",
+  "tier": 1,
   "dir": "07_Strings/8",
   "samples": 5
  },
  "709": {
-  "title": "พจนานุกรมต่างดาว",
-  "en": "Alien Dictionary Order",
-  "tier": 2,
+  "title": "พิมพ์ด้วยแป้นโทรศัพท์",
+  "en": "Keypad Typing",
+  "tier": 1,
   "dir": "07_Strings/9",
   "samples": 5
  },
  "710": {
-  "title": "จัดเรียงเป็น palindrome",
-  "en": "Rearrange into a Palindrome",
-  "tier": 2,
+  "title": "ต่อคำแบบซ้อนทับ",
+  "en": "Overlapping Join",
+  "tier": 1,
   "dir": "07_Strings/10",
   "samples": 5
  },
  "711": {
-  "title": "ทำให้เป็นลายซ้ำ",
-  "en": "Make It Periodic",
-  "tier": 2,
+  "title": "คำที่ซ่อนอยู่",
+  "en": "Hidden Words",
+  "tier": 1,
   "dir": "07_Strings/11",
   "samples": 5
  },
  "712": {
-  "title": "เรียงจำนวนยักษ์",
-  "en": "Sorting Huge Integers",
-  "tier": 2,
+  "title": "เลขรุ่นของ program",
+  "en": "Version Numbers",
+  "tier": 1,
   "dir": "07_Strings/12",
   "samples": 5
  },
  "713": {
-  "title": "ทายคำ",
-  "en": "Word Guessing",
+  "title": "รวมเวลา",
+  "en": "Adding Durations",
   "tier": 2,
   "dir": "07_Strings/13",
   "samples": 5
  },
  "714": {
-  "title": "สร้อยลูกปัด",
-  "en": "Bead Necklaces",
+  "title": "พจนานุกรมต่างดาว",
+  "en": "Alien Dictionary Order",
   "tier": 2,
   "dir": "07_Strings/14",
   "samples": 5
  },
  "715": {
-  "title": "ถอดรหัส Base64",
-  "en": "Base64 Decoding",
+  "title": "จัดเรียงเป็น palindrome",
+  "en": "Rearrange into a Palindrome",
   "tier": 2,
   "dir": "07_Strings/15",
   "samples": 5
  },
  "716": {
-  "title": "ช่วงที่มีครบทุกตัว",
-  "en": "Shortest Complete Window",
+  "title": "เรียงจำนวนยักษ์",
+  "en": "Sorting Huge Integers",
   "tier": 2,
   "dir": "07_Strings/16",
   "samples": 5
  },
  "717": {
-  "title": "ถอดรหัสรั้ว",
-  "en": "Rail Fence Decoder",
-  "tier": 3,
+  "title": "ถอดรหัส Base64",
+  "en": "Base64 Decoding",
+  "tier": 2,
   "dir": "07_Strings/17",
   "samples": 5
  },
  "718": {
-  "title": "สระเท่าพยัญชนะ",
-  "en": "Balanced Substrings",
-  "tier": 3,
+  "title": "ช่วงที่มีครบทุกตัว",
+  "en": "Shortest Complete Window",
+  "tier": 2,
   "dir": "07_Strings/18",
   "samples": 5
  },
  "719": {
-  "title": "ลบให้น้อยที่สุด",
-  "en": "Delete to Minimize",
+  "title": "สระเท่าพยัญชนะ",
+  "en": "Balanced Substrings",
   "tier": 3,
   "dir": "07_Strings/19",
   "samples": 5
  },
  "720": {
-  "title": "ขยายข้อความซ้อน",
-  "en": "Nested Expansion",
-  "tier": 3,
+  "title": "ทำให้เป็นลายซ้ำ",
+  "en": "Make It Periodic",
+  "tier": 2,
   "dir": "07_Strings/20",
   "samples": 5
  },
+ "721": {
+  "title": "ทายคำ",
+  "en": "Word Guessing",
+  "tier": 2,
+  "dir": "07_Strings/21",
+  "samples": 5
+ },
+ "722": {
+  "title": "สร้อยลูกปัด",
+  "en": "Bead Necklaces",
+  "tier": 2,
+  "dir": "07_Strings/22",
+  "samples": 5
+ },
+ "723": {
+  "title": "ถอดรหัสรั้ว",
+  "en": "Rail Fence Decoder",
+  "tier": 3,
+  "dir": "07_Strings/23",
+  "samples": 5
+ },
+ "724": {
+  "title": "ขยายข้อความซ้อน",
+  "en": "Nested Expansion",
+  "tier": 3,
+  "dir": "07_Strings/24",
+  "samples": 5
+ },
  "801": {
-  "title": "เวลาถึงปลายทาง",
-  "en": "Arrival Time",
+  "title": "อีก N วันเป็นวันอะไร",
+  "en": "Weekday Countdown",
   "tier": 1,
   "dir": "08_Simulation_and_Calendars/1",
   "samples": 5
  },
  "802": {
-  "title": "ลิฟต์ส่งของ",
-  "en": "Freight Elevator",
+  "title": "พรุ่งนี้และเมื่อวาน",
+  "en": "Tomorrow and Yesterday",
   "tier": 1,
   "dir": "08_Simulation_and_Calendars/2",
   "samples": 5
  },
  "803": {
-  "title": "ไฟจราจร",
-  "en": "Traffic Light",
+  "title": "หอยทากปีนบ่อ",
+  "en": "Snail in the Well",
   "tier": 1,
   "dir": "08_Simulation_and_Calendars/3",
   "samples": 5
  },
  "804": {
-  "title": "ถังเก็บน้ำฝน",
-  "en": "Rainwater Tank",
+  "title": "ลูกบอลเด้ง",
+  "en": "Bouncing Ball",
   "tier": 1,
   "dir": "08_Simulation_and_Calendars/4",
   "samples": 5
  },
  "805": {
-  "title": "บันไดงู",
-  "en": "Snakes and Ladders",
+  "title": "ตั้งเวลาอ่านหนังสือ",
+  "en": "Study Timer",
   "tier": 1,
   "dir": "08_Simulation_and_Calendars/5",
   "samples": 5
  },
  "806": {
-  "title": "วันครบกำหนดคืนหนังสือ",
-  "en": "Library Due Date",
+  "title": "เวลาถึงปลายทาง",
+  "en": "Arrival Time",
   "tier": 1,
   "dir": "08_Simulation_and_Calendars/6",
   "samples": 5
  },
  "807": {
-  "title": "จองที่นั่งติดกัน",
-  "en": "Booking Seats Together",
+  "title": "ลิฟต์ส่งของ",
+  "en": "Freight Elevator",
   "tier": 1,
   "dir": "08_Simulation_and_Calendars/7",
   "samples": 5
  },
  "808": {
-  "title": "ปฏิทินต่างดาว",
-  "en": "Alien Calendar",
-  "tier": 2,
+  "title": "ถังเก็บน้ำฝน",
+  "en": "Rainwater Tank",
+  "tier": 1,
   "dir": "08_Simulation_and_Calendars/8",
   "samples": 5
  },
  "809": {
-  "title": "ค่าโทรศัพท์",
-  "en": "Phone Bill",
-  "tier": 2,
+  "title": "ไฟจราจร",
+  "en": "Traffic Light",
+  "tier": 1,
   "dir": "08_Simulation_and_Calendars/9",
   "samples": 5
  },
  "810": {
-  "title": "game ไพ่สองกอง",
-  "en": "Two-Pile Card Game",
-  "tier": 2,
+  "title": "บันไดงู",
+  "en": "Snakes and Ladders",
+  "tier": 1,
   "dir": "08_Simulation_and_Calendars/10",
   "samples": 5
  },
  "811": {
-  "title": "ของเข้าก่อนออกก่อน",
-  "en": "First In, First Out",
-  "tier": 2,
+  "title": "วันครบกำหนดคืนหนังสือ",
+  "en": "Library Due Date",
+  "tier": 1,
   "dir": "08_Simulation_and_Calendars/11",
   "samples": 5
  },
  "812": {
-  "title": "เที่ยวบินข้ามเขตเวลา",
-  "en": "Flights Across Time Zones",
-  "tier": 2,
+  "title": "จองที่นั่งติดกัน",
+  "en": "Booking Seats Together",
+  "tier": 1,
   "dir": "08_Simulation_and_Calendars/12",
   "samples": 5
  },
  "813": {
-  "title": "domino ล้ม",
-  "en": "Falling Dominoes",
-  "tier": 2,
+  "title": "หลอดไฟวงกลม",
+  "en": "Ring of Lamps",
+  "tier": 3,
   "dir": "08_Simulation_and_Calendars/13",
-  "samples": 6
+  "samples": 5
  },
  "814": {
-  "title": "บัตรโดยสารต่อรถ",
-  "en": "Transfer Fares",
+  "title": "ปฏิทินต่างดาว",
+  "en": "Alien Calendar",
   "tier": 2,
   "dir": "08_Simulation_and_Calendars/14",
   "samples": 5
  },
  "815": {
-  "title": "รถรับส่งวนรอบ",
-  "en": "Loop Shuttle Bus",
+  "title": "ค่าโทรศัพท์",
+  "en": "Phone Bill",
   "tier": 2,
   "dir": "08_Simulation_and_Calendars/15",
   "samples": 5
  },
  "816": {
-  "title": "ผลัดกันใช้ CPU",
-  "en": "Round-Robin CPU",
+  "title": "game ไพ่สองกอง",
+  "en": "Two-Pile Card Game",
   "tier": 2,
   "dir": "08_Simulation_and_Calendars/16",
   "samples": 5
  },
  "817": {
-  "title": "หลอดไฟวงกลม",
-  "en": "Ring of Lamps",
-  "tier": 3,
+  "title": "ของเข้าก่อนออกก่อน",
+  "en": "First In, First Out",
+  "tier": 2,
   "dir": "08_Simulation_and_Calendars/17",
   "samples": 5
  },
  "818": {
-  "title": "วันศุกร์ที่ 13",
-  "en": "Friday the 13th",
-  "tier": 3,
+  "title": "domino ล้ม",
+  "en": "Falling Dominoes",
+  "tier": 2,
   "dir": "08_Simulation_and_Calendars/18",
-  "samples": 5
+  "samples": 6
  },
  "819": {
-  "title": "ตัวต่อตกลงมา",
-  "en": "Falling Pieces",
+  "title": "วันศุกร์ที่ 13",
+  "en": "Friday the 13th",
   "tier": 3,
   "dir": "08_Simulation_and_Calendars/19",
   "samples": 5
  },
  "820": {
-  "title": "มดบนกิ่งไม้",
-  "en": "Ants on a Branch",
-  "tier": 3,
+  "title": "เที่ยวบินข้ามเขตเวลา",
+  "en": "Flights Across Time Zones",
+  "tier": 2,
   "dir": "08_Simulation_and_Calendars/20",
   "samples": 5
  },
+ "821": {
+  "title": "ผลัดกันใช้ CPU",
+  "en": "Round-Robin CPU",
+  "tier": 2,
+  "dir": "08_Simulation_and_Calendars/21",
+  "samples": 5
+ },
+ "822": {
+  "title": "บัตรโดยสารต่อรถ",
+  "en": "Transfer Fares",
+  "tier": 2,
+  "dir": "08_Simulation_and_Calendars/22",
+  "samples": 5
+ },
+ "823": {
+  "title": "มดบนกิ่งไม้",
+  "en": "Ants on a Branch",
+  "tier": 3,
+  "dir": "08_Simulation_and_Calendars/23",
+  "samples": 5
+ },
+ "824": {
+  "title": "ตัวต่อตกลงมา",
+  "en": "Falling Pieces",
+  "tier": 3,
+  "dir": "08_Simulation_and_Calendars/24",
+  "samples": 5
+ },
+ "825": {
+  "title": "รถรับส่งวนรอบ",
+  "en": "Loop Shuttle Bus",
+  "tier": 2,
+  "dir": "08_Simulation_and_Calendars/25",
+  "samples": 5
+ },
  "901": {
-  "title": "ชมรมสามชมรม",
-  "en": "Three Clubs",
+  "title": "ผลคูณคาร์ทีเซียน",
+  "en": "Cartesian Product",
   "tier": 1,
   "dir": "09_Sets_Matrices_and_Logic/1",
-  "samples": 6
+  "samples": 5
  },
  "902": {
-  "title": "เลือก subset ตามเงื่อนไข",
-  "en": "Subsets with Rules",
+  "title": "เกตต่อกันเป็นแถว",
+  "en": "Logic Gates in a Row",
   "tier": 1,
   "dir": "09_Sets_Matrices_and_Logic/2",
-  "samples": 6
+  "samples": 5
  },
  "903": {
-  "title": "สลับที่คูณ matrix",
-  "en": "Do They Commute?",
+  "title": "บวกและคูณ matrix ด้วยจำนวน",
+  "en": "Add and Scale Matrices",
   "tier": 1,
   "dir": "09_Sets_Matrices_and_Logic/3",
   "samples": 5
  },
  "904": {
-  "title": "ทุกตัวและบางตัว",
-  "en": "For All and There Exists",
+  "title": "หนึ่งต่อหนึ่งและทั่วถึง",
+  "en": "One-to-One and Onto",
   "tier": 1,
   "dir": "09_Sets_Matrices_and_Logic/4",
-  "samples": 6
+  "samples": 5
  },
  "905": {
-  "title": "ประกอบความสัมพันธ์",
-  "en": "Composing Relations",
+  "title": "ตารางหารลงตัว",
+  "en": "Divisibility Table",
   "tier": 1,
   "dir": "09_Sets_Matrices_and_Logic/5",
   "samples": 5
  },
  "906": {
-  "title": "ผลต่างสมมาตรต่อกัน",
-  "en": "Chained Symmetric Difference",
-  "tier": 1,
+  "title": "หารด้วยตัวใดตัวหนึ่งลงตัว",
+  "en": "Divisible by Someone",
+  "tier": 3,
   "dir": "09_Sets_Matrices_and_Logic/6",
-  "samples": 6
- },
- "907": {
-  "title": "trace และผลรวมของผลคูณ",
-  "en": "Trace and Total of a Product",
-  "tier": 1,
-  "dir": "09_Sets_Matrices_and_Logic/7",
   "samples": 5
  },
+ "907": {
+  "title": "เลือก subset ตามเงื่อนไข",
+  "en": "Subsets with Rules",
+  "tier": 1,
+  "dir": "09_Sets_Matrices_and_Logic/7",
+  "samples": 6
+ },
  "908": {
-  "title": "หา function ที่หายไป",
-  "en": "The Missing Function",
-  "tier": 2,
+  "title": "สลับที่คูณ matrix",
+  "en": "Do They Commute?",
+  "tier": 1,
   "dir": "09_Sets_Matrices_and_Logic/8",
   "samples": 5
  },
  "909": {
-  "title": "แปลงจุดทั้งแผนที่",
-  "en": "Transform Every Point",
-  "tier": 2,
+  "title": "ทุกตัวและบางตัว",
+  "en": "For All and There Exists",
+  "tier": 1,
   "dir": "09_Sets_Matrices_and_Logic/9",
-  "samples": 5
+  "samples": 6
  },
  "910": {
-  "title": "ประพจน์สมมูลกันหรือไม่",
-  "en": "Equivalent Statements",
-  "tier": 2,
+  "title": "ผลต่างสมมาตรต่อกัน",
+  "en": "Chained Symmetric Difference",
+  "tier": 1,
   "dir": "09_Sets_Matrices_and_Logic/10",
-  "samples": 5
+  "samples": 6
  },
  "911": {
-  "title": "ตัวหารที่อยู่ติดกัน",
-  "en": "Covering Pairs of Divisibility",
-  "tier": 2,
+  "title": "trace และผลรวมของผลคูณ",
+  "en": "Trace and Total of a Product",
+  "tier": 1,
   "dir": "09_Sets_Matrices_and_Logic/11",
   "samples": 5
  },
  "912": {
-  "title": "คูณ matrix ที่มีศูนย์มาก",
-  "en": "Multiplying Sparse Matrices",
+  "title": "หา function ที่หายไป",
+  "en": "The Missing Function",
   "tier": 2,
   "dir": "09_Sets_Matrices_and_Logic/12",
   "samples": 5
  },
  "913": {
-  "title": "อนุมานทีละรอบ",
-  "en": "Deduction in Rounds",
+  "title": "แปลงจุดทั้งแผนที่",
+  "en": "Transform Every Point",
   "tier": 2,
   "dir": "09_Sets_Matrices_and_Logic/13",
-  "samples": 6
+  "samples": 5
  },
  "914": {
   "title": "set ที่ประกอบจากช่วง",
@@ -1232,591 +1484,458 @@
   "samples": 5
  },
  "917": {
-  "title": "สลับซ้ำจนกลับที่เดิม",
-  "en": "Back to the Start",
-  "tier": 3,
+  "title": "ชมรมสามชมรม",
+  "en": "Three Clubs",
+  "tier": 1,
   "dir": "09_Sets_Matrices_and_Logic/17",
   "samples": 6
  },
  "918": {
-  "title": "หารด้วยตัวใดตัวหนึ่งลงตัว",
-  "en": "Divisible by Someone",
-  "tier": 3,
+  "title": "ประกอบความสัมพันธ์",
+  "en": "Composing Relations",
+  "tier": 1,
   "dir": "09_Sets_Matrices_and_Logic/18",
   "samples": 5
  },
  "919": {
-  "title": "monotone และ self-dual",
-  "en": "Monotone and Self-Dual",
-  "tier": 3,
+  "title": "คูณ matrix ที่มีศูนย์มาก",
+  "en": "Multiplying Sparse Matrices",
+  "tier": 2,
   "dir": "09_Sets_Matrices_and_Logic/19",
   "samples": 5
  },
  "920": {
+  "title": "อนุมานทีละรอบ",
+  "en": "Deduction in Rounds",
+  "tier": 2,
+  "dir": "09_Sets_Matrices_and_Logic/20",
+  "samples": 6
+ },
+ "921": {
+  "title": "สลับซ้ำจนกลับที่เดิม",
+  "en": "Back to the Start",
+  "tier": 3,
+  "dir": "09_Sets_Matrices_and_Logic/21",
+  "samples": 6
+ },
+ "922": {
+  "title": "monotone และ self-dual",
+  "en": "Monotone and Self-Dual",
+  "tier": 3,
+  "dir": "09_Sets_Matrices_and_Logic/22",
+  "samples": 5
+ },
+ "923": {
   "title": "ผลคูณ matrix ในช่วง",
   "en": "Matrix Products over Ranges",
   "tier": 3,
-  "dir": "09_Sets_Matrices_and_Logic/20",
+  "dir": "09_Sets_Matrices_and_Logic/23",
+  "samples": 5
+ },
+ "924": {
+  "title": "ตัวหารที่อยู่ติดกัน",
+  "en": "Covering Pairs of Divisibility",
+  "tier": 2,
+  "dir": "09_Sets_Matrices_and_Logic/24",
+  "samples": 5
+ },
+ "925": {
+  "title": "ประพจน์สมมูลกันหรือไม่",
+  "en": "Equivalent Statements",
+  "tier": 2,
+  "dir": "09_Sets_Matrices_and_Logic/25",
   "samples": 5
  },
  "1001": {
-  "title": "ลำดับสองพจน์ก่อนหน้า",
-  "en": "Two-Term Recurrence",
+  "title": "ข่าวแพร่ในโรงเรียน",
+  "en": "Spreading News",
   "tier": 1,
   "dir": "10_Recurrences_and_Counting/1",
-  "samples": 6
+  "samples": 5
  },
  "1002": {
-  "title": "บันไดขั้นชำรุด",
-  "en": "Broken Stairs",
+  "title": "นับชุดแต่งตัว",
+  "en": "Outfit Count",
   "tier": 1,
   "dir": "10_Recurrences_and_Counting/2",
-  "samples": 6
+  "samples": 5
  },
  "1003": {
-  "title": "จ่ายเงินพอดี",
-  "en": "Exact Payment",
+  "title": "สามเหลี่ยมจุดโตขึ้น",
+  "en": "Growing Triangle of Dots",
   "tier": 1,
   "dir": "10_Recurrences_and_Counting/3",
-  "samples": 6
+  "samples": 5
  },
  "1004": {
-  "title": "กระต่ายอายุสั้น",
-  "en": "Short-Lived Rabbits",
+  "title": "จ่ายเงินพอดี",
+  "en": "Exact Payment",
   "tier": 1,
   "dir": "10_Recurrences_and_Counting/4",
   "samples": 6
  },
  "1005": {
-  "title": "สามเหลี่ยมจากลวดหนึ่งเส้น",
-  "en": "Triangles from One Wire",
+  "title": "นับการเรียก function",
+  "en": "Counting Function Calls",
   "tier": 1,
   "dir": "10_Recurrences_and_Counting/5",
   "samples": 6
  },
  "1006": {
-  "title": "นับการเรียก function",
-  "en": "Counting Function Calls",
-  "tier": 1,
+  "title": "function แบ่งครึ่ง",
+  "en": "The Halving Function",
+  "tier": 2,
   "dir": "10_Recurrences_and_Counting/6",
-  "samples": 6
+  "samples": 5
  },
  "1007": {
-  "title": "แบ่งขนมให้สามพี่น้อง",
-  "en": "Sweets for Three Siblings",
+  "title": "บันไดขั้นชำรุด",
+  "en": "Broken Stairs",
   "tier": 1,
   "dir": "10_Recurrences_and_Counting/7",
   "samples": 6
  },
  "1008": {
-  "title": "จัดทีมแข่งขัน",
-  "en": "Picking a Team",
-  "tier": 2,
+  "title": "สามเหลี่ยมจากลวดหนึ่งเส้น",
+  "en": "Triangles from One Wire",
+  "tier": 1,
   "dir": "10_Recurrences_and_Counting/8",
   "samples": 6
  },
  "1009": {
-  "title": "เรียงตัวอักษรไม่ให้ซ้ำติดกัน",
-  "en": "No Twin Neighbours",
+  "title": "string ต่อกันแบบ Fibonacci",
+  "en": "Fibonacci Strings",
   "tier": 2,
   "dir": "10_Recurrences_and_Counting/9",
-  "samples": 6
+  "samples": 5
  },
  "1010": {
-  "title": "รหัสผ่านสามสี",
-  "en": "Three-Colour Passwords",
-  "tier": 2,
+  "title": "ตั๋วนำโชค",
+  "en": "Lucky Tickets",
+  "tier": 3,
   "dir": "10_Recurrences_and_Counting/10",
   "samples": 6
  },
  "1011": {
-  "title": "queen บนกระดานมีหลุม",
-  "en": "Queens on a Board with Holes",
-  "tier": 2,
+  "title": "ลำดับสองพจน์ก่อนหน้า",
+  "en": "Two-Term Recurrence",
+  "tier": 1,
   "dir": "10_Recurrences_and_Counting/11",
   "samples": 6
  },
  "1012": {
-  "title": "บวกเลขด้วยตัวอักษร",
-  "en": "Letter Addition",
-  "tier": 2,
+  "title": "กระต่ายอายุสั้น",
+  "en": "Short-Lived Rabbits",
+  "tier": 1,
   "dir": "10_Recurrences_and_Counting/12",
   "samples": 6
  },
  "1013": {
-  "title": "string ต่อกันแบบ Fibonacci",
-  "en": "Fibonacci Strings",
-  "tier": 2,
+  "title": "แบ่งขนมให้สามพี่น้อง",
+  "en": "Sweets for Three Siblings",
+  "tier": 1,
   "dir": "10_Recurrences_and_Counting/13",
-  "samples": 5
+  "samples": 6
  },
  "1014": {
-  "title": "function แบ่งครึ่ง",
-  "en": "The Halving Function",
-  "tier": 2,
-  "dir": "10_Recurrences_and_Counting/14",
-  "samples": 5
- },
- "1015": {
   "title": "จับฉลากของขวัญ",
   "en": "Gift Exchange",
   "tier": 2,
-  "dir": "10_Recurrences_and_Counting/15",
+  "dir": "10_Recurrences_and_Counting/14",
   "samples": 6
  },
+ "1015": {
+  "title": "พรมลายสามส่วน",
+  "en": "Carpet of Thirds",
+  "tier": 3,
+  "dir": "10_Recurrences_and_Counting/15",
+  "samples": 5
+ },
  "1016": {
-  "title": "แบ่งกลุ่มทำงาน",
-  "en": "Study Groups",
+  "title": "เรียงตัวอักษรไม่ให้ซ้ำติดกัน",
+  "en": "No Twin Neighbours",
   "tier": 2,
   "dir": "10_Recurrences_and_Counting/16",
   "samples": 6
  },
  "1017": {
-  "title": "ปูกระเบื้องทางเดินกว้างสามช่อง",
-  "en": "Tiling a 3-Wide Corridor",
-  "tier": 3,
+  "title": "จัดทีมแข่งขัน",
+  "en": "Picking a Team",
+  "tier": 2,
   "dir": "10_Recurrences_and_Counting/17",
   "samples": 6
  },
  "1018": {
-  "title": "จับมือรอบโต๊ะกลม",
-  "en": "Handshakes Around the Table",
-  "tier": 3,
+  "title": "รหัสผ่านสามสี",
+  "en": "Three-Colour Passwords",
+  "tier": 2,
   "dir": "10_Recurrences_and_Counting/18",
   "samples": 6
  },
  "1019": {
-  "title": "ตั๋วนำโชค",
-  "en": "Lucky Tickets",
-  "tier": 3,
+  "title": "queen บนกระดานมีหลุม",
+  "en": "Queens on a Board with Holes",
+  "tier": 2,
   "dir": "10_Recurrences_and_Counting/19",
   "samples": 6
  },
  "1020": {
-  "title": "พรมลายสามส่วน",
-  "en": "Carpet of Thirds",
-  "tier": 3,
+  "title": "บวกเลขด้วยตัวอักษร",
+  "en": "Letter Addition",
+  "tier": 2,
   "dir": "10_Recurrences_and_Counting/20",
-  "samples": 5
+  "samples": 6
+ },
+ "1021": {
+  "title": "ปูกระเบื้องทางเดินกว้างสามช่อง",
+  "en": "Tiling a 3-Wide Corridor",
+  "tier": 3,
+  "dir": "10_Recurrences_and_Counting/21",
+  "samples": 6
+ },
+ "1022": {
+  "title": "แบ่งกลุ่มทำงาน",
+  "en": "Study Groups",
+  "tier": 2,
+  "dir": "10_Recurrences_and_Counting/22",
+  "samples": 6
+ },
+ "1023": {
+  "title": "จับมือรอบโต๊ะกลม",
+  "en": "Handshakes Around the Table",
+  "tier": 3,
+  "dir": "10_Recurrences_and_Counting/23",
+  "samples": 6
  },
  "1101": {
-  "title": "แถวถ่ายรูปหมู่",
-  "en": "Class Photo Line",
+  "title": "เรียงพัสดุตามน้ำหนัก",
+  "en": "Parcel Weights",
   "tier": 1,
   "dir": "11_Sorting/1",
-  "samples": 6
+  "samples": 5
  },
  "1102": {
-  "title": "รถเมล์ออกถี่ที่สุด",
-  "en": "Bus Gaps",
+  "title": "ขนมจากเงินค่าขนม",
+  "en": "Pocket Money Snacks",
   "tier": 1,
   "dir": "11_Sorting/2",
-  "samples": 6
+  "samples": 5
  },
  "1103": {
-  "title": "ลำดับของหมอดู",
-  "en": "Digit Sum Order",
+  "title": "ตัดคะแนนสูงสุดต่ำสุด",
+  "en": "Drop the Highest and Lowest",
   "tier": 1,
   "dir": "11_Sorting/3",
   "samples": 5
  },
  "1104": {
-  "title": "คะแนนอันดับที่ K",
-  "en": "K-th Highest Score",
+  "title": "ถุงลูกแก้วสองใบ",
+  "en": "Two Bags of Marbles",
   "tier": 1,
   "dir": "11_Sorting/4",
-  "samples": 6
+  "samples": 5
  },
  "1105": {
-  "title": "ดัชนี h",
-  "en": "H-Index",
+  "title": "รถเมล์ออกถี่ที่สุด",
+  "en": "Bus Gaps",
   "tier": 1,
   "dir": "11_Sorting/5",
   "samples": 6
  },
  "1106": {
-  "title": "จับคู่เต้นรำ",
-  "en": "Dance Partners",
-  "tier": 1,
+  "title": "ระยะทางระหว่างบ้านทุกคู่",
+  "en": "Distance Between All Houses",
+  "tier": 2,
   "dir": "11_Sorting/6",
-  "samples": 6
+  "samples": 5
  },
  "1107": {
-  "title": "ที่นั่งติดกันยาวที่สุด",
-  "en": "Longest Run of Seat Numbers",
+  "title": "แถวถ่ายรูปหมู่",
+  "en": "Class Photo Line",
   "tier": 1,
   "dir": "11_Sorting/7",
   "samples": 6
  },
  "1108": {
-  "title": "ถนนที่ซ่อมแล้ว",
-  "en": "Road Repairs",
-  "tier": 2,
+  "title": "ลำดับของหมอดู",
+  "en": "Digit Sum Order",
+  "tier": 1,
   "dir": "11_Sorting/8",
-  "samples": 6
+  "samples": 5
  },
  "1109": {
-  "title": "เรือข้ามฟาก",
-  "en": "Ferry Boats",
-  "tier": 2,
+  "title": "คะแนนอันดับที่ K",
+  "en": "K-th Highest Score",
+  "tier": 1,
   "dir": "11_Sorting/9",
   "samples": 6
  },
  "1110": {
-  "title": "ต่อบัตรตัวเลขให้มากที่สุด",
-  "en": "Biggest Number from Cards",
+  "title": "ระดับคะแนน",
+  "en": "Score Levels",
   "tier": 2,
   "dir": "11_Sorting/10",
   "samples": 6
  },
  "1111": {
-  "title": "คิวเครื่องซักผ้า",
-  "en": "Laundry Queue",
+  "title": "ราคาใกล้กัน",
+  "en": "Closest Prices",
   "tier": 2,
   "dir": "11_Sorting/11",
   "samples": 5
  },
  "1112": {
-  "title": "เรียงตารางคำนวณ",
-  "en": "Spreadsheet Sort",
+  "title": "คืนที่โรงแรมคึกคักที่สุด",
+  "en": "Hotel Peak",
   "tier": 2,
   "dir": "11_Sorting/12",
-  "samples": 5
+  "samples": 6
  },
  "1113": {
-  "title": "ระดับคะแนน",
-  "en": "Score Levels",
-  "tier": 2,
+  "title": "ดัชนี h",
+  "en": "H-Index",
+  "tier": 1,
   "dir": "11_Sorting/13",
   "samples": 6
  },
  "1114": {
-  "title": "ราคาใกล้กัน",
-  "en": "Closest Prices",
-  "tier": 2,
+  "title": "จับคู่เต้นรำ",
+  "en": "Dance Partners",
+  "tier": 1,
   "dir": "11_Sorting/14",
-  "samples": 5
+  "samples": 6
  },
  "1115": {
-  "title": "คืนที่โรงแรมคึกคักที่สุด",
-  "en": "Hotel Peak",
-  "tier": 2,
+  "title": "ที่นั่งติดกันยาวที่สุด",
+  "en": "Longest Run of Seat Numbers",
+  "tier": 1,
   "dir": "11_Sorting/15",
   "samples": 6
  },
  "1116": {
-  "title": "ระยะทางระหว่างบ้านทุกคู่",
-  "en": "Distance Between All Houses",
+  "title": "คิวเครื่องซักผ้า",
+  "en": "Laundry Queue",
   "tier": 2,
   "dir": "11_Sorting/16",
   "samples": 5
  },
  "1117": {
-  "title": "ดูการแสดงในงานวัด",
-  "en": "Festival Shows",
-  "tier": 3,
+  "title": "เรียงตารางคำนวณ",
+  "en": "Spreadsheet Sort",
+  "tier": 2,
   "dir": "11_Sorting/17",
-  "samples": 6
+  "samples": 5
  },
  "1118": {
-  "title": "สลับบัตรให้เรียง",
-  "en": "Fewest Swaps",
-  "tier": 3,
+  "title": "ถนนที่ซ่อมแล้ว",
+  "en": "Road Repairs",
+  "tier": 2,
   "dir": "11_Sorting/18",
   "samples": 6
  },
  "1119": {
-  "title": "โต๊ะกลม",
-  "en": "Round Table",
-  "tier": 3,
+  "title": "เรือข้ามฟาก",
+  "en": "Ferry Boats",
+  "tier": 2,
   "dir": "11_Sorting/19",
   "samples": 6
  },
  "1120": {
+  "title": "สลับบัตรให้เรียง",
+  "en": "Fewest Swaps",
+  "tier": 3,
+  "dir": "11_Sorting/20",
+  "samples": 6
+ },
+ "1121": {
   "title": "รับเข้ามหาวิทยาลัย",
   "en": "University Admission",
   "tier": 3,
-  "dir": "11_Sorting/20",
+  "dir": "11_Sorting/21",
   "samples": 5
  },
  "1201": {
-  "title": "กองจาน",
-  "en": "Plate Stack",
+  "title": "ความสูงของกองกล่อง",
+  "en": "Box Pile Height",
   "tier": 1,
-  "dir": "12_Stacks_and_Queues/1",
+  "dir": "12_Managing_Data_with_Arrays/1",
   "samples": 5
  },
  "1202": {
+  "title": "กองจาน",
+  "en": "Plate Stack",
+  "tier": 1,
+  "dir": "12_Managing_Data_with_Arrays/2",
+  "samples": 5
+ },
+ "1203": {
   "title": "พิมพ์แล้วลบ",
   "en": "Backspace Typing",
   "tier": 1,
-  "dir": "12_Stacks_and_Queues/2",
-  "samples": 6
- },
- "1203": {
-  "title": "ลูกปัดคู่หาย",
-  "en": "Remove Adjacent Pairs",
-  "tier": 1,
-  "dir": "12_Stacks_and_Queues/3",
+  "dir": "12_Managing_Data_with_Arrays/3",
   "samples": 6
  },
  "1204": {
-  "title": "เครื่องกลับไพ่",
-  "en": "Reverse in Groups",
+  "title": "จำนวนโดดเดี่ยวตัวแรก",
+  "en": "First Lonely Number",
   "tier": 1,
-  "dir": "12_Stacks_and_Queues/4",
-  "samples": 6
+  "dir": "12_Managing_Data_with_Arrays/4",
+  "samples": 5
  },
  "1205": {
-  "title": "สายเข้าล่าสุด",
-  "en": "Recent Calls",
+  "title": "สมุดโทรศัพท์",
+  "en": "Phone Book",
   "tier": 1,
-  "dir": "12_Stacks_and_Queues/5",
-  "samples": 6
+  "dir": "12_Managing_Data_with_Arrays/5",
+  "samples": 5
  },
  "1206": {
-  "title": "ร้านล้างรถ",
-  "en": "Car Wash",
+  "title": "แปลทีละคำ",
+  "en": "Word-for-Word Translation",
   "tier": 1,
-  "dir": "12_Stacks_and_Queues/6",
+  "dir": "12_Managing_Data_with_Arrays/6",
   "samples": 5
  },
  "1207": {
-  "title": "หยิบไพ่หัวท้าย",
-  "en": "Both Ends Game",
-  "tier": 1,
-  "dir": "12_Stacks_and_Queues/7",
+  "title": "แจกซาลาเปา",
+  "en": "School Lunch Line",
+  "tier": 2,
+  "dir": "12_Managing_Data_with_Arrays/7",
   "samples": 6
  },
  "1208": {
-  "title": "ตึกที่สูงกว่าถัดไป",
-  "en": "Next Taller Building",
-  "tier": 2,
-  "dir": "12_Stacks_and_Queues/8",
-  "samples": 6
+  "title": "รอยเท้า robot",
+  "en": "Robot Footprints",
+  "tier": 1,
+  "dir": "12_Managing_Data_with_Arrays/8",
+  "samples": 5
  },
  "1209": {
-  "title": "ซอยจอดรถแคบ",
-  "en": "Narrow Parking Alley",
-  "tier": 2,
-  "dir": "12_Stacks_and_Queues/9",
+  "title": "รหัสลับแทนตัวอักษร",
+  "en": "Secret Code Pattern",
+  "tier": 1,
+  "dir": "12_Managing_Data_with_Arrays/9",
   "samples": 5
  },
  "1210": {
   "title": "path ของ folder",
   "en": "Folder Path",
   "tier": 2,
-  "dir": "12_Stacks_and_Queues/10",
+  "dir": "12_Managing_Data_with_Arrays/10",
   "samples": 5
  },
  "1211": {
-  "title": "ดาวตกชนกัน",
-  "en": "Meteor Collisions",
-  "tier": 2,
-  "dir": "12_Stacks_and_Queues/11",
-  "samples": 6
- },
- "1212": {
-  "title": "แถวโรงอาหาร",
-  "en": "Canteen Line",
-  "tier": 2,
-  "dir": "12_Stacks_and_Queues/12",
-  "samples": 5
- },
- "1213": {
-  "title": "ห้องฉุกเฉิน",
-  "en": "Hospital Triage",
-  "tier": 2,
-  "dir": "12_Stacks_and_Queues/13",
-  "samples": 5
- },
- "1214": {
-  "title": "แถวหมุนได้",
-  "en": "Rotating Line",
-  "tier": 2,
-  "dir": "12_Stacks_and_Queues/14",
-  "samples": 6
- },
- "1215": {
-  "title": "กล่องที่เบาที่สุดในกอง",
-  "en": "Lightest Box in the Pile",
-  "tier": 2,
-  "dir": "12_Stacks_and_Queues/15",
-  "samples": 5
- },
- "1216": {
-  "title": "แจกซาลาเปา",
-  "en": "School Lunch Line",
-  "tier": 2,
-  "dir": "12_Stacks_and_Queues/16",
-  "samples": 6
- },
- "1217": {
-  "title": "ป้ายโฆษณาผืนใหญ่",
-  "en": "Largest Billboard",
-  "tier": 3,
-  "dir": "12_Stacks_and_Queues/17",
-  "samples": 6
- },
- "1218": {
-  "title": "อุณหภูมินิ่ง",
-  "en": "Steady Temperature",
-  "tier": 3,
-  "dir": "12_Stacks_and_Queues/18",
-  "samples": 6
- },
- "1219": {
-  "title": "เครื่องคิดเลข",
-  "en": "Calculator",
-  "tier": 3,
-  "dir": "12_Stacks_and_Queues/19",
-  "samples": 6
- },
- "1220": {
-  "title": "มองเห็นกัน",
-  "en": "People Who See Each Other",
-  "tier": 3,
-  "dir": "12_Stacks_and_Queues/20",
-  "samples": 6
- },
- "1301": {
-  "title": "สมุดโทรศัพท์",
-  "en": "Phone Book",
-  "tier": 1,
-  "dir": "13_Maps_and_Sets/1",
-  "samples": 5
- },
- "1302": {
-  "title": "ตั๋วซ้ำใบแรก",
-  "en": "First Repeated Ticket",
-  "tier": 1,
-  "dir": "13_Maps_and_Sets/2",
-  "samples": 5
- },
- "1303": {
-  "title": "สมุดคะแนนสอบย่อย",
-  "en": "Grade Book",
-  "tier": 1,
-  "dir": "13_Maps_and_Sets/3",
-  "samples": 5
- },
- "1304": {
-  "title": "รหัสลับแทนตัวอักษร",
-  "en": "Secret Code Pattern",
-  "tier": 1,
-  "dir": "13_Maps_and_Sets/4",
-  "samples": 5
- },
- "1305": {
-  "title": "คู่รายการที่รวมได้พอดี",
-  "en": "Pairs That Sum to S",
-  "tier": 1,
-  "dir": "13_Maps_and_Sets/5",
-  "samples": 5
- },
- "1306": {
-  "title": "ยืมคืนหนังสือ",
-  "en": "Library Loans",
-  "tier": 1,
-  "dir": "13_Maps_and_Sets/6",
-  "samples": 5
- },
- "1307": {
-  "title": "รอยเท้า robot",
-  "en": "Robot Footprints",
-  "tier": 1,
-  "dir": "13_Maps_and_Sets/7",
-  "samples": 5
- },
- "1308": {
-  "title": "กำไรพอดีเป้า",
-  "en": "Exact Budget Days",
-  "tier": 2,
-  "dir": "13_Maps_and_Sets/8",
-  "samples": 5
- },
- "1309": {
-  "title": "ซูชิไม่ซ้ำหน้า",
-  "en": "Longest Run Without Repeats",
-  "tier": 2,
-  "dir": "13_Maps_and_Sets/9",
-  "samples": 6
- },
- "1310": {
   "title": "กลุ่มคำสลับอักษร",
   "en": "Anagram Groups",
   "tier": 2,
-  "dir": "13_Maps_and_Sets/10",
+  "dir": "12_Managing_Data_with_Arrays/11",
   "samples": 6
  },
- "1311": {
-  "title": "ห้องพักโรงแรม",
-  "en": "Hotel Rooms",
+ "1212": {
+  "title": "แถวหมุนได้",
+  "en": "Rotating Line",
   "tier": 2,
-  "dir": "13_Maps_and_Sets/11",
-  "samples": 5
- },
- "1312": {
-  "title": "กระดานอันดับ",
-  "en": "Live Leaderboard",
-  "tier": 2,
-  "dir": "13_Maps_and_Sets/12",
-  "samples": 5
- },
- "1313": {
-  "title": "ตู้แช่ไอศกรีม",
-  "en": "Ice Cream Sizes",
-  "tier": 2,
-  "dir": "13_Maps_and_Sets/13",
-  "samples": 5
- },
- "1314": {
-  "title": "ยอดเข้าชม domain",
-  "en": "Domain Visits",
-  "tier": 2,
-  "dir": "13_Maps_and_Sets/14",
-  "samples": 5
- },
- "1315": {
-  "title": "ตั๋วงานดนตรี",
-  "en": "Concert Tickets",
-  "tier": 2,
-  "dir": "13_Maps_and_Sets/15",
-  "samples": 5
- },
- "1316": {
-  "title": "ชื่อผู้ใช้ไม่ซ้ำ",
-  "en": "Unique Usernames",
-  "tier": 2,
-  "dir": "13_Maps_and_Sets/16",
+  "dir": "12_Managing_Data_with_Arrays/12",
   "samples": 6
- },
- "1317": {
-  "title": "คู่คำเปลี่ยนตัวเดียว",
-  "en": "One Letter Apart",
-  "tier": 3,
-  "dir": "13_Maps_and_Sets/17",
-  "samples": 6
- },
- "1318": {
-  "title": "จองห้องประชุม",
-  "en": "Room Booking",
-  "tier": 3,
-  "dir": "13_Maps_and_Sets/18",
-  "samples": 6
- },
- "1319": {
-  "title": "จับคู่คำสั่งซื้อขายหุ้น",
-  "en": "Market Order Book",
-  "tier": 3,
-  "dir": "13_Maps_and_Sets/19",
-  "samples": 6
- },
- "1320": {
-  "title": "เติมคำอัตโนมัติ",
-  "en": "Autocomplete",
-  "tier": 3,
-  "dir": "13_Maps_and_Sets/20",
-  "samples": 5
  }
 }

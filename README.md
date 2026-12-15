@@ -1,7 +1,7 @@
 # C1_PRACTICE — POSN Camp 1 Topic Practice (teacher's guide)
 
 This repo is the source of the judge and test data that students run on their own computers for Camp 1
-topic practice (13 topics × 20 problems, easy to hard; since 4.0 one folder per problem, e.g.
+topic practice (12 topics of 12-25 problems, easy to hard; since 4.0 one folder per problem, e.g.
 `03_Primes_and_Divisors/05/03-05.cpp` next to `05_<Title>.pdf`). Students never clone it: they download `C1_Practice.zip` once from
 [Releases](https://github.com/Petkub/C1_PRACTICE/releases/latest), and from then on their judge **updates itself from
 this repo** every time you push to `main`.
@@ -91,7 +91,7 @@ that students already have). Outputs always come from sol.cpp.
 ### 4c. Add a new topic (e.g. topic 11)
 1. Add it to `C1_PRACTICE_SRC/topics.json` and write `topics/T11/1..20/`; check each problem.
 2. `python3 build.py all` writes `problems/batch/14_<Name>/`, the new entries of `problems.json` / `sets.json`,
-   `student/14_<Name>/Problems_14_<Name>.pdf` and the 20 problem PDFs (give the topic its `"dir"` in topics.json).
+   `student/14_<Name>/Problems_14_<Name>.pdf` and its problem PDFs (give the topic its `"dir"` in topics.json).
 3. Release. Existing students get the test data, the PDFs, `Makefile`, `judge.bat`, and the updater **creates**
    `14_<Name>/01/14-01.cpp ... 20/14-20.cpp` (code files are only ever created, never overwritten).
 

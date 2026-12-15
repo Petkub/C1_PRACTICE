@@ -1,5 +1,11 @@
 POSN Practice Judge - changes
 
+4.1  Problems fit Camp 1 better: every problem can be solved with plain loops and arrays in int, and the statements
+     give no hints. Each topic starts with new easy problems, so the problem numbers changed: every file you wrote
+     moves with its problem (e.g. 03_Primes_and_Divisors/01/03-01.cpp -> 05/03-05.cpp) and each move is printed;
+     nothing is overwritten or deleted. Topics 12 and 13 are now one topic, 12 Managing Data with Arrays; a problem
+     that left the practice keeps your file in old/ of its topic. Topics 1-6 are done; topics 7-12 get their
+     changes in the next update (no more moves then).
 4.0  One folder per problem: 03_Primes_and_Divisors/05/03-05.cpp (your code) next to 05_<Title>.pdf (that problem's
      statement alone); the whole topic is still in Problems_03_Primes_and_Divisors.pdf. Topic folders have English
      names 01_Conditions_and_Arithmetic ... 13_Maps_and_Sets. The update moves every file you wrote

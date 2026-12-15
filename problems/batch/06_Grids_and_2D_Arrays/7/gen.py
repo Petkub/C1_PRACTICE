@@ -1,49 +1,47 @@
 # Writes tests/NN.in for this problem. Samples first (01..05), then hidden tests.
 import os, random
 
-random.seed(607)
+random.seed(601)
+MAXV = 10**6
 tests = []
 
 def add(g):
     r, c = len(g), len(g[0])
-    assert 1 <= r <= 500 and 1 <= c <= 500
-    assert all(len(row) == c and set(row) <= set("./\\") for row in g)
-    tests.append(f"{r} {c}\n" + "".join(row + "\n" for row in g))
+    assert 1 <= r <= 300 and 1 <= c <= 300
+    assert all(len(row) == c and all(0 <= x <= MAXV for x in row) for row in g)
+    s = f"{r} {c}\n" + "".join(" ".join(map(str, row)) + "\n" for row in g)
+    tests.append(s)
 
-def rnd(r, c, p):
-    return ["".join(random.choice("/\\") if random.random() < p else "." for _ in range(c)) for _ in range(r)]
-
-def snake(r, c):
-    # one long path: the laser of row 1 sweeps the grid row by row
-    g = [["."] * c for _ in range(r)]
-    for i in range(0, r - 1, 2):
-        g[i][c - 1] = "\\"
-        g[i + 1][c - 1] = "/"
-        if i + 2 < r:
-            g[i + 1][0] = "/"
-            g[i + 2][0] = "\\"
-    return ["".join(row) for row in g]
+def rnd(r, c, lo, hi):
+    return [[random.randint(lo, hi) for _ in range(c)] for _ in range(r)]
 
 # samples
-add([".\\.", "...", "./."])
-add(["\\.\\", "./.", "\\.\\", "..."])
-add(["/"])
-add(["./\\", "\\/."])
-add(["....", "../.", "/\\.."])
+add([[1, 2, 0], [4, 9, 1], [0, 0, 3]])
+add([[0, 0], [0, 0]])
+add([[5, 1, 1, 1]])
+add([[2], [7], [1]])
+add([[1, 0, 1], [0, 0, 0], [1, 0, 1]])
 # hidden
-add(["."])
-add(["\\"])
-add(rnd(1, 500, 0.3))
-add(rnd(500, 1, 0.3))
-add(rnd(6, 7, 0.4))
-add(rnd(12, 10, 0.3))
-add(rnd(500, 500, 0.05))
-add(rnd(500, 500, 0.5))
-add(rnd(500, 500, 1.0))
-add(rnd(499, 500, 0.002))
-add(snake(500, 500))
-add(snake(7, 9))
-add(rnd(50, 300, 0.2))
+add([[0]])
+add([[MAXV]])
+add([[MAXV] * 300 for _ in range(300)])        # biggest sums, all ties
+add(rnd(300, 300, 0, MAXV))
+add(rnd(300, 1, 0, MAXV))
+add(rnd(1, 300, 0, MAXV))
+g = [[0] * 50 for _ in range(40)]               # big center must not be double counted
+g[10][10] = 100; g[10][30] = 60; g[20][10] = 60
+add(g)
+g = [[1] * 30 for _ in range(30)]               # best row/col cell differs from best cross
+for j in range(30): g[3][j] = 10
+for i in range(30): g[i][7] = 10
+g[3][7] = 0
+add(g)
+add(rnd(7, 9, 0, 3))
+add(rnd(20, 15, 0, 1))
+add(rnd(120, 200, 0, 1000))
+g = rnd(60, 60, 0, 10)
+g[59][59] = MAXV
+add(g)
 
 os.makedirs("tests", exist_ok=True)
 for i, t in enumerate(tests, 1):

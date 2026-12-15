@@ -1,53 +1,52 @@
 # Writes tests/NN.in for this problem. Samples first (01..05), then hidden tests.
-# Generates a plaintext M, encodes it, and writes K and C.
-import os, random, string
+import os, random, base64
 
-random.seed(707)
+random.seed(715)
 tests = []
-ALNUM = string.ascii_lowercase + string.digits
-MAXN = 1_000_000
+PRINT = [chr(c) for c in range(32, 127)]
 
-def encode(m, k):
-    rows = [[] for _ in range(min(k, len(m)))]
-    r, d = 0, 1
-    for ch in m:
-        rows[r].append(ch)
-        if k > 1:
-            if not (0 <= r + d < len(rows)):
-                d = -d
-            r += d
-    return "".join("".join(x) for x in rows)
+def enc(m):
+    # Base64 exactly as described in the statement
+    alpha = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/"
+    bits = "".join(format(ord(c), "08b") for c in m)
+    bits += "0" * (-len(bits) % 6)
+    out = "".join(alpha[int(bits[i:i + 6], 2)] for i in range(0, len(bits), 6))
+    out += "=" * (-len(out) % 4)
+    assert out == base64.b64encode(m.encode()).decode()
+    return out
 
-def add(k, m):
-    assert 1 <= k <= 10**9 and 1 <= len(m) <= MAXN and all(ch in ALNUM for ch in m)
-    tests.append(f"{k}\n{encode(m, k)}\n")
+def add(texts):
+    assert 1 <= len(texts) <= 100
+    for m in texts:
+        assert 1 <= len(m) <= 3000
+        assert all(32 <= ord(c) <= 126 for c in m) and m[0] != " " and m[-1] != " "
+    tests.append(f"{len(texts)}\n" + "".join(enc(m) + "\n" for m in texts))
 
-def rnd(n, alpha=ALNUM):
-    return "".join(random.choice(alpha) for _ in range(n))
+def rnd(n, pool=PRINT):
+    s = [random.choice(pool) for _ in range(n)]
+    while s[0] == " ":
+        s[0] = random.choice(pool)
+    while s[-1] == " ":
+        s[-1] = random.choice(pool)
+    return "".join(s)
 
-assert encode("posncamp2026", 3) == "pc2onap06sm2"
 # samples
-add(3, "posncamp2026")
-add(2, "helloworld")
-add(1, "abc")
-add(4, "thequickbrownfox")
-add(100, "toi21")
+add(["Hi!", "Hi"])
+add(["POSN Camp 1"])
+add(["a"])
+add(["Man", "Ma", "M"])
+add(["2 + 3 = 5?", "~/home/user"])
 # hidden
-add(1, "z")
-add(10**9, "z")
-add(2, "ab")
-add(5, "abcde")
-add(5, "abcdefghi")
-for k in [2, 7, 50]:
-    add(k, rnd(random.randint(100, 3000)))
-add(999, rnd(2000))
-add(1000, rnd(1001))
-add(1000, rnd(999))
-# big
-add(10**9, rnd(400000))
-add(2, rnd(400000))
-add(1000, rnd(MAXN))
-add(MAXN - 1, rnd(MAXN))
+add(["~", "}", "!", "0"])
+add(["ab", "abc", "abcd", "abcde", "abcdef"])
+add(["Hello, World!", "The quick brown fox jumps over the lazy dog.", "C++ is fun; Python too :)"])
+add(["".join(PRINT[1:])] + ["~" * k for k in range(1, 10)] + ["?" * k for k in range(1, 10)])
+add([rnd(random.randint(1, 20)) for _ in range(100)])
+add([rnd(random.randint(1, 300)) for _ in range(100)])
+add([rnd(3000) for _ in range(30)])
+add([rnd(2999) for _ in range(30)])
+add([rnd(2998, "~?>") for _ in range(30)])
+add([rnd(random.randint(2990, 3000), "abc ") for _ in range(30)])
 
 os.makedirs("tests", exist_ok=True)
 for i, t in enumerate(tests, 1):

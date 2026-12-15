@@ -4,9 +4,9 @@ using namespace std;
 
 int32_t main() {
     cin.tie(0); ios::sync_with_stdio(0);
-    int a, b;
-    cin >> a >> b;
+    int n;
+    cin >> n;
     vector<int> v(10);
-    cout << v.at(b) << '\n';                 // b = 30 in sample 1: out of range
+    cout << v.at(n) << '\n';                 // n = 91 in sample 1: out of range
     return 0;
 }

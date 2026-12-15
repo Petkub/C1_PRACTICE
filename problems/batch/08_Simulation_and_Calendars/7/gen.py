@@ -1,54 +1,46 @@
 # Writes tests/NN.in for this problem. Samples first (01..05), then hidden tests.
 import os, random
 
-random.seed(807)
+random.seed(802)
 tests = []
 
-def add(N, ops):
-    assert 1 <= N <= 2000 and 1 <= len(ops) <= 20000
-    nb = 0
-    for t, x in ops:
-        if t == "B":
-            nb += 1
-            assert 1 <= x <= N
-        else:
-            assert t == "C" and 1 <= x <= nb
-    tests.append(f"{N} {len(ops)}\n" + "".join(f"{t} {x}\n" for t, x in ops))
+def add(F, U, D, S, reqs):
+    assert 2 <= F <= 10**6 and 1 <= len(reqs) <= 10**5
+    assert 1 <= U <= 1000 and 1 <= D <= 1000 and 1 <= S <= 1000
+    lines = [f"{F} {len(reqs)} {U} {D} {S}"]
+    for a, b in reqs:
+        assert 1 <= a <= F and 1 <= b <= F and a != b
+        lines.append(f"{a} {b}")
+    tests.append("\n".join(lines) + "\n")
 
-def rnd(N, Q, kmax, pc):
-    ops, nb = [], 0
-    for _ in range(Q):
-        if nb > 0 and random.random() < pc:
-            ops.append(("C", random.randint(max(1, nb - 30), nb) if random.random() < 0.8 else random.randint(1, nb)))
-        else:
-            nb += 1
-            ops.append(("B", random.randint(1, kmax)))
-    return ops
+def rnd(F, n):
+    out = []
+    for _ in range(n):
+        a = random.randint(1, F)
+        b = random.randint(1, F - 1)
+        if b >= a:
+            b += 1
+        out.append((a, b))
+    return out
 
 # samples
-add(10, [("B", 3), ("B", 2), ("B", 4), ("B", 2), ("C", 2), ("B", 2)])
-add(5, [("B", 3), ("B", 3), ("C", 2), ("C", 1), ("C", 1), ("B", 5)])
-add(5, [("B", 2), ("B", 2), ("C", 1), ("B", 3)])
-add(1, [("B", 1), ("B", 1), ("C", 1), ("C", 2), ("B", 1)])
-add(8, [("B", 1), ("B", 1), ("B", 1), ("C", 2), ("B", 2)])
+add(6, 2, 3, 5, [(3, 5), (2, 1)])
+add(4, 1, 1, 10, [(1, 2), (2, 4)])
+add(10, 7, 2, 3, [(10, 1)])
+add(5, 3, 3, 1, [(2, 4), (4, 2), (3, 5)])
+add(8, 1, 2, 4, [(5, 3), (3, 5), (5, 3)])
 # hidden
-add(1, [("B", 1)])
-add(2000, [("B", 1)] * 2000 + [("C", j) for j in range(1, 2001, 2)] + [("B", 2)] * 100 + [("B", 1)] * 1000)
-ops = [("B", 999), ("B", 1), ("C", 1)]
-for i in range(9998):
-    ops.append(("B", 1001) if i % 2 == 0 else ("B", 1000))     # fails after scanning everything / fits at 1001
-    if i % 2 == 1:
-        ops[-1:] = [("B", 999), ("C", 2 + i + 1)]                # books 1..999 then cancels it again
-ops.append(("B", 999))
-add(2000, ops[:20000])
-add(2000, [("B", 1)] + [("B", 999), ("B", 999), ("C", 2), ("C", 3)] * 4999 + [("B", 1000), ("B", 1000), ("B", 2000)])
-add(2000, rnd(2000, 20000, 60, 0.45))
-add(2000, rnd(2000, 20000, 1000, 0.5))
-add(300, rnd(300, 20000, 10, 0.4))
-add(50, rnd(50, 200, 8, 0.4))
-add(15, rnd(15, 60, 5, 0.35))
-add(2000, [("B", 2000), ("B", 1), ("C", 1), ("C", 1), ("B", 1), ("B", 1999), ("B", 1)])
-add(30, rnd(30, 100, 30, 0.3))
+add(2, 1, 1, 1, [(2, 1)])
+add(2, 1000, 1000, 1000, [(1, 2)])
+add(10**6, 1000, 1000, 1000, [(10**6, 1), (1, 10**6)] * 50000)    # max time
+add(10**6, 1, 1000, 1, [(1, 10**6)] * 100000)                      # long empty trips down
+add(10**6, 5, 7, 9, rnd(10**6, 40000))
+add(100, 3, 2, 4, rnd(100, 50000))
+add(3, 1, 2, 3, rnd(3, 1000))
+add(50, 9, 1, 2, rnd(50, 20))
+add(1000, 1, 1, 1, [(7, 9), (9, 7), (500, 9), (7, 500)])            # ties 7 and 9
+add(10, 2, 3, 4, [(10, 9), (9, 10), (8, 10)])                       # 10 most
+add(10**6, 1000, 1, 1000, [(10**6 - i, 10**6 - i - 1) for i in range(1000)])
 
 os.makedirs("tests", exist_ok=True)
 for i, t in enumerate(tests, 1):

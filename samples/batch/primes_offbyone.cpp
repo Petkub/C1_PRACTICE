@@ -1,26 +1,16 @@
-// Wrong Answer: off by one, misses B itself (sample 3: A = 1, B = 2).
+// Wrong Answer: off by one, stops before d * d == N, so a square of a prime (1369 = 37 * 37, sample 5) is called prime.
 #include <bits/stdc++.h>
 using namespace std;
 
 int32_t main() {
     cin.tie(0); ios::sync_with_stdio(0);
-    int a, b;
-    cin >> a >> b;
-    vector<bool> prime(b + 1, true);
-    prime[0] = false;
-    if (b >= 1) prime[1] = false;
-    for (int i = 2; (long long)i * i <= b; i++)
-        if (prime[i])
-            for (int j = i * i; j <= b; j += i) prime[j] = false;
-    int cnt = 0, lo = -1, hi = -1;
-    for (int x = a; x < b; x++) {
-        if (!prime[x]) continue;
-        cnt++;
-        if (lo == -1) lo = x;
-        hi = x;
-    }
-    cout << cnt << '\n';
-    if (cnt == 0) cout << "-\n";
-    else cout << lo << ' ' << hi << '\n';
+    int n;
+    cin >> n;
+    for (int d = 2; d * d < n; d++)
+        if (n % d == 0) {
+            cout << d << ' ' << n / d << '\n';
+            return 0;
+        }
+    cout << "prime\n";
     return 0;
 }

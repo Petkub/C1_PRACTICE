@@ -52,6 +52,9 @@ FAILED = []
 STUDENT_JUDGE = os.path.join(os.pardir, "Judge", "judge.py")     # a package's judge, run from a topic folder
 TOPIC3 = "03_Primes_and_Divisors"      # topic 3; its problem 1 (3-1) is the sample problem
 P31 = os.path.join("01", "03-01.cpp")           # its code file inside the topic folder
+with open(os.path.join(REPO, "problems", "batch", "sets.json"), encoding="utf-8") as _f:
+    N3 = len(next(s for s in json.load(_f) if s["set"] == 3)["problems"])   # problems in topic 3 (23 since 4.1)
+NEW3 = N3 + 1                                   # a slot a later release adds to topic 3 (the update tests)
 
 
 def problems_json():
@@ -287,7 +290,7 @@ def test_judging(root, tmp):
         check(code == 0 and "ACCEPTED" in out, f"inside the topic folder: judge.py {arg}", f"exit {code}\n{out}")
     code, out, _ = run_judge(["--no-color"], cwd=set1, judge_path=STUDENT_JUDGE)
     check(code == 0 and "Total" in out and "02/03-02.cpp is still empty - skipped" in out and "Problem 1" in out
-          and " 100 / 2000" in out, "inside the topic folder: judge.py (whole topic)", f"exit {code}\n{out}")
+          and f" 100 / {100 * N3}" in out, "inside the topic folder: judge.py (whole topic)", f"exit {code}\n{out}")
     code, out, _ = run_judge(["2", "--no-color"], cwd=set1, judge_path=STUDENT_JUDGE)
     check(code == 0 and "03-02.cpp is empty" in out and "Compil" not in out, "an empty code file: plain message, no compile",
           f"exit {code}\n{out}")
@@ -320,7 +323,7 @@ def test_judging(root, tmp):
             check(r.returncode == 0 and "ACCEPTED" in out, what, out[-600:])
         r = subprocess.run(["make"], cwd=set1, env=env, stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
         out = r.stdout.decode("utf-8", "replace")
-        check(r.returncode == 0 and "Total" in out and " 100 / 2000" in out, "make in the topic folder (whole topic)",
+        check(r.returncode == 0 and "Total" in out and f" 100 / {100 * N3}" in out, "make in the topic folder (whole topic)",
               out[-600:])
         bad = []
         for mk in sorted(glob.glob(os.path.join(root, "*", "Makefile")) + glob.glob(os.path.join(root, "00_Mixed", "*", "Makefile"))):
@@ -357,7 +360,7 @@ def test_judging(root, tmp):
     finally:
         os.chmod(build, 0o700)
     code, out, _ = run_judge(["--list", "--no-color"], cwd=root, judge_path=os.path.join("Judge", "judge.py"))
-    check(code == 0 and "03-01 " in out and f"{TOPIC3}/01 ... 20" in out, "judge.py --list shows the folders and code names",
+    check(code == 0 and "03-01 " in out and f"{TOPIC3}/01 ... {N3}" in out, "judge.py --list shows the folders and code names",
           f"exit {code}\n{out[:900]}")
 
 
@@ -403,7 +406,9 @@ def make_repo2(tmp, version, marker):
         f.write(f"\n# {marker}\n")
     with open(os.path.join(repo2, "core", "README.txt"), "a") as f:
         f.write(f"{marker}\n")
-    for name in (("student", "README.txt"), ("student", "set_files", "Makefile"), ("student", "set_files", "Makefile_6"),
+    makefiles = sorted(("student", "set_files", n) for n in os.listdir(os.path.join(repo2, "student", "set_files"))
+                       if n == "Makefile" or n.startswith("Makefile_"))   # every topic size (topic 3 has 23 since 4.1)
+    for name in (("student", "README.txt"), *makefiles,
                  ("student", *layout.MIXED_README.split("/"))):     # managed package files
         if os.path.exists(os.path.join(repo2, *name)):
             with open(os.path.join(repo2, *name), "a", encoding="utf-8") as f:
@@ -458,7 +463,7 @@ def test_updater():
                        check=True, stdout=subprocess.DEVNULL)
         root = os.path.join(tmp, "C1_Practice")
         judge_dir, set1 = os.path.join(root, "Judge"), os.path.join(root, TOPIC3)
-        one, two, new = P31, os.path.join("02", "03-02.cpp"), os.path.join("21", "03-21.cpp")
+        one, two, new = P31, os.path.join("02", "03-02.cpp"), os.path.join(f"{NEW3:02d}", f"03-{NEW3:02d}.cpp")
         shutil.copy(os.path.join(SAMPLES, "batch", "primes_ok.cpp"), os.path.join(set1, one))
         student_hash, old_judge = sha(os.path.join(set1, one)), sha(os.path.join(judge_dir, "judge.py"))
         template = sha(os.path.join(set1, two))
@@ -466,7 +471,7 @@ def test_updater():
         # a) automatic update during a normal run: new files, backup, restart with the new judge
         repo2 = make_repo2(tmp, "9.9", "marker-v9.9")
         edit_manifest(repo2, lambda m: m["create_only"].update(
-            {TOPIC3 + "/21/03-21.cpp": [sha(os.path.join(REPO, "student", "set_files", "template.cpp")), "student/set_files/template.cpp"]}))
+            {TOPIC3 + f"/{NEW3:02d}/03-{NEW3:02d}.cpp": [sha(os.path.join(REPO, "student", "set_files", "template.cpp")), "student/set_files/template.cpp"]}))
         srv, url = serve(repo2)
         code, out, _ = run_student([one, "--no-color"], set1, url)
         check(code == 0 and "restarting" in out and "ACCEPTED" in out and "Judge v9.9" in out,
@@ -485,7 +490,7 @@ def test_updater():
         check(sha(os.path.join(set1, one)) == student_hash and sha(os.path.join(set1, two)) == template,
               "student files untouched")
         check(os.path.exists(os.path.join(set1, new)) and sha(os.path.join(set1, new)) == template,
-              "a create-only code file (21/03-21.cpp) is added")
+              f"a create-only code file ({NEW3:02d}/03-{NEW3:02d}.cpp) is added")
         check(not os.path.exists(os.path.join(judge_dir, ".update_tmp")), "no temp folder left behind")
         code, out, _ = run_student(["--update", "--no-color"], set1, url)
         check(code == 0 and "up to date" in out, "--update: up to date", f"exit {code}\n{out}")
@@ -777,12 +782,12 @@ def make_next_release(tmp, version=None):
     P["304"], P["305"] = dict(b, dir=a["dir"]), dict(a, dir=b["dir"])
     d4, d5 = (os.path.join(batch, TOPIC3, n) for n in ("4", "5"))
     os.rename(d4, d4 + "_x"), os.rename(d5, d4), os.rename(d4 + "_x", d5)
-    P["321"] = dict(P["306"], dir=TOPIC3 + "/21")                          # old problem 6 -> a new slot 21
-    shutil.copytree(os.path.join(batch, TOPIC3, "6"), os.path.join(batch, TOPIC3, "21"))
+    P[str(300 + NEW3)] = dict(P["306"], dir=f"{TOPIC3}/{NEW3}")             # old problem 6 -> a new slot NEW3
+    shutil.copytree(os.path.join(batch, TOPIC3, "6"), os.path.join(batch, TOPIC3, str(NEW3)))
     for i, title in ((3, "Brand New Three"), (6, "Brand New Six"), (8, "Brand New Eight")):
         P[str(300 + i)]["en"] = title
     s3 = next(s for s in S if s["set"] == 3)
-    s3["problems"].append(321)
+    s3["problems"].append(300 + NEW3)
     mixed = [s for s in S if s.get("group") == "Mixed"]
     if mixed:                                                              # a new Mixed set and a re-titled Mixed problem
         last, m2 = mixed[-1], mixed[1]
@@ -815,8 +820,9 @@ def make_next_release(tmp, version=None):
     with open(bm, "w", encoding="utf-8") as f:                  # add to the real RENAMED (it may hold entries)
         f.write(text.replace("\nRENAMED = {", "\nRENAMED = {**" + repr(renamed) + ", ", 1))
     files = os.path.join(repo2, "student", "set_files")
-    shutil.copy(os.path.join(files, "Makefile"), os.path.join(files, "Makefile_21"))
-    for i in range(1, 22):                                                 # the PDFs follow the titles
+    if not os.path.exists(os.path.join(files, f"Makefile_{NEW3}")):        # topic 3 now has NEW3 problems
+        shutil.copy(os.path.join(files, "Makefile"), os.path.join(files, f"Makefile_{NEW3}"))
+    for i in range(1, NEW3 + 1):                                                 # the PDFs follow the titles
         d = os.path.join(repo2, "student", TOPIC3, layout.slot(s3, i))
         os.makedirs(d, exist_ok=True)
         want = os.path.join(d, layout.pdf_name(s3, i, P[str(300 + i)]["en"]))
@@ -846,7 +852,7 @@ def test_future_update(root=None):
         repo2, old = make_next_release(tmp)
 
         def code(i):
-            return os.path.join(root, *layout.code_path(dict(s3, problems=list(range(21))), i).split("/"))
+            return os.path.join(root, *layout.code_path(dict(s3, problems=list(range(NEW3))), i).split("/"))
 
         def old_pdf(i):
             return os.path.join(root, *layout.pdf_path(s3, i, old[i]).split("/"))
@@ -858,7 +864,7 @@ def test_future_update(root=None):
             write(code(i), text)
         own = {os.path.join(set1, "01", "notes.txt"): "my notes\n", os.path.join(set1, "mysol.cpp"): "// scratch\n",
                os.path.join(set1, "02", "backup.cpp"): "// an older try\n",
-               code(21): "// I made this file myself\nint main() {}\n"}
+               code(NEW3): "// I made this file myself\nint main() {}\n"}
         for path, text in own.items():
             write(path, text)
         shipped2 = sha(old_pdf(2))
@@ -882,7 +888,7 @@ def test_future_update(root=None):
               f"a normal run finds {next_version(build_version())}, installs it, restarts and judges", f"exit {code_}\n{out}")
         with open(os.path.join(judge_dir, "problems", "batch", "problems.json"), encoding="utf-8") as f:
             P = {e["dir"]: e["en"] for e in json.load(f).values()}       # the titles after the update
-        s21 = dict(s3, problems=list(range(21)))
+        s21 = dict(s3, problems=list(range(NEW3)))
 
         def new_pdf(i):
             return os.path.join(root, *layout.pdf_path(s21, i, P[f"{TOPIC3}/{i}"]).split("/"))
@@ -908,9 +914,9 @@ def test_future_update(root=None):
               "moved problems (4 <-> 5): each written file follows its problem")
         # a clash: the destination already holds written code
         parked6 = os.path.join(set1, "old", "03-06_moved.cpp")
-        check(read(code(21)) == own[code(21)] and read(parked6) == written[6] and read(code(6)) == ""
+        check(read(code(NEW3)) == own[code(NEW3)] and read(parked6) == written[6] and read(code(6)) == ""
               and "already held your code" in out,
-              "clash (6 -> 21, where the student has code): nothing overwritten, the incoming file goes to old/, reported",
+              f"clash (6 -> {NEW3}, where the student has code): nothing overwritten, the incoming file goes to old/, reported",
               out)
         check(all(read(path) == text for path, text in own.items()), "files the updater did not ship are untouched")
         lines = [ln for ln in out.splitlines() if " -> " in ln]
@@ -919,9 +925,9 @@ def test_future_update(root=None):
         check(folder8 == ["03-08.cpp", "08_Brand_New_Eight.pdf"],
               "a replaced problem's folder holds exactly its code file and the new PDF (the old shipped one is retired)",
               str(folder8))
-        folder21 = sorted(os.listdir(os.path.join(set1, "21")))
-        check(folder21 == ["03-21.cpp", os.path.basename(new_pdf(21))],
-              "a new problem folder (21) holds exactly the code file and its PDF", str(folder21))
+        folder21 = sorted(os.listdir(os.path.join(set1, f"{NEW3:02d}")))
+        check(folder21 == [f"03-{NEW3:02d}.cpp", os.path.basename(new_pdf(NEW3))],
+              f"a new problem folder ({NEW3}) holds exactly the code file and its PDF", str(folder21))
         if m2:                                  # Mixed sets in 00_Mixed/ (plans/V4_MIXED_FOLDER.md)
             sets_after = json.load(open(os.path.join(judge_dir, "problems", "batch", "sets.json"), encoding="utf-8"))
             meta1 = json.load(open(os.path.join(judge_dir, "problems", "batch", "problems.json"), encoding="utf-8"))
@@ -973,7 +979,8 @@ def test_future_update(root=None):
 
 
 # ----------------------------------------------------------------------------- 6. from the Topic_K layout
-OLD_RELEASES = (("3.3", "fc99ad5"), ("2.2", "0ce66a3"))     # what students have: 3.3 (3.x updater), 2.2 (before 3.0)
+OLD_RELEASES = (("3.3", "fc99ad5"), ("2.2", "0ce66a3"), ("1.0", "0932a7e"))   # every problems.json students had:
+# 3.3 (= 3.0, the 3.x updater), 2.2 (= 2.0) and 1.0 (both before 3.0); tools/moves/ has the three
 
 
 def old_package(tmp, rev, name):
@@ -992,12 +999,55 @@ def old_package(tmp, rev, name):
     return os.path.join(out, "C1_Practice")
 
 
+def old_problems(release):
+    with open(os.path.join(REPO, "tools", "moves", f"problems_{release}.json"), encoding="utf-8") as f:
+        return json.load(f)
+
+
 def expected_moves(release):
     """{old Topic_K/N.cpp: new code path} for every problem of an earlier release that is still in a topic."""
-    with open(os.path.join(REPO, "tools", "moves", f"problems_{release}.json"), encoding="utf-8") as f:
-        old = json.load(f)
     now = {e["en"]: layout.entry_code_path(pid, e) for pid, e in problems_json().items()}
-    return {e["dir"] + ".cpp": now[e["en"]] for e in old.values() if e["en"] in now}
+    return {e["dir"] + ".cpp": now[e["en"]] for e in old_problems(release).values() if e["en"] in now}
+
+
+def expected_parking(release):
+    """{old Topic_K/N.cpp: <topic>/old/<n>_<Title>.cpp} for every problem of an earlier release that left the topics
+    (written independently of build_manifest.moves(): a merged topic's files park in the topic that took it over)."""
+    folders = {s["set"]: layout.folder(s) for s in judge.load_sets()}
+    merged = {13: 12}
+    now = {e["en"] for e in problems_json().values()}
+    out = {}
+    for pid, e in old_problems(release).items():
+        if e["en"] not in now:
+            k, n = int(pid) // 100, int(e["dir"].split("/")[1])
+            out[e["dir"] + ".cpp"] = f"{folders[merged.get(k, k)]}/old/{layout.old_name(n, e['en'])}"
+    return out
+
+
+def migration_cases(release):
+    """The written files of the migration test: {old path: (text, expected new path, kind)}. kind: kept (same topic),
+    other topic (kept, its topic changed), removed (to old/). Chosen from the data, so every release has each kind
+    it can have (topics 11-13 exist only in 3.x)."""
+    moves, parked = expected_moves(release), expected_parking(release)
+    old = old_problems(release)
+    by_dir = {e["dir"]: e for e in old.values()}
+    primes = next(d for d, e in by_dir.items() if e["en"] == "Primes in a Range") + ".cpp"
+    cases = {primes: (read(os.path.join(SAMPLES, "batch", "primes_range_ok.cpp")), moves[primes], "kept")}
+
+    def topic(path):
+        return path.split("/")[0]
+
+    def old_topic(rel):
+        return int(rel.split("/")[0][len("Topic_"):])
+    for rel, dst in sorted(moves.items(), key=lambda kv: (old_topic(kv[0]), int(kv[0].split("/")[1][:-4]))):
+        if rel != primes and int(topic(dst)[:2]) != old_topic(rel):
+            cases[rel] = (f"// my {rel} (now in another topic)\nint main() {{ return 0; }}\n", dst, "other topic")
+            break
+    for t in (1, 12, 13):
+        rel = next((r for r in sorted(parked, key=lambda r: int(r.split("/")[1][:-4])) if old_topic(r) == t), None)
+        if rel:
+            cases[rel] = (f"// my {rel} (left the topics)\nint main() {{ return 0; }}\n", parked[rel], "removed")
+    return cases
 
 
 def test_old_layout_update():
@@ -1015,12 +1065,19 @@ def test_old_layout_update():
                 continue
             judge_dir = os.path.join(root, "Judge")
             moves = expected_moves(release)
-            written = {"Topic_3/1.cpp": read(os.path.join(SAMPLES, "batch", "primes_ok.cpp")),
-                       "Topic_3/5.cpp": "// my 3-5\nint main() { return 0; }\n",
-                       "Topic_1/20.cpp": "// my 1-20\nint main() { return 0; }\n",
-                       "Topic_5/5.cpp": "// my 5-5 (old place)\nint main() { return 0; }\n"}
-            if release == "3.3":
+            cases = migration_cases(release)
+            written = {rel: text for rel, (text, _, _) in cases.items()}
+            for rel in ("Topic_3/5.cpp", "Topic_1/20.cpp", "Topic_5/5.cpp"):
+                if rel not in written and rel in moves:
+                    written[rel] = f"// my {rel}\nint main() {{ return 0; }}\n"
+                    cases[rel] = (written[rel], moves[rel], "kept")
+            if release == "3.3" and "Topic_11/20.cpp" in moves:
                 written["Topic_11/20.cpp"] = "// my 11-20\nint main() { return 0; }\n"
+                cases["Topic_11/20.cpp"] = (written["Topic_11/20.cpp"], moves["Topic_11/20.cpp"], "kept")
+            kinds = sorted({k for _, _, k in cases.values()})
+            check(kinds == (["kept", "other topic", "removed"] if release == "3.3" else ["kept", "removed"]),
+                  f"{release}: the test writes files of every kind: " + ", ".join(
+                      f"{k} {sum(1 for c in cases.values() if c[2] == k)}" for k in kinds), str(cases))
             for rel, text in written.items():
                 write(os.path.join(root, *rel.split("/")), text)
             clash_dst = moves["Topic_5/5.cpp"]          # the student already made the new file by hand
@@ -1046,11 +1103,11 @@ def test_old_layout_update():
                               for i in range(1, len(s["problems"]) + 1))]
             check(not bad, f"{release}: every topic folder, problem folder, code file and PDF of the 4.0 layout is there",
                   str(bad))
-            moved = {rel: moves[rel] for rel in written if rel != "Topic_5/5.cpp"}
+            moved = {rel: cases[rel][1] for rel in written if rel != "Topic_5/5.cpp"}
             bad = [f"{a} -> {b}" for a, b in moved.items()
                    if read(os.path.join(root, *b.split("/"))) != written[a] or os.path.exists(os.path.join(root, *a.split("/")))]
-            check(not bad, f"{release}: every written file follows its problem ({len(moved)} files, e.g. Topic_3/5.cpp -> "
-                  f"{moves['Topic_3/5.cpp']})", "\n".join(bad))
+            check(not bad, f"{release}: every written file follows its problem ({len(moved)} files: "
+                  + "; ".join(f"{a} -> {b} ({cases[a][2]})" for a, b in sorted(moved.items())) + ")", "\n".join(bad))
             parked = os.path.join(root, *clash_dst.split("/")[:-2], "old", "5_moved.cpp")
             check(read(os.path.join(root, *clash_dst.split("/"))) == "// written in the new place first\n"
                   and read(parked) == written["Topic_5/5.cpp"],
@@ -1058,7 +1115,8 @@ def test_old_layout_update():
             lines = [ln for ln in out.splitlines() if " -> " in ln]
             check(len(lines) == len(written) and "moved with their problems" in out,
                   f"{release}: every move is printed once ({len(written)})", "\n".join(lines))
-            gone = [d for d in ("Topic_1", "Topic_3", "Topic_6", "Topic_10") if os.path.exists(os.path.join(root, d))]
+            gone = [d for d in ("Topic_1", "Topic_3", "Topic_6", "Topic_10") + (("Topic_12", "Topic_13") if release == "3.3" else ())
+                    if os.path.exists(os.path.join(root, d))]
             check(not gone and sha(os.path.join(judge_dir, ".backup", "_package", "Topic_6", "Topic_6.pdf")) == shipped6,
                   f"{release}: an old folder with nothing of the student's left is removed (its shipped PDF, Makefile and "
                   "judge.bat go to Judge/.backup/_package/)", str(gone))
@@ -1071,11 +1129,13 @@ def test_old_layout_update():
                   f"{release}: an old folder holding the student's own files (or a PDF they changed) stays with "
                   "README_MOVED.txt; those files are untouched", str(kept))
             snap = outside_judge(root)
-            t3 = layout.folder(next(s for s in judge.load_sets() if s["set"] == 3))
-            code_, out2, _ = run_student(["1", "--no-color"], os.path.join(root, t3), url)
+            primes = next(rel for rel, c in cases.items() if c[0] == read(os.path.join(SAMPLES, "batch", "primes_range_ok.cpp")))
+            t3, slot = cases[primes][1].split("/")[:2]
+            code_, out2, _ = run_student([str(int(slot)), "--no-color"], os.path.join(root, t3), url)
             check(code_ == 0 and "ACCEPTED" in out2 and "moved" not in out2 and "restarting" not in out2
                   and outside_judge(root) == snap,
-                  f"{release}: the moved 3-1 is judged in {t3} (judge.py 1): ACCEPTED; the second run is quiet", out2[-800:])
+                  f"{release}: the moved {primes} is judged in {t3} (judge.py {int(slot)}): ACCEPTED; the second run is quiet",
+                  out2[-800:])
             code_, out3, _ = run_student(["--update", "--no-color"], root, url, judge_path=os.path.join("Judge", "judge.py"))
             check(code_ == 0 and "up to date" in out3, f"{release}: --update afterwards: up to date", out3)
     finally:
@@ -1196,7 +1256,7 @@ def main():
     if not shutil.which("g++"):
         print("g++ not found: the regression tests need a C++ compiler in PATH.")
         return 1
-    # samples and command line run in a built package: problem 3-1's big tests are rebuilt there by gen.py,
+    # samples and command line run in a built package: big tests are rebuilt there by gen.py,
     # never inside the repo
     global judge, JUDGE
     repo_judge = judge

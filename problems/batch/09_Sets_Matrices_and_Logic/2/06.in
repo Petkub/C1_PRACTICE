@@ -1,3 +1,10 @@
-10
-2 3 7
-3 10 1 9
+0 9
+AND 0
+AND 1
+NOT
+AND 0
+NOT
+AND 1
+AND 1
+NOT
+AND 0

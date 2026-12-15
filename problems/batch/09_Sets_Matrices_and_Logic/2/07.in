@@ -1,3 +1,9 @@
-1
-0
-0
+1 8
+NOT
+OR 0
+OR 1
+OR 0
+OR 1
+OR 1
+NOT
+OR 0

@@ -215,6 +215,8 @@ OLD_MANAGED_FILE = re.compile(r"^(Topic_[0-9]+/(Makefile|judge\.bat|Topic_[0-9]+
                               r"|Progress\.md|\.vscode/(tasks|settings)\.json)$")
 RENAMED = {                         # old English title -> new title, if a problem is renamed between releases
 }
+MERGED = {13: 12}                   # a topic that no longer exists -> the topic that took its problems (4.1: Maps and
+                                    # Sets went into 12 Managing Data with Arrays); its dropped problems park in that old/
 REPLACED_FILE = os.path.join(REPO, "tools", "replaced.json")   # old English title -> "NN_Name/n" (C1_PRACTICE_SRC bank/)
 
 
@@ -230,7 +232,10 @@ def moves(now=None, replaced=None, folder=MOVES):
 
     def old_folder(pid, e):           # the topic folder (today's name) where a dropped problem's file is parked
         d = e["dir"].split("/")[0]
-        return folders.get(int(pid) // 100, d) if d.startswith("Topic_") else layout.dir_folder(d)
+        k = int(pid) // 100
+        if d.startswith("Topic_") or k in MERGED:
+            return folders.get(MERGED.get(k, k), d)
+        return layout.dir_folder(d)
     if replaced is None:
         replaced = {}
         if os.path.exists(REPLACED_FILE):

@@ -1,7 +1,8 @@
 # C1_PRACTICE: POSN Camp 1 Topic Practice Judge
 
 A terminal judge that students run on their own machines to practice for the POSN Computer Olympiad Camp 1,
-organised by topic: 13 topics x 20 problems (easy to hard). Since 4.0 the student package has one folder per
+organised by topic: 12 topics of 12-25 problems (easy to hard; 4.1 = C1_EASY Phase 2: 277 problems, topics 12 and 13
+merged into "12 Managing Data with Arrays"). Since 4.0 the student package has one folder per
 problem, like C2_PRACTICE: `03_Primes_and_Divisors/05/03-05.cpp` + `05_<EnglishTitle>.pdf` (names in `tools/layout.py`). In the judge, the data files and
 options keep the C1_MOCK names (`sets.json`, `--set K`): a "set" here is a topic.
 Sibling repos `C1_MOCK` (Camp 1 mock exams) and `C2_MOCK` (Camp 2) share the same judge; fix shared bugs in all three.
@@ -43,7 +44,7 @@ C1_PRACTICE/
   problems/
     batch/<topic>/N/*.in|out, gen.py, manifest.json   # <topic> = 03_Primes_and_Divisors; see "Compact test data"
     batch/problems.json         # problem bank: id -> title, en, tier, dir (<topic>/N), samples, optional ml (MB)
-    batch/sets.json             # topic K -> dir, level_th, level_en, list of 20 problem ids (id = 100*K + N)
+    batch/sets.json             # topic K -> dir, level_th, level_en, list of its problem ids (id = 100*K + N)
     interactive/<name>/{problem.json, interactor.cpp, tests/NN.in}
     communication/<name>/{problem.json, manager.cpp, stub/, tests/}
   student/                      # student-side files outside Judge/ (copied by build_dist.py)
@@ -54,6 +55,7 @@ C1_PRACTICE/
     batch/primes_ok.cpp, primes_offbyone.cpp, primes_loop.cpp, primes_crash.cpp, primes_syntax.cpp
     interactive/guess_ok.cpp, guess_noflush.cpp, guess_linear.cpp, guess_crash.cpp
     expected.json               # {"batch/primes_ok.cpp": {"problem": "3-1", "verdict": "AC", "score": 100}, ...}
+                                # (since 4.1 the primes_* samples solve 3-1 Is It Prime?; primes_range_ok.cpp is 3-5)
                                 # verdict: AC/WA/TLE/RE/MLE/CE (first failing test); "score" optional (runs all tests)
   tools/
     build_manifest.py           # writes manifest.json (VERSION + SHA-256 of every file in Judge/); --check for CI
@@ -148,7 +150,8 @@ Propose the design and wait for approval before writing it.
   `finish_bootstrap()` installs `full_v4` at once; then `follow_moves()` moves the written `Topic_K/N.cpp` files
   (`tools/moves/`) and `tidy_old_folders()` removes an old folder only when nothing of the student's is left (shipped
   files, by `retired` hashes, go to `Judge/.backup/_package/`), else writes `README_MOVED.txt`. Regression
-  "From the Topic_K layout" updates real 3.3 and 2.2 packages built from git (CI checks out the full history).
+  "From the Topic_K layout" updates real 3.3, 2.2 and 1.0 packages built from git (CI checks out the full history),
+  with written files in kept, re-numbered, other-topic (13 -> 12, 4.1) and removed (-> old/) problems.
 - Only an installed package updates (`Judge/judge.py` and `Judge/manifest.json` exist); `core/` in the repo never.
 - `--update` forces a check and prints the result; `--no-update` skips it; the header box shows `Judge vX.Y`
   (from `Judge/manifest.json`). Recovery when `judge.py` itself is broken: `python3 ../Judge/updater.py`.

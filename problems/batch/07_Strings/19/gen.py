@@ -1,45 +1,41 @@
 # Writes tests/NN.in for this problem. Samples first (01..05), then hidden tests.
 import os, random, string
 
-random.seed(719)
+random.seed(708)
 tests = []
 AL = string.ascii_lowercase
+V = "aeiou"
+C = "".join(c for c in AL if c not in V)
 MAXN = 1_000_000
 
-def add(s, k):
+def add(s):
     assert 1 <= len(s) <= MAXN and all(c in AL for c in s)
-    assert 0 <= k < len(s)
-    tests.append(f"{s}\n{k}\n")
+    tests.append(s + "\n")
 
-def rnd(n, pool=AL):
-    return "".join(random.choice(pool) for _ in range(n))
+def rnd(n, pv):
+    return "".join(random.choice(V) if random.random() < pv else random.choice(C) for _ in range(n))
 
 # samples
-add("banana", 2)
-add("abcd", 2)
-add("zyx", 0)
-add("cbacdcbc", 3)
-add("posncamp", 4)
+add("banana")
+add("rhythm")
+add("a")
+add("posncamp")
+add("aeioubcdfg")
 # hidden
-add("q", 0)
-add("ba", 1)
-add("ab", 1)
-add("aaaa", 3)
-add(rnd(12, "abc"), 5)
-add(rnd(200, "ab"), 100)
-add(rnd(2000), 1000)
-add(rnd(3000, "xyz"), 2999)
-add("".join(sorted(rnd(5000))), 2500)
-add(AL[::-1] * 100, 1300)
-add(rnd(500_000), 250_000)
-t = list("".join(sorted(rnd(600_000))))
-for _ in range(100):
-    t[random.randrange(len(t))] = random.choice(AL)
-add("".join(t), 300_000)
-add("".join(sorted(rnd(300_000)))[::-1], 150_000)
-add("z" * 199_999 + "a" * 100_000, 199_999)
-add(rnd(400_000, "ab"), 1000)
-add(rnd(200_000, "pq"), 199_000)
+add("z")
+add("ab")
+add("aa")
+add(rnd(20, 0.5))
+add(rnd(1000, 0.5))
+add(rnd(5000, 0.3))
+add(rnd(20000, 0.5))
+add("ab" * 10000)
+# big
+add("ba" * (MAXN // 2))                 # answer ~ n^2/4
+add("e" * 250000)                      # answer 0
+add(rnd(MAXN, 0.5))
+add("a" * 125000 + "b" * 125000)
+add(rnd(249999, 0.4))
 
 os.makedirs("tests", exist_ok=True)
 for i, t in enumerate(tests, 1):

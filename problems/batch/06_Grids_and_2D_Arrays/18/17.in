@@ -1,301 +1,1001 @@
-300 2 123456789
-wv
-ce
-go
-rm
-ai
-sc
-ja
-mn
-kl
-lc
-yq
-hg
-gq
-eh
-yo
-fu
-oi
-bt
-je
-on
-mx
-uq
-aq
-sj
-dx
-oz
-te
-pt
-eq
-hf
-zj
-iv
-fg
-ci
-jv
-ww
-ew
-jg
-pv
-pp
-ca
-yx
-ik
-ql
-ph
-xg
-bq
-cj
-ir
-sr
-ry
-xc
-hj
-ri
-tr
-mc
-tj
-mx
-pn
-wh
-aj
-ja
-qq
-vj
-qd
-bc
-er
-sx
-te
-ke
-lz
-om
-fg
-vs
-mt
-wy
-zb
-ss
-rs
-tu
-xq
-fy
-ou
-ib
-dg
-bx
-gh
-se
-zb
-ea
-kd
-yq
-ub
-se
-ol
-fv
-yp
-cy
-aq
-ti
-uq
-tr
-zs
-mo
-oe
-sd
-mo
-nr
-zs
-cn
-rq
-aj
-mi
-vr
-dk
-bc
-so
-mk
-dd
-fh
-tb
-wr
-oz
-xy
-nx
-vv
-yb
-er
-ia
-ud
-db
-xf
-cs
-qb
-ki
-ac
-zj
-mi
-xj
-ks
-nt
-gh
-oe
-cu
-qn
-zn
-wr
-zp
-wq
-pv
-nf
-ng
-ak
-ad
-cc
-ma
-dr
-xf
-ty
-xx
-sg
-dy
-ci
-wc
-va
-or
-wo
-xe
-wq
-uc
-zd
-bh
-py
-ff
-br
-ik
-qx
-cp
-hx
-xy
-qq
-rc
-xb
-ma
-jh
-oz
-ec
-ir
-ph
-gc
-lu
-lb
-ri
-xp
-nh
-mc
-fa
-xx
-vt
-rg
-yy
-an
-hw
-io
-qz
-zl
-ge
-nr
-qk
-da
-nx
-hs
-ir
-yw
-hf
-cd
-de
-uz
-jx
-mu
-pp
-xk
-yp
-dx
-hq
-em
-xy
-oe
-oo
-sl
-is
-zk
-um
-oe
-eu
-qm
-wb
-bk
-no
-hy
-ka
-cf
-co
-ih
-oi
-zf
-mj
-le
-di
-kk
-kj
-em
-jk
-pd
-xx
-cg
-sn
-rd
-zn
-tz
-ie
-tr
-wq
-xu
-us
-eb
-dc
-wx
-fl
-jx
-jn
-fs
-nx
-mp
-fx
-sg
-nq
-hl
-oc
-la
-qg
-sp
-oh
-mv
-ok
-vj
-wl
-sf
-pg
-za
-bf
-rj
-rt
-og
-rg
-ya
-os
-fi
-jq
-oh
+100 100 1000
+T
+T
+T
+R 98 2
+T
+T
+T
+T
+T
+T
+T
+C 41 36
+? 98 86
+? 17 86
+T
+? 39 33
+T
+T
+T
+T
+R 3 92
+T
+C 79 13
+T
+? 86 52
+T
+T
+R 57 28
+T
+T
+T
+C 19 67
+T
+T
+T
+? 96 44
+T
+T
+T
+C 97 49
+T
+? 100 79
+T
+T
+T
+T
+T
+C 35 75
+T
+C 85 73
+T
+T
+T
+T
+T
+T
+T
+T
+C 90 8
+T
+T
+T
+T
+T
+T
+T
+T
+T
+T
+T
+T
+T
+? 11 97
+T
+? 46 30
+T
+T
+T
+T
+T
+T
+T
+T
+T
+T
+T
+R 51 14
+T
+R 36 39
+T
+T
+T
+T
+? 20 22
+C 26 99
+T
+T
+T
+? 45 70
+T
+T
+T
+T
+C 64 100
+T
+T
+T
+C 23 38
+T
+T
+C 22 27
+T
+T
+T
+T
+T
+T
+T
+? 18 43
+T
+? 89 54
+T
+T
+T
+T
+T
+T
+T
+T
+? 28 62
+T
+T
+R 49 59
+T
+C 61 16
+R 63 40
+T
+T
+T
+T
+T
+T
+C 39 8
+T
+R 61 92
+T
+T
+T
+R 50 70
+T
+R 52 70
+C 100 98
+T
+T
+T
+? 58 62
+R 36 29
+T
+T
+T
+T
+T
+T
+R 6 59
+? 59 99
+T
+? 44 15
+T
+T
+T
+C 17 8
+T
+R 71 71
+T
+C 47 55
+T
+T
+T
+T
+T
+T
+T
+T
+T
+T
+T
+T
+T
+T
+R 47 33
+R 47 100
+T
+C 17 93
+T
+R 75 96
+T
+T
+T
+? 50 97
+C 63 21
+T
+T
+T
+T
+T
+T
+T
+T
+T
+T
+T
+C 30 34
+T
+T
+R 76 53
+T
+T
+T
+C 83 19
+T
+T
+C 72 3
+R 40 47
+T
+T
+T
+T
+C 49 18
+R 11 38
+T
+T
+T
+T
+T
+T
+T
+T
+T
+T
+T
+T
+? 23 39
+T
+T
+R 55 90
+T
+R 49 11
+T
+T
+T
+T
+C 37 71
+T
+R 28 81
+T
+T
+C 20 41
+T
+T
+T
+T
+T
+T
+T
+T
+R 71 35
+T
+T
+T
+T
+? 3 61
+T
+T
+T
+T
+T
+? 71 42
+T
+T
+T
+T
+T
+? 56 25
+T
+T
+T
+C 76 51
+T
+T
+T
+? 32 34
+T
+T
+T
+T
+C 6 45
+T
+T
+R 55 92
+T
+R 80 37
+T
+T
+T
+? 100 16
+T
+T
+T
+T
+T
+? 35 42
+T
+T
+T
+T
+T
+? 76 5
+T
+T
+T
+C 80 37
+T
+T
+T
+R 9 84
+T
+T
+T
+T
+? 4 4
+? 97 93
+T
+T
+T
+T
+T
+T
+T
+T
+T
+T
+T
+R 5 79
+? 77 47
+T
+T
+? 96 14
+T
+T
+R 70 19
+C 7 51
+? 43 52
+R 80 72
+T
+T
+? 90 48
+T
+T
+C 73 38
+T
+T
+T
+T
+T
+C 62 1
+T
+C 6 12
+T
+T
+T
+T
+T
+T
+T
+T
+T
+T
+T
+T
+C 49 10
+C 61 19
+T
+T
+R 73 77
+T
+T
+T
+T
+T
+T
+R 47 64
+T
+T
+R 75 66
+T
+T
+T
+T
+T
+T
+T
+T
+T
+T
+T
+T
+T
+? 91 75
+T
+? 6 56
+R 35 100
+T
+T
+T
+C 98 30
+T
+T
+T
+C 72 61
+R 64 85
+T
+R 72 75
+C 63 99
+? 98 30
+T
+T
+T
+? 62 10
+T
+R 27 15
+T
+? 9 95
+? 91 56
+T
+T
+T
+T
+T
+T
+R 79 7
+T
+T
+T
+R 99 74
+T
+T
+T
+T
+T
+T
+T
+C 42 86
+T
+T
+T
+T
+T
+T
+R 99 41
+T
+C 81 90
+T
+T
+T
+C 31 21
+T
+T
+T
+T
+C 55 28
+T
+T
+? 8 23
+T
+T
+T
+R 1 87
+T
+C 85 69
+R 90 20
+T
+T
+R 18 61
+T
+T
+T
+T
+C 85 52
+T
+T
+R 23 35
+T
+? 8 67
+T
+T
+T
+T
+T
+T
+T
+R 38 51
+R 18 4
+T
+T
+T
+T
+C 82 100
+T
+T
+T
+C 62 2
+R 95 6
+R 78 83
+T
+? 63 50
+T
+T
+T
+T
+T
+? 42 41
+T
+T
+T
+T
+T
+T
+T
+R 33 96
+R 98 42
+? 66 61
+T
+T
+? 97 95
+T
+T
+T
+T
+T
+T
+T
+C 43 54
+C 39 36
+T
+T
+C 41 93
+T
+T
+T
+T
+C 82 68
+? 51 9
+? 14 94
+T
+T
+? 28 3
+T
+T
+C 49 33
+T
+T
+T
+C 25 22
+T
+T
+T
+? 11 63
+T
+T
+R 89 33
+T
+T
+C 80 24
+T
+R 31 81
+R 81 57
+T
+? 74 7
+C 97 97
+T
+T
+T
+? 19 45
+T
+T
+T
+T
+T
+C 5 23
+T
+T
+T
+T
+T
+T
+T
+C 52 64
+T
+C 32 45
+T
+T
+C 26 67
+R 95 4
+T
+? 20 38
+T
+T
+T
+T
+T
+T
+? 19 36
+T
+T
+C 83 98
+T
+R 16 70
+T
+T
+T
+T
+T
+T
+T
+? 15 93
+T
+T
+T
+C 70 50
+T
+? 83 67
+T
+T
+T
+T
+C 70 21
+T
+T
+T
+T
+T
+T
+T
+T
+T
+T
+T
+T
+T
+T
+T
+T
+T
+T
+T
+R 6 71
+T
+T
+T
+T
+? 92 47
+T
+T
+T
+T
+T
+T
+T
+T
+T
+? 59 16
+T
+? 46 47
+T
+T
+R 80 42
+T
+T
+T
+T
+T
+T
+T
+T
+T
+T
+T
+R 72 18
+T
+R 93 72
+T
+T
+T
+C 41 10
+? 99 65
+C 98 58
+T
+T
+T
+T
+T
+T
+T
+T
+C 76 24
+T
+T
+T
+T
+T
+T
+T
+T
+? 6 9
+T
+T
+T
+T
+T
+T
+T
+? 95 13
+T
+T
+T
+C 94 50
+R 93 80
+T
+R 73 31
+T
+T
+T
+C 1 22
+T
+T
+R 5 25
+T
+? 47 62
+R 79 49
+T
+T
+T
+T
+T
+R 17 36
+T
+T
+T
+T
+T
+T
+T
+T
+T
+T
+R 41 42
+T
+T
+T
+T
+T
+T
+C 61 11
+R 62 53
+T
+? 81 69
+T
+T
+T
+T
+T
+T
+T
+T
+R 25 71
+R 5 2
+T
+C 26 65
+? 87 73
+T
+? 55 28
+T
+T
+? 47 98
+T
+T
+T
+T
+T
+? 89 87
+T
+T
+T
+T
+T
+T
+T
+T
+R 52 45
+T
+T
+T
+C 91 35
+T
+C 25 32
+T
+T
+T
+? 55 53
+T
+T
+T
+? 30 97
+T
+R 72 76
+T
+C 86 97
+T
+T
+R 22 67
+T
+T
+T
+T
+T
+T
+C 7 60
+T
+T
+R 67 49
+T
+T
+C 58 45
+T
+T
+T
+C 76 61
+T
+T
+T
+T
+C 69 35
+T
+? 73 5
+T
+T
+C 71 90
+C 4 56
+T
+T
+T
+T
+T
+? 4 67
+T
+T
+T
+R 34 11
+T
+? 67 38
+T
+T
+T
+T
+T
+T
+T
+T
+R 67 54
+C 83 20
+R 22 86
+T
+C 4 86
+C 3 17
+T
+T
+T
+T
+R 95 95
+T
+T
+? 52 40
+T
+R 37 83
+T
+T
+? 17 87
+? 39 67
+C 70 2
+T
+T
+T
+T
+T
+T
+T
+T
+T
+T
+T
+T
+T
+T
+C 94 67
+T
+T
+T
+T
+T
+R 4 20
+T
+? 44 14
+T
+C 80 99
+T
+T
+T
+? 33 52
+T
+T
+T
+T
+C 81 47
+T
+T
+R 62 64
+T
+T
+T
+T
+T
+C 45 22
+T
+C 24 6
+T
+T
+T
+T
+T
+? 26 63
+T
+T
+T
+T
+T
+T
+T
+T
+T
+T
+T
+T
+T
+T
+R 10 38
+R 30 24
+R 89 35
+T
+T
+T
+? 75 2
+T
+T
+T
+T
+T
+? 33 46
+R 56 77
+T
+R 27 46
+T
+? 55 19
+T
+T
+T
+T
+T
+C 88 4
+T
+T
+T
+T
+T
+T
+T
+? 27 61
+T
+C 99 25
+? 56 96
+? 100 12
+T
+T
+R 29 61
+T
+R 30 39
+T
+T
+T
+? 75 74
+T

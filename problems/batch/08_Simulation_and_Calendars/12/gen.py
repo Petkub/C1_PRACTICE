@@ -1,59 +1,54 @@
 # Writes tests/NN.in for this problem. Samples first (01..05), then hidden tests.
-import os, random, datetime
+import os, random
 
-random.seed(811)
+random.seed(807)
 tests = []
-ZONES = [z for z in range(-720, 841) if abs(z) % 60 in (0, 30, 45)]
 
-def zs(z):
-    s = "-" if z < 0 else "+"
-    return f"{s}{abs(z) // 60:02d}:{abs(z) % 60:02d}"
+def add(N, ops):
+    assert 1 <= N <= 2000 and 1 <= len(ops) <= 20000
+    nb = 0
+    for t, x in ops:
+        if t == "B":
+            nb += 1
+            assert 1 <= x <= N
+        else:
+            assert t == "C" and 1 <= x <= nb
+    tests.append(f"{N} {len(ops)}\n" + "".join(f"{t} {x}\n" for t, x in ops))
 
-def fl(y, m, d, hh, mm, z1, dh, dm, z2):
-    datetime.date(y, m, d)
-    assert 1100 <= y <= 9000 and 0 <= hh <= 23 and 0 <= mm <= 59
-    assert -720 <= z1 <= 840 and -720 <= z2 <= 840 and abs(z1) % 60 in (0, 30, 45) and abs(z2) % 60 in (0, 30, 45)
-    assert 0 <= dh <= 999 and 0 <= dm <= 59
-    return f"{y:04d}-{m:02d}-{d:02d} {hh:02d}:{mm:02d} {zs(z1)} {dh}:{dm:02d} {zs(z2)}"
-
-def add(fs):
-    assert 1 <= len(fs) <= 10000
-    tests.append(f"{len(fs)}\n" + "\n".join(fs) + "\n")
-
-def rdate(y1, y2):
-    while True:
-        y, m, d = random.randint(y1, y2), random.randint(1, 12), random.randint(1, 31)
-        try:
-            datetime.date(y, m, d)
-            return y, m, d
-        except ValueError:
-            pass
-
-def rz():
-    return random.choice(ZONES)
-
-def rnd(y1, y2, hmax):
-    return fl(*rdate(y1, y2), random.randint(0, 23), random.randint(0, 59), rz(),
-              random.randint(0, hmax), random.randint(0, 59), rz())
+def rnd(N, Q, kmax, pc):
+    ops, nb = [], 0
+    for _ in range(Q):
+        if nb > 0 and random.random() < pc:
+            ops.append(("C", random.randint(max(1, nb - 30), nb) if random.random() < 0.8 else random.randint(1, nb)))
+        else:
+            nb += 1
+            ops.append(("B", random.randint(1, kmax)))
+    return ops
 
 # samples
-add([fl(2026, 12, 31, 22, 0, 420, 11, 30, 60)])
-add([fl(2024, 3, 1, 0, 10, 840, 0, 45, -630)])
-add([fl(2100, 2, 28, 23, 15, -330, 2, 0, 345)])
-add([fl(1999, 12, 31, 23, 59, 0, 0, 1, 0)])
-add([fl(2000, 2, 28, 23, 15, -330, 2, 0, 345), fl(2026, 6, 15, 8, 0, 420, 999, 59, -720)])
+add(10, [("B", 3), ("B", 2), ("B", 4), ("B", 2), ("C", 2), ("B", 2)])
+add(5, [("B", 3), ("B", 3), ("C", 2), ("C", 1), ("C", 1), ("B", 5)])
+add(5, [("B", 2), ("B", 2), ("C", 1), ("B", 3)])
+add(1, [("B", 1), ("B", 1), ("C", 1), ("C", 2), ("B", 1)])
+add(8, [("B", 1), ("B", 1), ("B", 1), ("C", 2), ("B", 2)])
 # hidden
-add([fl(1100, 1, 1, 0, 0, 840, 0, 0, -720)])                       # goes back two days, into year 1099
-add([fl(9000, 12, 31, 23, 59, -720, 999, 59, 840)])                 # latest possible
-add([fl(y, 3, 1, 0, 0, 840, 0, 0, -720) for y in (1600, 1700, 1900, 2000, 2004, 2023, 2100, 2400)])
-add([fl(y, 2, 28, 12, 0, 0, 24, 0, 0) for y in (1600, 1700, 1900, 2000, 2004, 2023, 2100, 2400)])
-add([fl(2025, 1, 1, 0, 0, 60, 0, 0, 0), fl(2026, 6, 15, 8, 0, -105, 0, 0, -105), fl(2024, 1, 1, 0, 30, -570, 0, 0, 0), fl(2024, 1, 1, 0, 30, 570, 0, 0, 0), fl(2024, 12, 31, 23, 30, -45, 0, 0, 0)])
-add([rnd(1100, 9000, 999) for _ in range(10000)])
-add([rnd(1100, 9000, 30) for _ in range(10000)])
-add([rnd(1890, 2110, 5) for _ in range(3000)])
-add([fl(*rdate(1100, 9000), random.randint(0, 3), random.randint(0, 59), random.choice([780, 840, 825]),
-        0, random.randint(0, 59), random.choice([-720, -660, -570])) for _ in range(2000)])
-add([rnd(2000, 2030, 99) for _ in range(20)])
+add(1, [("B", 1)])
+add(2000, [("B", 1)] * 2000 + [("C", j) for j in range(1, 2001, 2)] + [("B", 2)] * 100 + [("B", 1)] * 1000)
+ops = [("B", 999), ("B", 1), ("C", 1)]
+for i in range(9998):
+    ops.append(("B", 1001) if i % 2 == 0 else ("B", 1000))     # fails after scanning everything / fits at 1001
+    if i % 2 == 1:
+        ops[-1:] = [("B", 999), ("C", 2 + i + 1)]                # books 1..999 then cancels it again
+ops.append(("B", 999))
+add(2000, ops[:20000])
+add(2000, [("B", 1)] + [("B", 999), ("B", 999), ("C", 2), ("C", 3)] * 4999 + [("B", 1000), ("B", 1000), ("B", 2000)])
+add(2000, rnd(2000, 20000, 60, 0.45))
+add(2000, rnd(2000, 20000, 1000, 0.5))
+add(300, rnd(300, 20000, 10, 0.4))
+add(50, rnd(50, 200, 8, 0.4))
+add(15, rnd(15, 60, 5, 0.35))
+add(2000, [("B", 2000), ("B", 1), ("C", 1), ("C", 1), ("B", 1), ("B", 1999), ("B", 1)])
+add(30, rnd(30, 100, 30, 0.3))
 
 os.makedirs("tests", exist_ok=True)
 for i, t in enumerate(tests, 1):

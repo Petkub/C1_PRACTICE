@@ -1,40 +1,67 @@
 # Writes tests/NN.in for this problem. Samples first (01..05), then hidden tests.
 import os, random
 
-random.seed(108)
-G = 10**9
+random.seed(1006)
+G = 10**4
 tests = []
 
 def add(qs):
     assert 1 <= len(qs) <= 100_000
-    for v in qs:
-        assert len(v) == 4 and all(-G <= t <= G for t in v)
-    tests.append(f"{len(qs)}\n" + "".join(" ".join(map(str, v)) + "\n" for v in qs))
+    for a, b, c, d in qs:
+        assert all(-G <= v <= G for v in (a, b, c, d)) and b != 0 and d != 0
+    tests.append(f"{len(qs)}\n" + "".join(f"{a} {b} {c} {d}\n" for a, b, c, d in qs))
 
-def shifted(dx, dy, lim):
-    # random start so that start and target are both inside [-lim, lim]
-    a = random.randint(max(-lim, -lim - dx), min(lim, lim - dx))
-    b = random.randint(max(-lim, -lim - dy), min(lim, lim - dy))
-    return (a, b, a + dx, b + dy)
+def nz(lo, hi):
+    while True:
+        v = random.randint(lo, hi)
+        if v != 0:
+            return v
+
+def flip(a, b):
+    # same value, random sign placement
+    return (-a, -b) if random.random() < 0.5 else (a, b)
+
+def near(m):
+    # two fractions that are equal or extremely close, with values up to m
+    x = random.randint(3, m)
+    kind = random.randint(0, 3)
+    if kind == 0:
+        a, b, c, d = x, x - 1, x - 1, x - 2
+    elif kind == 1:
+        p, q = random.randint(1, m // 10), random.randint(1, m // 10)
+        k1, k2 = random.randint(1, 10), random.randint(1, 10)
+        a, b, c, d = p * k1, q * k1, p * k2, q * k2
+    elif kind == 2:
+        a, b, c, d = 1, x, 1, x - 1
+    else:
+        a, b, c, d = x - 1, x, x - 2, x - 1
+    if random.random() < 0.5:
+        a, c = -a, -c
+    if random.random() < 0.5:
+        a, b, c, d = c, d, a, b
+    a, b = flip(a, b)
+    c, d = flip(c, d)
+    return (a, b, c, d)
 
 # samples
-add([(0, 0, 1, 2), (0, 0, 1, 0), (0, 0, 4, 4)])
-add([(5, 5, 5, 5), (-3, 2, 4, -1)])
-add([(-100000, -100000, 100000, 100000)])
-add([(0, 0, 6, 0), (2, 3, 2, 4), (-7, 0, 0, 0), (1, 1, 0, 0)])
-add([(10, -10, -10, 10), (0, 0, 3, 0), (4, 4, 1, 3)])
-# hidden, small differences (checked fully by the brute)
-add([shifted(dx, dy, 50) for dx in range(-12, 13) for dy in range(-12, 13)])
-add([shifted(dx, dy, G) for dx in range(-30, 31) for dy in range(-30, 31)])
-add([shifted(s1 * 2, s2 * 2, 100) for s1 in (1, -1) for s2 in (1, -1)] +
-    [shifted(s1 * p, s2 * r, G) for s1 in (1, -1) for s2 in (1, -1) for p, r in ((1, 0), (0, 1), (2, 2))])
-add([shifted(random.randint(-300, 300), random.randint(-300, 300), G) for _ in range(3000)])
+add([(1, 2, 2, 4), (3, 4, 2, 3), (-1, 3, 1, -2)])
+add([(2, -3, -4, 6), (5, -7, 0, 1), (0, 5, 0, -3)])
+add([(-3, -4, 3, 4), (-7, 2, -10, 3), (7, -2, 10, -3)])
+add([(1, 10000, -1, -9999)])
+add([(999, 1000, 998, 999), (-5, 1, 5, -1), (6, -4, -3, 2)])
+# hidden, small
+R = range(-4, 5)
+add([(a, b, c, d) for a in R for b in R for c in R for d in R if b != 0 and d != 0])
+add([(random.randint(-30, 30), nz(-30, 30), random.randint(-30, 30), nz(-30, 30)) for _ in range(5000)])
+add([near(100) for _ in range(5000)])
 # hidden, big
-add([(-G, -G, G, G), (G, G, -G, -G), (-G, 0, G, 0), (0, -G, 0, G), (-G, G, G, -G), (-G, -G, G, -G + 1),
-     (-G, -G, G - 1, -G), (G, 0, -G, 1), (0, 0, G, G), (-G, -G, -G + 1, G)])
-add([shifted(random.randint(-2 * G, 2 * G), random.randint(-2 * G, 2 * G), G) for _ in range(20_000)])
-add([shifted(random.randint(-2 * G, 2 * G), random.choice([0, 1, 2, -1, -2, random.randint(-100, 100)]), G) for _ in range(10_000)])
-add([shifted(dx, dx // 2 + random.randint(-3, 3), G) for dx in (random.randint(-2 * G, 2 * G) for _ in range(10_000))])
+add([(G, G - 1, G - 1, G - 2), (G - 1, G - 2, G, G - 1), (-G, G - 1, -(G - 1), G - 2), (G, -(G - 1), G - 1, -(G - 2)),
+     (G, 1, G, 1), (-G, 1, G, -1), (G, -1, -G, 1), (G, -1, G, 1), (-G, -G, G, G), (1, G, 1, -G), (0, -G, 0, G),
+     (G, G, -G, -G), (-G, -1, G, 1), (G - 1, G, G - 2, G - 1), (1, G, 1, G - 1), (-1, G, -1, G - 1)])
+add([near(G) for _ in range(12_000)])
+add([near(G) for _ in range(12_000)])
+add([(random.randint(-G, G), nz(-G, G), random.randint(-G, G), nz(-G, G)) for _ in range(12_000)])
+add([(random.randint(-G, G), nz(-10, 10), random.randint(-G, G), nz(-10, 10)) for _ in range(12_000)])
 
 os.makedirs("tests", exist_ok=True)
 for i, t in enumerate(tests, 1):

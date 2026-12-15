@@ -1,3 +1,8 @@
-1
-0
-1 1
+0 7
+XOR 0
+XOR 1
+XOR 0
+XOR 1
+NOT
+XOR 1
+XOR 0

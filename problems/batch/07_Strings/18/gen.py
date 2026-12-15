@@ -1,41 +1,47 @@
 # Writes tests/NN.in for this problem. Samples first (01..05), then hidden tests.
 import os, random, string
 
-random.seed(708)
+random.seed(716)
 tests = []
 AL = string.ascii_lowercase
-V = "aeiou"
-C = "".join(c for c in AL if c not in V)
 MAXN = 1_000_000
 
 def add(s):
     assert 1 <= len(s) <= MAXN and all(c in AL for c in s)
     tests.append(s + "\n")
 
-def rnd(n, pv):
-    return "".join(random.choice(V) if random.random() < pv else random.choice(C) for _ in range(n))
+def rnd(n, pool=AL):
+    return "".join(random.choice(pool) for _ in range(n))
+
+def skewed(n, pool, rare):
+    # mostly common letters, the rare letters appear only a few times
+    s = [random.choice(pool) for _ in range(n)]
+    for c in rare:
+        for _ in range(random.randint(1, 3)):
+            s[random.randrange(n)] = c
+    return "".join(s)
 
 # samples
-add("banana")
-add("rhythm")
-add("a")
+add("aabbcbbaacb")
+add("zzzz")
+add("abc")
 add("posncamp")
-add("aeioubcdfg")
+add("abacabadabacaba")
 # hidden
-add("z")
+add("q")
 add("ab")
-add("aa")
-add(rnd(20, 0.5))
-add(rnd(1000, 0.5))
-add(rnd(5000, 0.3))
-add(rnd(20000, 0.5))
-add("ab" * 10000)
-# big
-add("ba" * (MAXN // 2))                 # answer ~ n^2/4
-add("e" * 250000)                      # answer 0
-add(rnd(MAXN, 0.5))
-add("a" * 125000 + "b" * 125000)
-add(rnd(249999, 0.4))
+add("abba")
+add(AL)
+add(AL[::-1] + AL)
+add(rnd(30, "abc"))
+add(skewed(1000, "ab", "cd"))
+add(skewed(20000, "abcdefgh", "xyz"))
+add(rnd(30000))
+add("a" * 299_999 + "b" + "a" * 300_000)
+add(skewed(MAXN, AL[:20], "xyz"))
+add("".join(AL[i % 26] for i in range(500_000)))
+add(rnd(400_000, "ab") + "c")
+add(rnd(150_000))
 
 os.makedirs("tests", exist_ok=True)
 for i, t in enumerate(tests, 1):

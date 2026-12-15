@@ -1,61 +1,64 @@
-# Writes tests/NN.in for this problem. Samples first (01..05), then hidden tests.
+# Writes tests/NN.in for this problem. Samples first (01..06), then hidden tests.
 import os, random
 
-random.seed(1120)
+random.seed(1118)
+V = 10**9
 tests = []
 
-def add(cap, apps):
-    F, n = len(cap), len(apps)
-    assert 1 <= F <= 100 and 1 <= n <= 100_000
-    assert all(1 <= c <= n for c in cap)
-    lines = [f"{F} {n}", " ".join(map(str, cap))]
-    for s, ch in apps:
-        assert 0 <= s <= 10**6
-        assert 1 <= len(ch) <= 4 and len(set(ch)) == len(ch) and all(1 <= f <= F for f in ch)
-        lines.append(f"{s} {len(ch)} " + " ".join(map(str, ch)))
-    tests.append("\n".join(lines) + "\n")
+def add(a):
+    n = len(a)
+    assert 1 <= n <= 100_000
+    assert all(-V <= x <= V for x in a) and len(set(a)) == n
+    tests.append(f"{n}\n" + " ".join(map(str, a)) + "\n")
 
-def rnd(F, n, smax, kmax, cmax, skew=False):
-    cap = [random.randint(1, min(cmax, n)) for _ in range(F)]
-    apps = []
-    for _ in range(n):
-        k = random.randint(1, min(kmax, F))
-        if skew:   # popular faculties are chosen more often
-            ch = []
-            while len(ch) < k:
-                f = min(F, int(random.expovariate(3 / F)) + 1)
-                if f not in ch:
-                    ch.append(f)
-        else:
-            ch = random.sample(range(1, F + 1), k)
-        apps.append((random.randint(0, smax), ch))
-    return cap, apps
+def distinct(n, lo=-V, hi=V):
+    return random.sample(range(lo, hi + 1), n)
+
+def one_cycle(vals):
+    """arrange sorted vals so that all of them form a single cycle"""
+    s = sorted(vals)
+    n = len(s)
+    order = list(range(n))
+    random.shuffle(order)
+    a = [0] * n
+    for k in range(n):
+        a[order[k]] = s[order[(k + 1) % n]]
+    return a
+
+def few_wrong(n, k):
+    """sorted, then k random swaps"""
+    a = sorted(distinct(n))
+    for _ in range(k):
+        i, j = random.randrange(n), random.randrange(n)
+        a[i], a[j] = a[j], a[i]
+    return a
 
 # samples
-add([2, 1], [(90, [1, 2]), (85, [1]), (85, [2, 1]), (80, [1, 2])])
-add([1, 2], [(50, [1, 2]), (50, [1, 2]), (50, [1]), (40, [1, 2])])
-add([2, 1, 2], [(60, [3]), (75, [1, 3]), (60, [2, 3]), (75, [2]), (60, [2]), (40, [3, 1])])
-add([1, 1], [(0, [1, 2]), (0, [1]), (0, [1, 2])])
-add([1], [(0, [1])])
-# hidden (small)
-add([1], [(5, [1]), (5, [1]), (5, [1]), (6, [1])])
-add([1, 1, 1], [(10, [2, 1]), (9, [2, 3]), (9, [2]), (8, [1, 3]), (8, [3, 1]), (7, [1, 2, 3])])
-add([3, 3], [(0, [2, 1])] * 7)
-add(*rnd(3, 12, 5, 3, 2))
-add(*rnd(5, 40, 10, 4, 4))
-add(*rnd(8, 200, 30, 4, 10, skew=True))
-add(*rnd(4, 300, 10**6, 4, 60))
+add([40, 10, 30, 20])
+add([-5, 0, 7])
+add([42])
+add([6, 5, 4, 3, 2, 1])
+add([20, -4, 7, 13, 0, 100, -50])
+add([V, -V])
+# hidden (small: BFS)
+add([2, 3, 4, 5, 6, 7, 8, 1])
+add([2, 1, 4, 3, 6, 5, 8, 7])
+add(one_cycle(distinct(8, -20, 20)))
+add(distinct(7, -V, V))
+add(distinct(8, -10, 10))
+# medium (selection sort)
+add(distinct(3000))
+add(few_wrong(5000, 40))
 # large
-add(*rnd(100, 100_000, 999, 2, 1500, skew=True))
-add(*rnd(100, 40_000, 10**6, 4, 600))
-add(*rnd(100, 30_000, 0, 4, 300, skew=True))                  # everyone tied
-add(*rnd(5, 20_000, 50, 4, 3000))
-cap = [random.randint(1, 3) for _ in range(100)]                # tiny capacities, all tied in pairs
-apps = []
-for s in range(10_000):
-    ch = random.sample(range(1, 101), 4)
-    apps += [(s, ch), (s, ch[:])]
-add(cap, apps)
+add(distinct(100_000))
+add(list(range(-15_000, 15_000)))                              # already sorted
+add(one_cycle(range(-49_999, 50_001)))                         # one cycle: n - 1
+add(list(range(25_000, -25_000, -1)))                          # reversed: n / 2
+pairs = list(range(1, 60_001))
+for i in range(0, 60_000, 2):
+    pairs[i], pairs[i + 1] = pairs[i + 1], pairs[i]
+add(pairs)                                                     # adjacent pairs swapped
+add(few_wrong(30_000, 1000))
 
 os.makedirs("tests", exist_ok=True)
 for i, t in enumerate(tests, 1):
