@@ -47,7 +47,7 @@ What a student has: `C1_Practice/Judge/` (= `core/` + `problems/` + `manifest.js
 ```bash
 git clone https://github.com/Petkub/C1_PRACTICE.git
 cd C1_PRACTICE
-python3 tests/run_regression.py        # needs python3 and g++; ~20 s; must end with "All regression tests passed."
+python3 tests/run_regression.py        # needs python3 and g++; a few minutes; must end with "All regression tests passed."
 ```
 Optional: `gh auth login` (GitHub CLI) if you want to publish releases from the terminal.
 
@@ -117,7 +117,7 @@ written `Topic_K/N.cpp` moves to its problem's folder (`tools/moves/problems_1.0
 title); an old `Topic_K` folder is removed when nothing of the student's is left (its shipped Makefile, judge.bat
 and PDF go to `Judge/.backup/_package/`), else it stays with `README_MOVED.txt`. Keep the three views and
 `tools/moves/` as long as old packages may still be out there; the regression test "From the Topic_K layout" builds
-the 3.3 and 2.2 packages from git and updates them.
+the 3.3, 2.2 and 1.0 packages from git and updates them.
 
 ### 4e. A new zip for new students
 ```bash
