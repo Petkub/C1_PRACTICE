@@ -4,8 +4,8 @@
 "files": {
 "include/bits/stdc++.h": "1545f1f4b55b3acb866effca73203f3a9131773f147331cbf4e983ebf36d6cc9",
 "judge.cmd": "84038f11038804a85edc6df3e3c64f10a72891fad6b98ac7a7ae08e358ed7f44",
-"judge.py": "ae50c640df2e6bf708a6460504d56ff1a6b08549cf9a11149bf9f4da334ed2a4",
-"updater.py": "cfabc297c2c9b912441ed32b0ea3bdf0bff5751afb84253c9ec08d5e41eff476"
+"judge.py": "0d80e577f9fb8d0e35e71ba2bd7b1b0f50227918c775737d66520081812a12b2",
+"updater.py": "10976cd9579674c06cff5478294c9ac242e4c68cb4cd01b7fcaa8e3483cb7983"
 },
 "full": {
 "bootstrap": true,
@@ -62,10 +62,11 @@
 "create_only": {},
 "files": {
 "CHANGELOG.txt": "f49076ddbce3b9a8fb63a82cac3be19f70ba3e5178a18b720454a3f398353ff6",
-"README.txt": "5eb5b2a2fdd1fa06af3fe41efacd64130723d1e3527fc6edf04c7596571f6e44",
+"README.txt": "2abfde4e2f61ce9349e766ab4ba930622bc6f1fc513ad5c756e9764335573521",
+"config.json": "97ec83b77a7a7eb13572508146f0ea20710eb8d5a5c46e2e7bde689a4d8374c5",
 "include/bits/stdc++.h": "1545f1f4b55b3acb866effca73203f3a9131773f147331cbf4e983ebf36d6cc9",
 "judge.cmd": "84038f11038804a85edc6df3e3c64f10a72891fad6b98ac7a7ae08e358ed7f44",
-"judge.py": "ae50c640df2e6bf708a6460504d56ff1a6b08549cf9a11149bf9f4da334ed2a4",
+"judge.py": "0d80e577f9fb8d0e35e71ba2bd7b1b0f50227918c775737d66520081812a12b2",
 "problems/batch/01_Conditions_and_Arithmetic/1/01.in": "f0b5c2c2211c8d67ed15e75e656c7862d086e9245420892a7de62cd9ec582a06",
 "problems/batch/01_Conditions_and_Arithmetic/1/01.out": "c0cde77fa8fef97d476c10aad3d2d54fcc2f336140d073651c2dcccf1e379fd6",
 "problems/batch/01_Conditions_and_Arithmetic/1/02.in": "2e6d31a5983a91251bfae5aefa1c0a19d8ba3cf601d0e8a706b4cfa9661a6b8a",
@@ -10242,7 +10243,8 @@
 "problems/batch/12_Managing_Data_with_Arrays/9/manifest.json": "2d8ececcad708e462c2bbe6133da7a4cc31c20d768cecd791036dfe83ff1451d",
 "problems/batch/problems.json": "ea5a0be2636d60d97422063ac9ef45c25a1d02f369d53de30fe576497359873b",
 "problems/batch/sets.json": "ea18f89fe76818da2ffb5088e3990ecba1accd30aa4ae7e29167e7220a93e985",
-"updater.py": "cfabc297c2c9b912441ed32b0ea3bdf0bff5751afb84253c9ec08d5e41eff476"
+"report.py": "31a0b6ab4c4400ffaa944ef373eb1f1bce776a86dbe9c71b254854f7521f0c93",
+"updater.py": "10976cd9579674c06cff5478294c9ac242e4c68cb4cd01b7fcaa8e3483cb7983"
 },
 "managed": {
 ".vscode/settings.json": [
@@ -10254,7 +10256,7 @@
 "student/.vscode/tasks.json"
 ],
 "README.txt": [
-"9c17bd46420bb3ead57b383f634033741e8f34c6e94557fc00a6feed4abafe5c",
+"5c68b9c9f2c4e3d25bca347bc9ab6a8899cf41870988d45f245776ba359e9e13",
 "student/README.txt"
 ]
 },
@@ -11419,10 +11421,11 @@
 },
 "files": {
 "CHANGELOG.txt": "f49076ddbce3b9a8fb63a82cac3be19f70ba3e5178a18b720454a3f398353ff6",
-"README.txt": "5eb5b2a2fdd1fa06af3fe41efacd64130723d1e3527fc6edf04c7596571f6e44",
+"README.txt": "2abfde4e2f61ce9349e766ab4ba930622bc6f1fc513ad5c756e9764335573521",
+"config.json": "97ec83b77a7a7eb13572508146f0ea20710eb8d5a5c46e2e7bde689a4d8374c5",
 "include/bits/stdc++.h": "1545f1f4b55b3acb866effca73203f3a9131773f147331cbf4e983ebf36d6cc9",
 "judge.cmd": "84038f11038804a85edc6df3e3c64f10a72891fad6b98ac7a7ae08e358ed7f44",
-"judge.py": "ae50c640df2e6bf708a6460504d56ff1a6b08549cf9a11149bf9f4da334ed2a4",
+"judge.py": "0d80e577f9fb8d0e35e71ba2bd7b1b0f50227918c775737d66520081812a12b2",
 "problems/batch/01_Conditions_and_Arithmetic/1/01.in": "f0b5c2c2211c8d67ed15e75e656c7862d086e9245420892a7de62cd9ec582a06",
 "problems/batch/01_Conditions_and_Arithmetic/1/01.out": "c0cde77fa8fef97d476c10aad3d2d54fcc2f336140d073651c2dcccf1e379fd6",
 "problems/batch/01_Conditions_and_Arithmetic/1/02.in": "2e6d31a5983a91251bfae5aefa1c0a19d8ba3cf601d0e8a706b4cfa9661a6b8a",
@@ -21599,7 +21602,8 @@
 "problems/batch/12_Managing_Data_with_Arrays/9/manifest.json": "2d8ececcad708e462c2bbe6133da7a4cc31c20d768cecd791036dfe83ff1451d",
 "problems/batch/problems.json": "ea5a0be2636d60d97422063ac9ef45c25a1d02f369d53de30fe576497359873b",
 "problems/batch/sets.json": "ea18f89fe76818da2ffb5088e3990ecba1accd30aa4ae7e29167e7220a93e985",
-"updater.py": "cfabc297c2c9b912441ed32b0ea3bdf0bff5751afb84253c9ec08d5e41eff476"
+"report.py": "31a0b6ab4c4400ffaa944ef373eb1f1bce776a86dbe9c71b254854f7521f0c93",
+"updater.py": "10976cd9579674c06cff5478294c9ac242e4c68cb4cd01b7fcaa8e3483cb7983"
 },
 "managed": {
 ".vscode/settings.json": [
@@ -22855,7 +22859,7 @@
 "student/set_files/judge.bat"
 ],
 "README.txt": [
-"9c17bd46420bb3ead57b383f634033741e8f34c6e94557fc00a6feed4abafe5c",
+"5c68b9c9f2c4e3d25bca347bc9ab6a8899cf41870988d45f245776ba359e9e13",
 "student/README.txt"
 ]
 },
