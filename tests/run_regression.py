@@ -1047,7 +1047,26 @@ def migration_cases(release):
         rel = next((r for r in sorted(parked, key=lambda r: int(r.split("/")[1][:-4])) if old_topic(r) == t), None)
         if rel:
             cases[rel] = (f"// my {rel} (left the topics)\nint main() {{ return 0; }}\n", parked[rel], "removed")
+    for en in ("Longest Divisor Chains", "Divisible by Someone"):    # left in 4.1 (teacher's answers Q15, Q18)
+        rel = next((d + ".cpp" for d, e in by_dir.items() if e["en"] == en), None)
+        if rel in parked:
+            cases[rel] = (f"// my {rel} (left the topics)\nint main() {{ return 0; }}\n", parked[rel], "removed")
+    for en in ("Subsets with Rules", "Equivalent Statements"):       # topic 9 renumbered after T9/18 left
+        rel = next((d + ".cpp" for d, e in by_dir.items() if e["en"] == en), None)
+        if rel in moves and rel not in cases:
+            cases[rel] = (f"// my {rel}\nint main() {{ return 0; }}\n", moves[rel], "kept")
     return cases
+
+
+PINNED_33 = {   # 3.3 -> 4.1 targets the teacher decided (C1_EASY Phase 2); a change here moves students' files
+    "Topic_3/1.cpp": "03_Primes_and_Divisors/05/03-05.cpp",
+    "Topic_3/19.cpp": "03_Primes_and_Divisors/old/19_LongestDivisorChains.cpp",
+    "Topic_9/18.cpp": "/old/18_DivisibleBySomeone.cpp",
+    "Topic_9/2.cpp": "/06/09-06.cpp",
+    "Topic_9/10.cpp": "/24/09-24.cpp",
+    "Topic_13/1.cpp": "12_Managing_Data_with_Arrays/05/12-05.cpp",
+    "Topic_13/2.cpp": "12_Managing_Data_with_Arrays/old/2_FirstRepeatedTicket.cpp",
+}
 
 
 def test_old_layout_update():
@@ -1066,6 +1085,11 @@ def test_old_layout_update():
             judge_dir = os.path.join(root, "Judge")
             moves = expected_moves(release)
             cases = migration_cases(release)
+            if release == "3.3":
+                dst = {rel: d for rel, (_, d, _) in cases.items()}
+                bad = [rel for rel, want in PINNED_33.items() if not dst.get(rel, "").endswith(want)]
+                check(not bad, f"3.3: the decided targets ({len(PINNED_33)}) are the test's cases"
+                      + (f"; wrong: {[(r, dst.get(r)) for r in bad]}" if bad else ""))
             written = {rel: text for rel, (text, _, _) in cases.items()}
             for rel in ("Topic_3/5.cpp", "Topic_1/20.cpp", "Topic_5/5.cpp"):
                 if rel not in written and rel in moves:

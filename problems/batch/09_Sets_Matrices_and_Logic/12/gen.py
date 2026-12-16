@@ -1,46 +1,55 @@
 # Writes tests/NN.in for this problem. Samples first (01..05), then hidden tests.
 import os, random
 
-random.seed(904)
-MAXN = 200_000
+random.seed(905)
+C = 10**9
 tests = []
 
-def add(f, h):
-    n = len(f)
-    assert 1 <= n <= MAXN and len(h) == n
-    assert all(1 <= v <= n for v in f + h)
-    tests.append(f"{n}\n" + " ".join(map(str, f)) + "\n" + " ".join(map(str, h)) + "\n")
+def add(pts, ops):
+    n, m = len(pts), len(ops)
+    assert 1 <= n <= 100_000 and 1 <= m <= 100_000
+    lines = [f"{n} {m}"]
+    for x, y in pts:
+        assert -C <= x <= C and -C <= y <= C
+        lines.append(f"{x} {y}")
+    for o in ops:
+        if isinstance(o, tuple):
+            assert -10_000 <= o[0] <= 10_000 and -10_000 <= o[1] <= 10_000
+            lines.append(f"T {o[0]} {o[1]}")
+        else:
+            assert o in "RXY"
+            lines.append(o)
+    tests.append("\n".join(lines) + "\n")
 
-def solvable(n, rng_vals):
-    # f with a limited range, h inside the range of f
-    f = [random.choice(rng_vals) for _ in range(n)]
-    rf = sorted(set(f))
-    h = [random.choice(rf) for _ in range(n)]
-    return f, h
+def rpts(n, lim):
+    return [(random.randint(-lim, lim), random.randint(-lim, lim)) for _ in range(n)]
+
+def rops(m, ptrans, lim):
+    out = []
+    for _ in range(m):
+        if random.random() < ptrans:
+            out.append((random.randint(-lim, lim), random.randint(-lim, lim)))
+        else:
+            out.append(random.choice("RXY"))
+    return out
 
 # samples
-add([2, 3, 2], [2, 3, 2])
-add([2, 2, 3, 3], [2, 1, 3, 2])
-add([1], [1])
-add([3, 1, 2], [1, 2, 3])
-add([4, 4, 4, 4, 4], [4, 4, 4, 4, 4])
+add([(1, 2)], ["R", (5, 0), "X"])
+add([(3, -4), (0, 0)], ["R", "R", (-1, -1)])
+add([(2, 7), (-5, 1)], ["X", "Y"])
+add([(1, 0), (0, 1)], [(2, 3), "R", "R"])
+add([(10, -10)], ["Y", (-3, 4), "R", "X"])
 # hidden
-add([1, 1], [2, 1])
-add([2, 1], [1, 2])
-n = 100_000
-perm = list(range(1, n + 1)); random.shuffle(perm)
-add(perm, [random.randint(1, n) for _ in range(n)])          # bijective f: always solvable
-f = [1] * MAXN; f[-1] = 2
-add(f, [2] * MAXN)                                                # only preimage of 2 is the last one
-f = [random.randint(2, 10) for _ in range(n)]
-h = [random.randint(2, 10) for _ in range(n)]; h[-1] = 1
-add(f, h)                                                      # fails only at the very end
-add(*solvable(50_000, list(range(1, 11))))
-add(*solvable(1000, list(range(500, 1001))))
-for sz in (5, 8, 10):
-    add(*solvable(sz, list(range(1, sz + 1))))
-f = [random.randint(1, 8) for _ in range(8)]
-add(f, [random.randint(1, 8) for _ in range(8)])
+add([(0, 0)], ["R"])
+add([(C, C), (-C, -C), (C, -C)], [(10_000, 10_000)] * 1000)
+add(rpts(10, C) + [(C, C), (-C, -C)], [(10_000, -10_000)] * 50_000 + ["R", "R"] + [(10_000, 10_000)] * 49_998)
+add(rpts(100_000, 9), rops(100_000, 0.2, 9999))
+add(rpts(15_000, C), rops(20_000, 0.5, 10_000))
+add(rpts(50, 1000), rops(200, 0.3, 50))
+add(rpts(7, 20), ["R", "X", "R", "Y", "R"])
+add(rpts(5, 10), rops(10, 0.5, 5))
+add(rpts(300, C), rops(300, 0.5, 10_000))
+add(rpts(10, 50), ["X"] * 7)
 
 os.makedirs("tests", exist_ok=True)
 for i, t in enumerate(tests, 1):

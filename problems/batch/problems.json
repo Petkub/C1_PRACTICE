@@ -496,13 +496,6 @@
   "dir": "03_Primes_and_Divisors/22",
   "samples": 6
  },
- "323": {
-  "title": "โซ่ตัวหารที่ยาวที่สุด",
-  "en": "Longest Divisor Chains",
-  "tier": 2,
-  "dir": "03_Primes_and_Divisors/23",
-  "samples": 5
- },
  "401": {
   "title": "เลขโดดคู่และเลขโดดคี่",
   "en": "Even and Odd Digits",
@@ -1407,143 +1400,136 @@
   "samples": 5
  },
  "906": {
-  "title": "หารด้วยตัวใดตัวหนึ่งลงตัว",
-  "en": "Divisible by Someone",
-  "tier": 3,
-  "dir": "09_Sets_Matrices_and_Logic/6",
-  "samples": 5
- },
- "907": {
   "title": "เลือก subset ตามเงื่อนไข",
   "en": "Subsets with Rules",
   "tier": 1,
-  "dir": "09_Sets_Matrices_and_Logic/7",
+  "dir": "09_Sets_Matrices_and_Logic/6",
   "samples": 6
  },
- "908": {
+ "907": {
   "title": "สลับที่คูณ matrix",
   "en": "Do They Commute?",
   "tier": 1,
-  "dir": "09_Sets_Matrices_and_Logic/8",
+  "dir": "09_Sets_Matrices_and_Logic/7",
   "samples": 5
  },
- "909": {
+ "908": {
   "title": "ทุกตัวและบางตัว",
   "en": "For All and There Exists",
+  "tier": 1,
+  "dir": "09_Sets_Matrices_and_Logic/8",
+  "samples": 6
+ },
+ "909": {
+  "title": "ผลต่างสมมาตรต่อกัน",
+  "en": "Chained Symmetric Difference",
   "tier": 1,
   "dir": "09_Sets_Matrices_and_Logic/9",
   "samples": 6
  },
  "910": {
-  "title": "ผลต่างสมมาตรต่อกัน",
-  "en": "Chained Symmetric Difference",
-  "tier": 1,
-  "dir": "09_Sets_Matrices_and_Logic/10",
-  "samples": 6
- },
- "911": {
   "title": "trace และผลรวมของผลคูณ",
   "en": "Trace and Total of a Product",
   "tier": 1,
+  "dir": "09_Sets_Matrices_and_Logic/10",
+  "samples": 5
+ },
+ "911": {
+  "title": "หา function ที่หายไป",
+  "en": "The Missing Function",
+  "tier": 2,
   "dir": "09_Sets_Matrices_and_Logic/11",
   "samples": 5
  },
  "912": {
-  "title": "หา function ที่หายไป",
-  "en": "The Missing Function",
+  "title": "แปลงจุดทั้งแผนที่",
+  "en": "Transform Every Point",
   "tier": 2,
   "dir": "09_Sets_Matrices_and_Logic/12",
   "samples": 5
  },
  "913": {
-  "title": "แปลงจุดทั้งแผนที่",
-  "en": "Transform Every Point",
+  "title": "set ที่ประกอบจากช่วง",
+  "en": "Sets Made of Ranges",
   "tier": 2,
   "dir": "09_Sets_Matrices_and_Logic/13",
   "samples": 5
  },
  "914": {
-  "title": "set ที่ประกอบจากช่วง",
-  "en": "Sets Made of Ranges",
-  "tier": 2,
-  "dir": "09_Sets_Matrices_and_Logic/14",
-  "samples": 5
- },
- "915": {
   "title": "คู่ที่ determinant เป็นศูนย์",
   "en": "Zero Determinant Pairs",
   "tier": 2,
-  "dir": "09_Sets_Matrices_and_Logic/15",
+  "dir": "09_Sets_Matrices_and_Logic/14",
   "samples": 6
  },
- "916": {
+ "915": {
   "title": "topping ที่ครอบคลุม",
   "en": "Covered Toppings",
   "tier": 2,
-  "dir": "09_Sets_Matrices_and_Logic/16",
+  "dir": "09_Sets_Matrices_and_Logic/15",
   "samples": 5
  },
- "917": {
+ "916": {
   "title": "ชมรมสามชมรม",
   "en": "Three Clubs",
   "tier": 1,
-  "dir": "09_Sets_Matrices_and_Logic/17",
+  "dir": "09_Sets_Matrices_and_Logic/16",
   "samples": 6
  },
- "918": {
+ "917": {
   "title": "ประกอบความสัมพันธ์",
   "en": "Composing Relations",
   "tier": 1,
+  "dir": "09_Sets_Matrices_and_Logic/17",
+  "samples": 5
+ },
+ "918": {
+  "title": "คูณ matrix ที่มีศูนย์มาก",
+  "en": "Multiplying Sparse Matrices",
+  "tier": 2,
   "dir": "09_Sets_Matrices_and_Logic/18",
   "samples": 5
  },
  "919": {
-  "title": "คูณ matrix ที่มีศูนย์มาก",
-  "en": "Multiplying Sparse Matrices",
-  "tier": 2,
-  "dir": "09_Sets_Matrices_and_Logic/19",
-  "samples": 5
- },
- "920": {
   "title": "อนุมานทีละรอบ",
   "en": "Deduction in Rounds",
   "tier": 2,
+  "dir": "09_Sets_Matrices_and_Logic/19",
+  "samples": 6
+ },
+ "920": {
+  "title": "สลับซ้ำจนกลับที่เดิม",
+  "en": "Back to the Start",
+  "tier": 3,
   "dir": "09_Sets_Matrices_and_Logic/20",
   "samples": 6
  },
  "921": {
-  "title": "สลับซ้ำจนกลับที่เดิม",
-  "en": "Back to the Start",
-  "tier": 3,
-  "dir": "09_Sets_Matrices_and_Logic/21",
-  "samples": 6
- },
- "922": {
   "title": "monotone และ self-dual",
   "en": "Monotone and Self-Dual",
+  "tier": 3,
+  "dir": "09_Sets_Matrices_and_Logic/21",
+  "samples": 5
+ },
+ "922": {
+  "title": "ผลคูณ matrix ในช่วง",
+  "en": "Matrix Products over Ranges",
   "tier": 3,
   "dir": "09_Sets_Matrices_and_Logic/22",
   "samples": 5
  },
  "923": {
-  "title": "ผลคูณ matrix ในช่วง",
-  "en": "Matrix Products over Ranges",
-  "tier": 3,
+  "title": "ตัวหารที่อยู่ติดกัน",
+  "en": "Covering Pairs of Divisibility",
+  "tier": 2,
   "dir": "09_Sets_Matrices_and_Logic/23",
   "samples": 5
  },
  "924": {
-  "title": "ตัวหารที่อยู่ติดกัน",
-  "en": "Covering Pairs of Divisibility",
-  "tier": 2,
-  "dir": "09_Sets_Matrices_and_Logic/24",
-  "samples": 5
- },
- "925": {
   "title": "ประพจน์สมมูลกันหรือไม่",
   "en": "Equivalent Statements",
   "tier": 2,
-  "dir": "09_Sets_Matrices_and_Logic/25",
+  "dir": "09_Sets_Matrices_and_Logic/24",
   "samples": 5
  },
  "1001": {

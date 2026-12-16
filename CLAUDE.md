@@ -1,7 +1,7 @@
 # C1_PRACTICE: POSN Camp 1 Topic Practice Judge
 
 A terminal judge that students run on their own machines to practice for the POSN Computer Olympiad Camp 1,
-organised by topic: 12 topics of 12-25 problems (easy to hard; 4.1 = C1_EASY Phase 2: 277 problems, topics 12 and 13
+organised by topic: 12 topics of 12-25 problems (easy to hard; 4.1 = C1_EASY Phase 2: 275 problems, topics 12 and 13
 merged into "12 Managing Data with Arrays"). Since 4.0 the student package has one folder per
 problem, like C2_PRACTICE: `03_Primes_and_Divisors/05/03-05.cpp` + `05_<EnglishTitle>.pdf` (names in `tools/layout.py`). In the judge, the data files and
 options keep the C1_MOCK names (`sets.json`, `--set K`): a "set" here is a topic.

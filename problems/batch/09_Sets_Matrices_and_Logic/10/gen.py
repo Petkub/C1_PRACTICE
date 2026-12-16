@@ -1,49 +1,43 @@
-# Writes tests/NN.in for this problem. Samples first (01..06), then hidden tests.
+# Writes tests/NN.in for this problem. Samples first (01..05), then hidden tests.
 import os, random
 
-random.seed(906)
-MAXV = 10**9
+random.seed(907)
 tests = []
 
-def add(sets):
-    assert 1 <= len(sets) <= 50000
-    assert sum(len(s) for s in sets) <= 100000
-    for s in sets:
-        assert len(set(s)) == len(s)
-        for x in s:
-            assert -MAXV <= x <= MAXV
-    lines = [str(len(sets))] + [" ".join(map(str, [len(s)] + list(s))) for s in sets]
+def add(a, b):
+    p, q = len(a), len(a[0])
+    assert p >= 1 and q >= 1 and p * q <= 50000
+    assert all(len(r) == q for r in a)
+    assert len(b) == q and all(len(r) == p for r in b)
+    for m in (a, b):
+        for r in m:
+            for x in r:
+                assert -1000 <= x <= 1000
+    lines = [f"{p} {q}"] + [" ".join(map(str, r)) for r in a] + [" ".join(map(str, r)) for r in b]
     tests.append("\n".join(lines) + "\n")
 
-def rand_set(k, lo, hi):
-    s = set()
-    while len(s) < k:
-        s.add(random.randint(lo, hi))
-    s = list(s)
-    random.shuffle(s)
-    return s
+def rnd(p, q, lo=-1000, hi=1000):
+    return [[random.randint(lo, hi) for _ in range(q)] for _ in range(p)]
 
 # samples
-add([[1, 2, 3], [2, 3, 4], [3, 5]])
-add([[7, -1], [-1, 7]])
-add([[]])
-add([[1], [1], [1], [2]])
-add([[5, 3, 9], [], [9, 10]])
-add([[4, -2, 0]])
+add([[1, 2], [3, 4]], [[5, 6], [7, 8]])
+add([[1], [2], [3]], [[4, 5, 6]])
+add([[1, -2, 3]], [[4], [5], [-6]])
+add([[-7]], [[0]])
+add([[2, 0, -1], [1, 3, 2]], [[1, 4], [0, -2], [5, 1]])
 # hidden
-add([[MAXV, -MAXV]])
-add([[0]] * 50000)                                    # even count -> empty
-add([[7]] * 9999)                                     # odd count -> {7}
-big = rand_set(50000, -10**6, 10**6)
-add([big] + [[x] for x in random.sample(big, 49999)])  # slow for the pairwise linear method
-add([rand_set(80, -50, 50) for _ in range(500)])       # heavy overlaps
-add([rand_set(random.randint(0, 5), -10, 10) for _ in range(30)])
-add([rand_set(random.randint(0, 20), -30, 30) for _ in range(200)])
-add([rand_set(2, -MAXV, MAXV) for _ in range(5000)] + [rand_set(2, -100, 100) for _ in range(5000)])
-half = rand_set(15000, -MAXV, MAXV)
-add([half, list(reversed(half))])                     # identical sets -> empty
-add([list(range(1, 20001)), list(range(10001, 30001)), list(range(20001, 40001))])
-add([rand_set(50, -1000, 1000) for _ in range(1000)])
+add([[1000]], [[1000]])
+add([[1000]] * 50000, [[1000] * 50000])                        # biggest sum, p large q = 1
+add(rnd(25000, 2, -1000, -990), rnd(2, 25000, 990, 1000))      # big negative
+add(rnd(223, 224), rnd(224, 223))
+add(rnd(1, 50000, -9, 9), rnd(50000, 1, -9, 9))                # p = 1
+add(rnd(5000, 10, -3, 3), rnd(10, 5000, -3, 3))
+add(rnd(3, 3), rnd(3, 3))
+add(rnd(7, 2), rnd(2, 7))
+add(rnd(30, 40), rnd(40, 30))
+add(rnd(200, 5), rnd(5, 200))
+alt = [[1000 if (i + k) % 2 == 0 else -1000 for k in range(4)] for i in range(2000)]
+add(alt, [[1000 if (k + j) % 2 == 0 else -1000 for j in range(2000)] for k in range(4)])
 os.makedirs("tests", exist_ok=True)
 for i, t in enumerate(tests, 1):
     with open(f"tests/{i:02d}.in", "w") as f:

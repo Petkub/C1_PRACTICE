@@ -1,43 +1,47 @@
 # Writes tests/NN.in for this problem. Samples first (01..05), then hidden tests.
 import os, random
 
-random.seed(907)
+random.seed(904)
+MAXN = 200_000
 tests = []
 
-def add(a, b):
-    p, q = len(a), len(a[0])
-    assert p >= 1 and q >= 1 and p * q <= 50000
-    assert all(len(r) == q for r in a)
-    assert len(b) == q and all(len(r) == p for r in b)
-    for m in (a, b):
-        for r in m:
-            for x in r:
-                assert -1000 <= x <= 1000
-    lines = [f"{p} {q}"] + [" ".join(map(str, r)) for r in a] + [" ".join(map(str, r)) for r in b]
-    tests.append("\n".join(lines) + "\n")
+def add(f, h):
+    n = len(f)
+    assert 1 <= n <= MAXN and len(h) == n
+    assert all(1 <= v <= n for v in f + h)
+    tests.append(f"{n}\n" + " ".join(map(str, f)) + "\n" + " ".join(map(str, h)) + "\n")
 
-def rnd(p, q, lo=-1000, hi=1000):
-    return [[random.randint(lo, hi) for _ in range(q)] for _ in range(p)]
+def solvable(n, rng_vals):
+    # f with a limited range, h inside the range of f
+    f = [random.choice(rng_vals) for _ in range(n)]
+    rf = sorted(set(f))
+    h = [random.choice(rf) for _ in range(n)]
+    return f, h
 
 # samples
-add([[1, 2], [3, 4]], [[5, 6], [7, 8]])
-add([[1], [2], [3]], [[4, 5, 6]])
-add([[1, -2, 3]], [[4], [5], [-6]])
-add([[-7]], [[0]])
-add([[2, 0, -1], [1, 3, 2]], [[1, 4], [0, -2], [5, 1]])
+add([2, 3, 2], [2, 3, 2])
+add([2, 2, 3, 3], [2, 1, 3, 2])
+add([1], [1])
+add([3, 1, 2], [1, 2, 3])
+add([4, 4, 4, 4, 4], [4, 4, 4, 4, 4])
 # hidden
-add([[1000]], [[1000]])
-add([[1000]] * 50000, [[1000] * 50000])                        # biggest sum, p large q = 1
-add(rnd(25000, 2, -1000, -990), rnd(2, 25000, 990, 1000))      # big negative
-add(rnd(223, 224), rnd(224, 223))
-add(rnd(1, 50000, -9, 9), rnd(50000, 1, -9, 9))                # p = 1
-add(rnd(5000, 10, -3, 3), rnd(10, 5000, -3, 3))
-add(rnd(3, 3), rnd(3, 3))
-add(rnd(7, 2), rnd(2, 7))
-add(rnd(30, 40), rnd(40, 30))
-add(rnd(200, 5), rnd(5, 200))
-alt = [[1000 if (i + k) % 2 == 0 else -1000 for k in range(4)] for i in range(2000)]
-add(alt, [[1000 if (k + j) % 2 == 0 else -1000 for j in range(2000)] for k in range(4)])
+add([1, 1], [2, 1])
+add([2, 1], [1, 2])
+n = 100_000
+perm = list(range(1, n + 1)); random.shuffle(perm)
+add(perm, [random.randint(1, n) for _ in range(n)])          # bijective f: always solvable
+f = [1] * MAXN; f[-1] = 2
+add(f, [2] * MAXN)                                                # only preimage of 2 is the last one
+f = [random.randint(2, 10) for _ in range(n)]
+h = [random.randint(2, 10) for _ in range(n)]; h[-1] = 1
+add(f, h)                                                      # fails only at the very end
+add(*solvable(50_000, list(range(1, 11))))
+add(*solvable(1000, list(range(500, 1001))))
+for sz in (5, 8, 10):
+    add(*solvable(sz, list(range(1, sz + 1))))
+f = [random.randint(1, 8) for _ in range(8)]
+add(f, [random.randint(1, 8) for _ in range(8)])
+
 os.makedirs("tests", exist_ok=True)
 for i, t in enumerate(tests, 1):
     with open(f"tests/{i:02d}.in", "w") as f:
