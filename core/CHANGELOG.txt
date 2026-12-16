@@ -1,5 +1,9 @@
 POSN Practice Judge - changes
 
+4.2  Topics 7-12 fit Camp 1 too: smaller limits so plain loops and arrays in int solve every problem, no hints in
+     the statements, the modulo dropped where it was only there for huge answers. Problem numbers and folders do
+     not change; your files stay where they are. If you solved a changed problem before, judge it again: some
+     limits, samples and tests are new.
 4.1  Problems fit Camp 1 better: every problem can be solved with plain loops and arrays in int, and the statements
      give no hints. Each topic starts with new easy problems, so the problem numbers changed: every file you wrote
      moves with its problem (e.g. 03_Primes_and_Divisors/01/03-01.cpp -> 05/03-05.cpp) and each move is printed;

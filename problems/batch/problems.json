@@ -1108,7 +1108,7 @@
  "713": {
   "title": "รวมเวลา",
   "en": "Adding Durations",
-  "tier": 2,
+  "tier": 1,
   "dir": "07_Strings/13",
   "samples": 5
  },
@@ -1150,7 +1150,7 @@
  "719": {
   "title": "สระเท่าพยัญชนะ",
   "en": "Balanced Substrings",
-  "tier": 3,
+  "tier": 2,
   "dir": "07_Strings/19",
   "samples": 5
  },
@@ -1178,7 +1178,7 @@
  "723": {
   "title": "ถอดรหัสรั้ว",
   "en": "Rail Fence Decoder",
-  "tier": 3,
+  "tier": 2,
   "dir": "07_Strings/23",
   "samples": 5
  },
@@ -1276,7 +1276,7 @@
  "813": {
   "title": "หลอดไฟวงกลม",
   "en": "Ring of Lamps",
-  "tier": 3,
+  "tier": 1,
   "dir": "08_Simulation_and_Calendars/13",
   "samples": 5
  },
@@ -1318,7 +1318,7 @@
  "819": {
   "title": "วันศุกร์ที่ 13",
   "en": "Friday the 13th",
-  "tier": 3,
+  "tier": 2,
   "dir": "08_Simulation_and_Calendars/19",
   "samples": 5
  },
@@ -1339,7 +1339,7 @@
  "822": {
   "title": "บัตรโดยสารต่อรถ",
   "en": "Transfer Fares",
-  "tier": 2,
+  "tier": 3,
   "dir": "08_Simulation_and_Calendars/22",
   "samples": 5
  },
@@ -1360,7 +1360,7 @@
  "825": {
   "title": "รถรับส่งวนรอบ",
   "en": "Loop Shuttle Bus",
-  "tier": 2,
+  "tier": 3,
   "dir": "08_Simulation_and_Calendars/25",
   "samples": 5
  },
@@ -1437,49 +1437,49 @@
  "911": {
   "title": "หา function ที่หายไป",
   "en": "The Missing Function",
-  "tier": 2,
+  "tier": 1,
   "dir": "09_Sets_Matrices_and_Logic/11",
   "samples": 5
  },
  "912": {
   "title": "แปลงจุดทั้งแผนที่",
   "en": "Transform Every Point",
-  "tier": 2,
+  "tier": 1,
   "dir": "09_Sets_Matrices_and_Logic/12",
   "samples": 5
  },
  "913": {
   "title": "set ที่ประกอบจากช่วง",
   "en": "Sets Made of Ranges",
-  "tier": 2,
+  "tier": 1,
   "dir": "09_Sets_Matrices_and_Logic/13",
   "samples": 5
  },
  "914": {
   "title": "คู่ที่ determinant เป็นศูนย์",
   "en": "Zero Determinant Pairs",
-  "tier": 2,
+  "tier": 1,
   "dir": "09_Sets_Matrices_and_Logic/14",
   "samples": 6
  },
  "915": {
   "title": "topping ที่ครอบคลุม",
   "en": "Covered Toppings",
-  "tier": 2,
+  "tier": 1,
   "dir": "09_Sets_Matrices_and_Logic/15",
   "samples": 5
  },
  "916": {
   "title": "ชมรมสามชมรม",
   "en": "Three Clubs",
-  "tier": 1,
+  "tier": 2,
   "dir": "09_Sets_Matrices_and_Logic/16",
   "samples": 6
  },
  "917": {
   "title": "ประกอบความสัมพันธ์",
   "en": "Composing Relations",
-  "tier": 1,
+  "tier": 2,
   "dir": "09_Sets_Matrices_and_Logic/17",
   "samples": 5
  },
@@ -1500,35 +1500,35 @@
  "920": {
   "title": "สลับซ้ำจนกลับที่เดิม",
   "en": "Back to the Start",
-  "tier": 3,
+  "tier": 2,
   "dir": "09_Sets_Matrices_and_Logic/20",
   "samples": 6
  },
  "921": {
   "title": "monotone และ self-dual",
   "en": "Monotone and Self-Dual",
-  "tier": 3,
+  "tier": 2,
   "dir": "09_Sets_Matrices_and_Logic/21",
   "samples": 5
  },
  "922": {
   "title": "ผลคูณ matrix ในช่วง",
   "en": "Matrix Products over Ranges",
-  "tier": 3,
+  "tier": 2,
   "dir": "09_Sets_Matrices_and_Logic/22",
   "samples": 5
  },
  "923": {
   "title": "ตัวหารที่อยู่ติดกัน",
   "en": "Covering Pairs of Divisibility",
-  "tier": 2,
+  "tier": 3,
   "dir": "09_Sets_Matrices_and_Logic/23",
   "samples": 5
  },
  "924": {
   "title": "ประพจน์สมมูลกันหรือไม่",
   "en": "Equivalent Statements",
-  "tier": 2,
+  "tier": 3,
   "dir": "09_Sets_Matrices_and_Logic/24",
   "samples": 5
  },
@@ -1570,7 +1570,7 @@
  "1006": {
   "title": "function แบ่งครึ่ง",
   "en": "The Halving Function",
-  "tier": 2,
+  "tier": 1,
   "dir": "10_Recurrences_and_Counting/6",
   "samples": 5
  },
@@ -1591,35 +1591,35 @@
  "1009": {
   "title": "string ต่อกันแบบ Fibonacci",
   "en": "Fibonacci Strings",
-  "tier": 2,
+  "tier": 1,
   "dir": "10_Recurrences_and_Counting/9",
   "samples": 5
  },
  "1010": {
   "title": "ตั๋วนำโชค",
   "en": "Lucky Tickets",
-  "tier": 3,
+  "tier": 1,
   "dir": "10_Recurrences_and_Counting/10",
   "samples": 6
  },
  "1011": {
   "title": "ลำดับสองพจน์ก่อนหน้า",
   "en": "Two-Term Recurrence",
-  "tier": 1,
+  "tier": 2,
   "dir": "10_Recurrences_and_Counting/11",
   "samples": 6
  },
  "1012": {
   "title": "กระต่ายอายุสั้น",
   "en": "Short-Lived Rabbits",
-  "tier": 1,
+  "tier": 2,
   "dir": "10_Recurrences_and_Counting/12",
   "samples": 6
  },
  "1013": {
   "title": "แบ่งขนมให้สามพี่น้อง",
   "en": "Sweets for Three Siblings",
-  "tier": 1,
+  "tier": 2,
   "dir": "10_Recurrences_and_Counting/13",
   "samples": 6
  },
@@ -1633,7 +1633,7 @@
  "1015": {
   "title": "พรมลายสามส่วน",
   "en": "Carpet of Thirds",
-  "tier": 3,
+  "tier": 2,
   "dir": "10_Recurrences_and_Counting/15",
   "samples": 5
  },
@@ -1647,28 +1647,28 @@
  "1017": {
   "title": "จัดทีมแข่งขัน",
   "en": "Picking a Team",
-  "tier": 2,
+  "tier": 3,
   "dir": "10_Recurrences_and_Counting/17",
   "samples": 6
  },
  "1018": {
   "title": "รหัสผ่านสามสี",
   "en": "Three-Colour Passwords",
-  "tier": 2,
+  "tier": 3,
   "dir": "10_Recurrences_and_Counting/18",
   "samples": 6
  },
  "1019": {
   "title": "queen บนกระดานมีหลุม",
   "en": "Queens on a Board with Holes",
-  "tier": 2,
+  "tier": 3,
   "dir": "10_Recurrences_and_Counting/19",
   "samples": 6
  },
  "1020": {
   "title": "บวกเลขด้วยตัวอักษร",
   "en": "Letter Addition",
-  "tier": 2,
+  "tier": 3,
   "dir": "10_Recurrences_and_Counting/20",
   "samples": 6
  },
@@ -1682,7 +1682,7 @@
  "1022": {
   "title": "แบ่งกลุ่มทำงาน",
   "en": "Study Groups",
-  "tier": 2,
+  "tier": 3,
   "dir": "10_Recurrences_and_Counting/22",
   "samples": 6
  },
@@ -1731,7 +1731,7 @@
  "1106": {
   "title": "ระยะทางระหว่างบ้านทุกคู่",
   "en": "Distance Between All Houses",
-  "tier": 2,
+  "tier": 1,
   "dir": "11_Sorting/6",
   "samples": 5
  },
@@ -1759,42 +1759,42 @@
  "1110": {
   "title": "ระดับคะแนน",
   "en": "Score Levels",
-  "tier": 2,
+  "tier": 1,
   "dir": "11_Sorting/10",
   "samples": 6
  },
  "1111": {
   "title": "ราคาใกล้กัน",
   "en": "Closest Prices",
-  "tier": 2,
+  "tier": 1,
   "dir": "11_Sorting/11",
   "samples": 5
  },
  "1112": {
   "title": "คืนที่โรงแรมคึกคักที่สุด",
   "en": "Hotel Peak",
-  "tier": 2,
+  "tier": 1,
   "dir": "11_Sorting/12",
   "samples": 6
  },
  "1113": {
   "title": "ดัชนี h",
   "en": "H-Index",
-  "tier": 1,
+  "tier": 2,
   "dir": "11_Sorting/13",
   "samples": 6
  },
  "1114": {
   "title": "จับคู่เต้นรำ",
   "en": "Dance Partners",
-  "tier": 1,
+  "tier": 2,
   "dir": "11_Sorting/14",
   "samples": 6
  },
  "1115": {
   "title": "ที่นั่งติดกันยาวที่สุด",
   "en": "Longest Run of Seat Numbers",
-  "tier": 1,
+  "tier": 2,
   "dir": "11_Sorting/15",
   "samples": 6
  },
@@ -1822,7 +1822,7 @@
  "1119": {
   "title": "เรือข้ามฟาก",
   "en": "Ferry Boats",
-  "tier": 2,
+  "tier": 3,
   "dir": "11_Sorting/19",
   "samples": 6
  },
@@ -1885,7 +1885,7 @@
  "1207": {
   "title": "แจกซาลาเปา",
   "en": "School Lunch Line",
-  "tier": 2,
+  "tier": 1,
   "dir": "12_Managing_Data_with_Arrays/7",
   "samples": 6
  },
@@ -1899,7 +1899,7 @@
  "1209": {
   "title": "รหัสลับแทนตัวอักษร",
   "en": "Secret Code Pattern",
-  "tier": 1,
+  "tier": 2,
   "dir": "12_Managing_Data_with_Arrays/9",
   "samples": 5
  },
@@ -1920,7 +1920,7 @@
  "1212": {
   "title": "แถวหมุนได้",
   "en": "Rotating Line",
-  "tier": 2,
+  "tier": 3,
   "dir": "12_Managing_Data_with_Arrays/12",
   "samples": 6
  }
