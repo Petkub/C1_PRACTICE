@@ -14,7 +14,7 @@ Regression tests for the POSN Practice Judge.
    (hashes, backups, restart, create-only code files), and must refuse bad hashes, bad paths and no network.
 5. A later release (a fake next version, VERSION + 1 in the last place) over local HTTP: a re-titled, a replaced and a moved problem, a clash,
    files the updater did not ship, and a quiet second run.
-6. From the Topic_K layout (the 3.3 and 2.2 releases students have, built from git): the update installs the new
+6. From the Topic_K layout (the 3.3, 2.2 and 1.0 releases students may have, built from git): the update installs the new
    layout through the bootstrap views, moves the written Topic_K/N.cpp files to their problems' folders and tidies
    the old folders; nothing written is overwritten or deleted.
 6b. Updates on slow, broken and interrupted networks (the C2_PRACTICE 4.5.1 field bug, 2026-12-13): --update trusts
@@ -1298,10 +1298,10 @@ PINNED_33 = {   # 3.3 -> 4.1 targets the teacher decided (C1_EASY Phase 2); a ch
 
 
 def test_old_layout_update():
-    """Packages of 3.3 and 2.2 (Topic_K/N.cpp) update over local HTTP: the old updater installs its bootstrap view,
+    """Packages of 3.3, 2.2 and 1.0 (Topic_K/N.cpp) update over local HTTP: the old updater installs its bootstrap view,
     the new judge installs the 4.0 layout at once, every written file follows its problem, the old folders are
     tidied (removed only when nothing of the student's is left), nothing is overwritten or deleted."""
-    print("From the Topic_K layout (3.3 and 2.2 packages, built from git)")
+    print("From the Topic_K layout (3.3, 2.2 and 1.0 packages, built from git)")
     tmp = tempfile.mkdtemp(prefix="judge_old_")
     srv, url = serve(REPO)
     try:
@@ -1600,10 +1600,15 @@ def test_starter_rule():
         cases = {"empty": ("", True), "template": (head + main, True), "template, no includes": (main, True),
                  "helper above main": (head + "bool isPrime(int n) { return n > 1; }\n" + main, False),
                  "comment above main": ("// my notes\n" + head + main, False),
-                 "code in main": (head + main.replace("return 0;", "cout << 1;\n    return 0;"), False)}
+                 "code in main": (head + main.replace("return 0;", "cout << 1;\n    return 0;"), False),
+                 "CRLF template": ((head + main).replace("\n", "\r\n"), True),
+                 "BOM template": ("\ufeff" + head + main, True),
+                 "int main template": (head + main.replace("int32_t", "int"), True),
+                 "comment on the include line": (head.replace("<bits/stdc++.h>", "<bits/stdc++.h> // idea: sort") + main, False),
+                 "another include": ("#include <vector>\n" + head + main, False)}
         for name, (text, want) in cases.items():
             p = os.path.join(tmp, "x.cpp")
-            with open(p, "w", encoding="utf-8") as f:
+            with open(p, "w", encoding="utf-8", newline="") as f:
                 f.write(text)
             check(updater.is_starter(p) == want, f"is_starter: {name} -> {want}")
     finally:

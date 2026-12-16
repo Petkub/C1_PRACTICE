@@ -222,7 +222,7 @@ Propose the design and wait for approval before writing it.
   updaters understood. The top level of `manifest.json` is a legacy view (that release's unchanged entries plus
   the new `judge.py` and `updater.py`). Since 4.0 the real manifest is `full_v4` and `full` is a bootstrap view
   (format 3, below/above); the updater writes the `full_v4` part as `Judge/manifest.json`. Keep `legacy_manifest.json`; never edit
-  it. The regression test "From the Topic_K layout" updates real 3.3 and 2.2 packages built from git (their own old updaters).
+  it. The regression test "From the Topic_K layout" updates real 3.3, 2.2 and 1.0 packages built from git (their own old updaters).
 
 ## Releasing a change to students
 
