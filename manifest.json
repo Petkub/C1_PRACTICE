@@ -61,7 +61,7 @@
 },
 "create_only": {},
 "files": {
-"CHANGELOG.txt": "fd987aad3e07efdc45f3fc05c2fc166a839c3865663f22b6bacd3188ae71be5c",
+"CHANGELOG.txt": "b479752009f13c8355ab2b4230c55dc868be7ad3767b654a2988ddc8f1fb54da",
 "README.txt": "2abfde4e2f61ce9349e766ab4ba930622bc6f1fc513ad5c756e9764335573521",
 "config.json": "ab65287d2a9fe234cb3c1e8055186604d02a5760a219e54c52de2bd250c48c40",
 "include/bits/stdc++.h": "1545f1f4b55b3acb866effca73203f3a9131773f147331cbf4e983ebf36d6cc9",
@@ -10241,7 +10241,7 @@
 "problems/batch/12_Managing_Data_with_Arrays/9/15.out": "dcf16e384fc6753b36a7a0fa5f6f1b22d6b57d8dace0325653bec709845783d4",
 "problems/batch/12_Managing_Data_with_Arrays/9/gen.py": "71032a438e875f20a9608ede71e50ef7a9e6f474b6795ffc19d39deb2138cadc",
 "problems/batch/12_Managing_Data_with_Arrays/9/manifest.json": "2d8ececcad708e462c2bbe6133da7a4cc31c20d768cecd791036dfe83ff1451d",
-"problems/batch/problems.json": "ea5a0be2636d60d97422063ac9ef45c25a1d02f369d53de30fe576497359873b",
+"problems/batch/problems.json": "f63d97ea32d7f5aa98d2458e57843ae9e5c22efd7bed80672655966f1d00e937",
 "problems/batch/sets.json": "ea18f89fe76818da2ffb5088e3990ecba1accd30aa4ae7e29167e7220a93e985",
 "report.py": "31a0b6ab4c4400ffaa944ef373eb1f1bce776a86dbe9c71b254854f7521f0c93",
 "updater.py": "27a786f81a8309e609a3109152d1fb6f4e5c0854e74e6cc7a8f5c9a691ebd925"
@@ -10264,7 +10264,7 @@
 "": "core/",
 "problems/": "problems/"
 },
-"version": "4.3.0"
+"version": "4.4.0"
 },
 "full_v4": {
 "bundles": {
@@ -11420,7 +11420,7 @@
 ]
 },
 "files": {
-"CHANGELOG.txt": "fd987aad3e07efdc45f3fc05c2fc166a839c3865663f22b6bacd3188ae71be5c",
+"CHANGELOG.txt": "b479752009f13c8355ab2b4230c55dc868be7ad3767b654a2988ddc8f1fb54da",
 "README.txt": "2abfde4e2f61ce9349e766ab4ba930622bc6f1fc513ad5c756e9764335573521",
 "config.json": "ab65287d2a9fe234cb3c1e8055186604d02a5760a219e54c52de2bd250c48c40",
 "include/bits/stdc++.h": "1545f1f4b55b3acb866effca73203f3a9131773f147331cbf4e983ebf36d6cc9",
@@ -21600,7 +21600,7 @@
 "problems/batch/12_Managing_Data_with_Arrays/9/15.out": "dcf16e384fc6753b36a7a0fa5f6f1b22d6b57d8dace0325653bec709845783d4",
 "problems/batch/12_Managing_Data_with_Arrays/9/gen.py": "71032a438e875f20a9608ede71e50ef7a9e6f474b6795ffc19d39deb2138cadc",
 "problems/batch/12_Managing_Data_with_Arrays/9/manifest.json": "2d8ececcad708e462c2bbe6133da7a4cc31c20d768cecd791036dfe83ff1451d",
-"problems/batch/problems.json": "ea5a0be2636d60d97422063ac9ef45c25a1d02f369d53de30fe576497359873b",
+"problems/batch/problems.json": "f63d97ea32d7f5aa98d2458e57843ae9e5c22efd7bed80672655966f1d00e937",
 "problems/batch/sets.json": "ea18f89fe76818da2ffb5088e3990ecba1accd30aa4ae7e29167e7220a93e985",
 "report.py": "31a0b6ab4c4400ffaa944ef373eb1f1bce776a86dbe9c71b254854f7521f0c93",
 "updater.py": "27a786f81a8309e609a3109152d1fb6f4e5c0854e74e6cc7a8f5c9a691ebd925"
@@ -21615,99 +21615,99 @@
 "student/.vscode/tasks.json"
 ],
 "01_Conditions_and_Arithmetic/01/01_Dish_Duty.pdf": [
-"219bb377d1a210f3a04dec4ae6c9145dc264736e0a65f4b7a566f303c4c38cb4",
+"4f41df4b8354543f54d52a4f027a8a8f21fdaba02686250078ad0a70e95abf80",
 "student/01_Conditions_and_Arithmetic/01/01_Dish_Duty.pdf"
 ],
 "01_Conditions_and_Arithmetic/02/02_Sort_Three_Numbers.pdf": [
-"0b4ce4f4ec94f7209c8c3f86df49d168098e9de57d1990e310669d71af422a26",
+"ec89487b82dd09be46b1284b17dd9dbb8896524069cef6d5bdd35345755b7f0a",
 "student/01_Conditions_and_Arithmetic/02/02_Sort_Three_Numbers.pdf"
 ],
 "01_Conditions_and_Arithmetic/03/03_Zoo_Tickets.pdf": [
-"2221814b08970758fa46938a9b162accbf792af1d5efd821afdfd26ba2f30208",
+"c6811aef283c5c2690b3935374fff721cfc99731f05a9843c66d8ab50a14f6bd",
 "student/01_Conditions_and_Arithmetic/03/03_Zoo_Tickets.pdf"
 ],
 "01_Conditions_and_Arithmetic/04/04_Photocopy_Reams.pdf": [
-"c57ad29d5256d4ee33455788b90d119e5981087d39e8af3a9dbf3d7cfb49403d",
+"717aaa84ae8ce2e2284f72b7a98e0f9f6c28fb63ae0d86d4bc8c133e93baa3c0",
 "student/01_Conditions_and_Arithmetic/04/04_Photocopy_Reams.pdf"
 ],
 "01_Conditions_and_Arithmetic/05/05_Meeting_on_the_Road.pdf": [
-"8622e0e01be0323eb2769bc82ddef4fe28df6a19eaaaae4e0836b1fe68784c17",
+"8589ea40682e955eff0d1af7e9d845caf6fe9ff275cbda86c9240bab08a0f0fb",
 "student/01_Conditions_and_Arithmetic/05/05_Meeting_on_the_Road.pdf"
 ],
 "01_Conditions_and_Arithmetic/06/06_Alien_Clock.pdf": [
-"95b7efb92b8ee0270256c37c16666feef08c7d5c25a106ed36dff036cbeae729",
+"f1326f4dffaa3a99d7b919ffba93f2c3825046718b203fc63e3fd01e5168d3db",
 "student/01_Conditions_and_Arithmetic/06/06_Alien_Clock.pdf"
 ],
 "01_Conditions_and_Arithmetic/07/07_Parcel_Postage.pdf": [
-"076e75cffe8f0a09812cede587bc80eeae364d6d432885d0c618b29e8f4b134f",
+"29f527c1a6e628059ccd328b65288f93313d3af1fed218befceaafefdb7a086d",
 "student/01_Conditions_and_Arithmetic/07/07_Parcel_Postage.pdf"
 ],
 "01_Conditions_and_Arithmetic/08/08_Blinking_Light.pdf": [
-"182e43862932f679a83960ef2e2a8d2737e50e92da846edcf6314eae85d2be40",
+"4c8d8e1b8063c0589b32151855a87670658704d0ab179d62ecc3bb1f88db5ae9",
 "student/01_Conditions_and_Arithmetic/08/08_Blinking_Light.pdf"
 ],
 "01_Conditions_and_Arithmetic/09/09_Equal_Full_Boxes.pdf": [
-"ec50d172f635326f862ccdb65f0819d62781b57f7716a3e5ff1ffe300c1eb1b4",
+"a37a43b87c1dcf35e42d43f4d60f489e2da434970826b72e100ff2c35f9bae5b",
 "student/01_Conditions_and_Arithmetic/09/09_Equal_Full_Boxes.pdf"
 ],
 "01_Conditions_and_Arithmetic/10/10_Buying_Eggs.pdf": [
-"ca3b9f771488b81e80f63289401e07105bb3c6ad9f21e11db3003be3e7c8926d",
+"697f87b295600ea24f57d46cfc18e372bf712b32d8b94f1dad3c600921138d17",
 "student/01_Conditions_and_Arithmetic/10/10_Buying_Eggs.pdf"
 ],
 "01_Conditions_and_Arithmetic/11/11_Zigzag_Seat_Numbers.pdf": [
-"ad6c6aad30781e54155fa28d3398d4ebad1e6dcbecb7df681f8cdfd489464fb0",
+"e3aceb701d1e49a58959950dfacda4ec43ff7a8555973320e5c2a919022ad893",
 "student/01_Conditions_and_Arithmetic/11/11_Zigzag_Seat_Numbers.pdf"
 ],
 "01_Conditions_and_Arithmetic/12/12_Splitting_into_Groups.pdf": [
-"9636b30a2f8772b686e905ab11bfc4135624b9f5a9dc16160d40a612cb22e07a",
+"57e993d0e97a3b3b55d697c510109fb0d5417606a9be3ebaf7e6cbca06832fb1",
 "student/01_Conditions_and_Arithmetic/12/12_Splitting_into_Groups.pdf"
 ],
 "01_Conditions_and_Arithmetic/13/13_Linear_Inequalities.pdf": [
-"2a9dbfadd451d5dd9b5c9f65396820cde41e6ef9f39c04bf7e970a3a3e7649c2",
+"9a05c5b3c2f7f2f206c356f255fe6c9d478bc438b9b0f7d1c61754e9b22197aa",
 "student/01_Conditions_and_Arithmetic/13/13_Linear_Inequalities.pdf"
 ],
 "01_Conditions_and_Arithmetic/14/14_Pen_by_the_Wall.pdf": [
-"862179452d9f8bcae9310c09da62940d13b9a0f05a7f928860cc7e89e3102f0e",
+"ce7b2257bc58d19d9e70a5dfc44188dbffdc517e04043635d06eca39eaf4d717",
 "student/01_Conditions_and_Arithmetic/14/14_Pen_by_the_Wall.pdf"
 ],
 "01_Conditions_and_Arithmetic/15/15_Candy_Rounds.pdf": [
-"ae1bc5693205e635eb75e9f4c2c1874dd54a14f344539c960afaaa03169d1ac6",
+"ff1ffcca4a639a315d9f7e48d2309f3ad80769541f0cd44d57f86ecdf2d054d7",
 "student/01_Conditions_and_Arithmetic/15/15_Candy_Rounds.pdf"
 ],
 "01_Conditions_and_Arithmetic/16/16_Synchronized_Doors.pdf": [
-"7e152d94c95eb514a2e7e2ae7f653d8db68d68446dee70ea1850e67e5f6cc175",
+"c1c4dcc2e25427ee00a5ee5d4df19d5ec546f5d8b1816dd6a69922fe0b9c158c",
 "student/01_Conditions_and_Arithmetic/16/16_Synchronized_Doors.pdf"
 ],
 "01_Conditions_and_Arithmetic/17/17_Toasting_Bread.pdf": [
-"5952f68c2003f5fe22221a8ca59f72c5339898c5f485dc473bf4fb06d4155ca1",
+"a2ac164e17e453e311c669ffa7eba8d895d535cc81a274d93bdb96047c69c78a",
 "student/01_Conditions_and_Arithmetic/17/17_Toasting_Bread.pdf"
 ],
 "01_Conditions_and_Arithmetic/18/18_Comparing_Fractions.pdf": [
-"06157dd23e61080da86e96ece9199d9cf727c2bef11063ddd13ecb53eba9b1ab",
+"d971688178928a60a18a7798aca59601a1331285cefdfe1897ccaad85426b399",
 "student/01_Conditions_and_Arithmetic/18/18_Comparing_Fractions.pdf"
 ],
 "01_Conditions_and_Arithmetic/19/19_Refuelling_on_the_Road.pdf": [
-"8658e756045b71aca2db175f3f4cc4514c2a56d6530344a2e9dd0ca0e8069561",
+"80901bbacd11a7a0bdf22aa1ee6b6b35d415a9e58ca5eb0a1862239a8a9e314e",
 "student/01_Conditions_and_Arithmetic/19/19_Refuelling_on_the_Road.pdf"
 ],
 "01_Conditions_and_Arithmetic/20/20_BackandForth_Frog.pdf": [
-"d4819181fb87fb62421339a49a98450a56e0cf02c2ed2ff1dfa706059e0355b5",
+"7e589e075fd2c732bc043182efa000289ed74155e9df476f3c3bf132f4c67b21",
 "student/01_Conditions_and_Arithmetic/20/20_BackandForth_Frog.pdf"
 ],
 "01_Conditions_and_Arithmetic/21/21_Empty_Bottle_Exchange.pdf": [
-"3672fe3b82260038deaf4952f377d4a12208105e3027d3f770d2a65bfec6fe49",
+"bf757c85a327791b58e7061f7a57944a10b7c86b6f33dd26be1075498e13c410",
 "student/01_Conditions_and_Arithmetic/21/21_Empty_Bottle_Exchange.pdf"
 ],
 "01_Conditions_and_Arithmetic/22/22_Rock_Paper_Scissors.pdf": [
-"266ffa3d08408b5d159afc976e43b5ceac76256373f58847a3074ed9d91705e6",
+"58535ec36d054d070da005377190374bd8f527563f156b7606fb4b218ee8f758",
 "student/01_Conditions_and_Arithmetic/22/22_Rock_Paper_Scissors.pdf"
 ],
 "01_Conditions_and_Arithmetic/23/23_Stapled_Booklet.pdf": [
-"4ed7e408a6744bed0e934ae5ce528eacb6cef79014fc01ed78abee0c9949e1b8",
+"8da2b8bf3e1c51d06ae3da3f615994e5a45405f0bbf3ccdec03f4832ed36ca8b",
 "student/01_Conditions_and_Arithmetic/23/23_Stapled_Booklet.pdf"
 ],
 "01_Conditions_and_Arithmetic/24/24_Folding_a_Paper_Strip.pdf": [
-"d995a1dee21c8f38e34c5aa08cfbceaf8f53bdec4c259b084e3fb6f14190d9ee",
+"091ee80e21468888214ae47e7721a289b5cf36d1ea0dade6cdbb717c003bbb22",
 "student/01_Conditions_and_Arithmetic/24/24_Folding_a_Paper_Strip.pdf"
 ],
 "01_Conditions_and_Arithmetic/Makefile": [
@@ -21715,7 +21715,7 @@
 "student/set_files/Makefile_24"
 ],
 "01_Conditions_and_Arithmetic/Problems_01_Conditions_and_Arithmetic.pdf": [
-"6a4aa86a7247c94282ac80a61b96c84c586426df15de5575df995e1ce1b90c9b",
+"7d901889b8bdb0dfcff46ee692187d58df9a3d590c54870fcb3a0d9707799760",
 "student/01_Conditions_and_Arithmetic/Problems_01_Conditions_and_Arithmetic.pdf"
 ],
 "01_Conditions_and_Arithmetic/judge.bat": [
@@ -21723,103 +21723,103 @@
 "student/set_files/judge.bat"
 ],
 "02_Loops_and_Patterns/01/01_Number_Staircase.pdf": [
-"3042eaf26b2c8754e357c60fa62cc2e5d964ec11203c02adbabe099b06d7d55b",
+"6da92dfcd273c463428c837106c54ec9be61e6f6c44f5a6a9dd5bfdb69dba0e6",
 "student/02_Loops_and_Patterns/01/01_Number_Staircase.pdf"
 ],
 "02_Loops_and_Patterns/02/02_Savings_Jar.pdf": [
-"d5c7b606ce3232281542c36dacc2897ac3c84f4130a9cf1041ac9c89c21b93f1",
+"5bf0700a61d794d1775a862f9389f2450fd5e4515df10eaaa853569c4d17b1b5",
 "student/02_Loops_and_Patterns/02/02_Savings_Jar.pdf"
 ],
 "02_Loops_and_Patterns/03/03_Clap_Game.pdf": [
-"40ce6ec5e217ac4307545b8caba0c11c01110da690a5d1cbfa14df172eb6a151",
+"1c590bc2f8e387285d0db3597f006ccc50c0848442779fabf16ff8d9cfcc8cd8",
 "student/02_Loops_and_Patterns/03/03_Clap_Game.pdf"
 ],
 "02_Loops_and_Patterns/04/04_Hourglass.pdf": [
-"0f43ac410d92aec99a7b18279e9a03fd82b614ce4176e8c4945e27702a1adbb4",
+"48ba3f623c8d613cd67103250f322c9d3f4ba81a10e4d76cb7028edde00da054",
 "student/02_Loops_and_Patterns/04/04_Hourglass.pdf"
 ],
 "02_Loops_and_Patterns/05/05_Checkerboard_Flag.pdf": [
-"6b130d048502a188a13cb719f9c0a6dba551626e234e8364d19f198ac6c1176a",
+"f45ec096a8e4e060ff74cbb53ea608711151303cf8e7ce0fdbedc5df37ec2b23",
 "student/02_Loops_and_Patterns/05/05_Checkerboard_Flag.pdf"
 ],
 "02_Loops_and_Patterns/06/06_Starburst.pdf": [
-"bab3a4b4911dbeb280427dd74de314e25f45699b4935ab4027b88c4ec3b480d7",
+"e3620e9451149199802e1de8ee88a250552e0b33ab0a9589e296e4eca6684d1a",
 "student/02_Loops_and_Patterns/06/06_Starburst.pdf"
 ],
 "02_Loops_and_Patterns/07/07_Window_Panes.pdf": [
-"5a188f09fc29dcf06cdbaee6cdbf29ef0518a048c2f96dd93c307901480517b2",
+"bd8be8dde5c05379c4b20e6e4ab58f078c861906c8f5ad7ff57893133a490093",
 "student/02_Loops_and_Patterns/07/07_Window_Panes.pdf"
 ],
 "02_Loops_and_Patterns/08/08_Repdigit_Sum.pdf": [
-"139c97d12d8e9f198c9dad89576f5eb5383865b552fecd558234eb2ee9525e35",
+"ff707999cf4f6de06b9a0fb0dc22095f2ca229858ba6ae89ef0b29c9b6817ccb",
 "student/02_Loops_and_Patterns/08/08_Repdigit_Sum.pdf"
 ],
 "02_Loops_and_Patterns/09/09_Orange_Pyramids.pdf": [
-"57fd20687d19b1f5dc6d27c332431aac2ea95c4c622d30e4448f86e99ca5f631",
+"d44ee22715e482bbf57544b7b472b301c56ed838d5e051bb1386d41525c7931a",
 "student/02_Loops_and_Patterns/09/09_Orange_Pyramids.pdf"
 ],
 "02_Loops_and_Patterns/10/10_Giant_Multiplication_Table.pdf": [
-"f1a93f272955c90ff25e517ef40c0f04297a4ce5eecf30226f3c2b8928b9081b",
+"823e7786e427720755ee6572c4a93e4deef32fe1abd93a8113b8ef03d85854b5",
 "student/02_Loops_and_Patterns/10/10_Giant_Multiplication_Table.pdf"
 ],
 "02_Loops_and_Patterns/11/11_Cutting_Squares.pdf": [
-"81afa112ae680fe8baae860eb6407b714587c9d209871f8f02d1cffdc79e046a",
+"fd64543925d5b8eef615b6608c80a9218dd6d783256cb326a3fce4b907672592",
 "student/02_Loops_and_Patterns/11/11_Cutting_Squares.pdf"
 ],
 "02_Loops_and_Patterns/12/12_235_Numbers.pdf": [
-"936fab791d7481b7904fd517b519dce3649016be246b19a6d2879c3bb5c8ced1",
+"46e8652c612a8b2c5bc2a74dc906b80b65123a97c396c2215f276494e359fb94",
 "student/02_Loops_and_Patterns/12/12_235_Numbers.pdf"
 ],
 "02_Loops_and_Patterns/13/13_Lucky_Spinner.pdf": [
-"5c7778fec99ba4c3c4c6acec25f4d3e911f2fa01e190f23543981841d8ea787a",
+"6cbbec563715264946e08511540f630d5ea8230729f96941867852763b52dded",
 "student/02_Loops_and_Patterns/13/13_Lucky_Spinner.pdf"
 ],
 "02_Loops_and_Patterns/14/14_The_Kth_Line.pdf": [
-"673422e355153ea5777d8ffc1eae037222922f8e5c51d67b8b40a52d809c67e0",
+"f814de31c80d522e860967654158f74af3fe3aacc6f7784bc295608f4fa94b0e",
 "student/02_Loops_and_Patterns/14/14_The_Kth_Line.pdf"
 ],
 "02_Loops_and_Patterns/15/15_BlockAlternating_Series.pdf": [
-"fbf4ecf546622528f190718a7d290a5ef00afdc68ec4f3e1700b5910a1245fcd",
+"af99328ea9bc7ef7f62956e911dbb3ca7aaba3b9b0babf1e60d57171422010b8",
 "student/02_Loops_and_Patterns/15/15_BlockAlternating_Series.pdf"
 ],
 "02_Loops_and_Patterns/16/16_Paying_Off_a_Loan.pdf": [
-"c5bc116790fadc6d803907a0775eccb0b0ee84fc9a392f7fe3075bda22e093b0",
+"f3a6a56b00239d4f375a6c41f07b618ce9cb088d13d1550b168c2e079d8d5985",
 "student/02_Loops_and_Patterns/16/16_Paying_Off_a_Loan.pdf"
 ],
 "02_Loops_and_Patterns/17/17_Nested_Frames.pdf": [
-"b7cef92b0a31f54101185503eb2f843c2c1145d44e8282a4b21c69ae966f5bd2",
+"82e62896562f0e46cd1e14451e3230711fd6e0a94fdc2f07a4a6e130c91a2deb",
 "student/02_Loops_and_Patterns/17/17_Nested_Frames.pdf"
 ],
 "02_Loops_and_Patterns/18/18_Hailstone_Sequences.pdf": [
-"5585857d63bd220d07f7cf068859e5f15311e60fd667565cda8de46a9fb21143",
+"bf0c6a5f80000355f5e3c26090d5b13b580609a8fa0c437166fc8e1af679a194",
 "student/02_Loops_and_Patterns/18/18_Hailstone_Sequences.pdf"
 ],
 "02_Loops_and_Patterns/19/19_Consecutive_Sums.pdf": [
-"2ddf17ead56430193ef4937b04d4df821c925f6adf748fdc8a31878704f094e8",
+"95b19f2b06b856ff852c1619bccadc6620bfc43911610a37670fd1a0e2669204",
 "student/02_Loops_and_Patterns/19/19_Consecutive_Sums.pdf"
 ],
 "02_Loops_and_Patterns/20/20_Tiled_Floor.pdf": [
-"3eac6f51ee991debb7d98d80fe4e6b710b4dd0efdc23e0c5cd7e935ab69ff43f",
+"6d3fd9eeef4c40a1dc609b12e0d5e55a71ce16d947fc0be98cd4a1ac87d4d77f",
 "student/02_Loops_and_Patterns/20/20_Tiled_Floor.pdf"
 ],
 "02_Loops_and_Patterns/21/21_SevenSegment_Sign.pdf": [
-"fc7bd4d2a527990dcb1a6d64fa991f8e0efe895e29747e4b97014170e56271f5",
+"43f4fe5e8d3c97584864960c2acbe5372cf38187d9860dd8b2dbf2cb840c6979",
 "student/02_Loops_and_Patterns/21/21_SevenSegment_Sign.pdf"
 ],
 "02_Loops_and_Patterns/22/22_SelfCounting_Sequence.pdf": [
-"5a5aa6a1a7344af476b5871d450989e70a0b02e4c7d9169549973b320d048e7e",
+"54f7766a722afe5de1d18b6b370f266278c95348eadf155dbb31f829617ad2fd",
 "student/02_Loops_and_Patterns/22/22_SelfCounting_Sequence.pdf"
 ],
 "02_Loops_and_Patterns/23/23_Long_Multiplication.pdf": [
-"c38d1a45b0fd1ba4152ec0d74892281a672f364a2fad18cec610f6b82910b405",
+"de40b9848f7902a380d57c4639b94fc4a77410784be06f42e567409a513ca19b",
 "student/02_Loops_and_Patterns/23/23_Long_Multiplication.pdf"
 ],
 "02_Loops_and_Patterns/24/24_Coiled_Snake.pdf": [
-"83ef26eafc8d2cd3754137a722b9e167d8391e2a94d31ea4fb9c7aa47432fb11",
+"bf58ff928cc4237a30ebf97dde0cf0669b49728053efdd993a1619e5c1c91cbf",
 "student/02_Loops_and_Patterns/24/24_Coiled_Snake.pdf"
 ],
 "02_Loops_and_Patterns/25/25_Stacked_Cubes.pdf": [
-"28fa73fb0bb866f18e36f2eb10d04e7b42ca8aa449533bedc01e638ce5b967a7",
+"6eb29afc09fea2b30794dbc65694c91b9b60cfd6a612b80d5ef0bd2bdc051154",
 "student/02_Loops_and_Patterns/25/25_Stacked_Cubes.pdf"
 ],
 "02_Loops_and_Patterns/Makefile": [
@@ -21827,7 +21827,7 @@
 "student/set_files/Makefile_25"
 ],
 "02_Loops_and_Patterns/Problems_02_Loops_and_Patterns.pdf": [
-"de92c3fea294ff54d690b16f51b0756789fe5ef80233fbaaf772fa0ad63e783d",
+"ea0f97ce5b4e8e3c990964042c5742e482ed96b324707212ef5da04dacf616ce",
 "student/02_Loops_and_Patterns/Problems_02_Loops_and_Patterns.pdf"
 ],
 "02_Loops_and_Patterns/judge.bat": [
@@ -21835,91 +21835,91 @@
 "student/set_files/judge.bat"
 ],
 "03_Primes_and_Divisors/01/01_Is_It_Prime.pdf": [
-"f991bc83e378533dfe56aff377a5d56b2d88a71bd5a9daa33aa3984fdaaff2d1",
+"a3fba714e3bad61192faaf4d8ea9ff8cb22d5182fe08c5549374aaa14ca25ed8",
 "student/03_Primes_and_Divisors/01/01_Is_It_Prime.pdf"
 ],
 "03_Primes_and_Divisors/02/02_Pencil_Boxes.pdf": [
-"8fd897fb921b4a49448bd59e5575e59e70c0ead53099287ca649fee2de214a9f",
+"afbd8fe7aa514010da8f5a71ce86590af312f6de455129205cecffd5b4a536b4",
 "student/03_Primes_and_Divisors/02/02_Pencil_Boxes.pdf"
 ],
 "03_Primes_and_Divisors/03/03_Common_Divisors.pdf": [
-"0ca4bd9727f09ca8f0736235a7fa00a7e9dbfd81426c73e5f46be118f16cd66b",
+"e10e24038960c46abe62552ec898135ef2dc0e1438799974796c8c0be13ad19d",
 "student/03_Primes_and_Divisors/03/03_Common_Divisors.pdf"
 ],
 "03_Primes_and_Divisors/04/04_Prime_Ages.pdf": [
-"2a98ea5f1ea2b4eff90f41b797b6d8578cf6b11783bea6b703381066291fb113",
+"e80a796f5de27340a98931e1f43b3c270f5d345da71162eec87efde939ecac4b",
 "student/03_Primes_and_Divisors/04/04_Prime_Ages.pdf"
 ],
 "03_Primes_and_Divisors/05/05_Primes_in_a_Range.pdf": [
-"41737ba172708a8efd978a0876710bc50ccf6f08890736a649f713728b943ea2",
+"1f5114b18496fa275386b3548ef41e0588e85c54ac40a9e2fa0189af7ec4139c",
 "student/03_Primes_and_Divisors/05/05_Primes_in_a_Range.pdf"
 ],
 "03_Primes_and_Divisors/06/06_Fruit_Bags.pdf": [
-"00b9bf17bdea88ba1d08bfd0b36965435c6e759f1091e427785acad13270c2b8",
+"0d768fad720caad12f265debf2df95588439938e735dbb97821104502712aa29",
 "student/03_Primes_and_Divisors/06/06_Fruit_Bags.pdf"
 ],
 "03_Primes_and_Divisors/07/07_Rectangular_Plots.pdf": [
-"1544802518f9ff7b61dca52ffbbc078d282ef59b8a587dd7b33eacf40e4c108c",
+"7615add801e01699283b1fd5095e773f2151d5471c1a432536854de503df05fd",
 "student/03_Primes_and_Divisors/07/07_Rectangular_Plots.pdf"
 ],
 "03_Primes_and_Divisors/08/08_Frog_Around_the_Pond.pdf": [
-"323914d225900ffef533caaae4a6cf2d9548bb6b9860f0c049106c4386de8d32",
+"b519584552c41699987e41c5b161e53b21048d8a1dbb1824a8c54978d0daa9f9",
 "student/03_Primes_and_Divisors/08/08_Frog_Around_the_Pond.pdf"
 ],
 "03_Primes_and_Divisors/09/09_Three_Blinking_Lights.pdf": [
-"c00c5b1011d00d1f8c48009d676dfa54e3f8acb043833e501c5cf19ca1f018fc",
+"0575ffdcc0b027ae1efd11c8c3cecac84c458f98d2a77c55bcd23a3adda17714",
 "student/03_Primes_and_Divisors/09/09_Three_Blinking_Lights.pdf"
 ],
 "03_Primes_and_Divisors/10/10_GCD_Sum.pdf": [
-"cd9e95aec5cc45a91fafe1ae07228c51a834f2376a404a6e86faa54d6aa5aa2e",
+"653250f7761ba79e8ea7fa33ea9953828eab34ddb346ad8a095b923e1d0a126e",
 "student/03_Primes_and_Divisors/10/10_GCD_Sum.pdf"
 ],
 "03_Primes_and_Divisors/11/11_Eggs_in_a_Basket.pdf": [
-"7e388270e627bdaccfe4d1938c48b4fe13a9bbea9f13e5b8cebec895823d6a7b",
+"d149716e2d0d516091a720585e05adc9b43086b5a0efe4941d8d31d76d3b923f",
 "student/03_Primes_and_Divisors/11/11_Eggs_in_a_Basket.pdf"
 ],
 "03_Primes_and_Divisors/12/12_Make_It_a_Perfect_Square.pdf": [
-"a4d726c93a5aa6e2a66a8a002106e33c1c852e04491cfc307a8dfdf95bb87b69",
+"b3d610bdeaa9912904646e6b0032ae41551de12c1616a8a28295ad07916f11ee",
 "student/03_Primes_and_Divisors/12/12_Make_It_a_Perfect_Square.pdf"
 ],
 "03_Primes_and_Divisors/13/13_Sum_of_Two_Primes.pdf": [
-"ea2d8b9f8b42e558c241a6cce0ccf03984f76d38164b58f5302510703e269ca9",
+"3863ba4b4bd17e8a3b077ab1d7b2e9b336d7c66f0f0d1fc256510867f401ff50",
 "student/03_Primes_and_Divisors/13/13_Sum_of_Two_Primes.pdf"
 ],
 "03_Primes_and_Divisors/14/14_Reduced_Fractions.pdf": [
-"eedcd86b7a5e6f742af4f18709df85573be479255d0ca021af65ddab086e7dff",
+"4e6d6dc65c11822b8f633e5b6b920da44744c739ee62bf60b9a0ed93e15b66f3",
 "student/03_Primes_and_Divisors/14/14_Reduced_Fractions.pdf"
 ],
 "03_Primes_and_Divisors/15/15_Largest_Pair_GCD.pdf": [
-"cd354ccff2f939741f552c51a4a344316eee89ff079255a1536fd360173ca48a",
+"45cf23f7a6dc8bc5f206d8e971902e181b6e51bfb5e6e87ea2759f6991158abe",
 "student/03_Primes_and_Divisors/15/15_Largest_Pair_GCD.pdf"
 ],
 "03_Primes_and_Divisors/16/16_Exactly_K_Divisors.pdf": [
-"1a5043bc0e077347a5c96ab439127caf30015be1eca4acaf74fa3d11da347e99",
+"c2bc8ffb0db977f6d0751460aa81b7fd81ab7e4c19297606390e8deb24b902ce",
 "student/03_Primes_and_Divisors/16/16_Exactly_K_Divisors.pdf"
 ],
 "03_Primes_and_Divisors/17/17_Total_Number_of_Divisors.pdf": [
-"adace0fcdb2ebfe2ffd5f05a6864c93748e380a8c32c1d8a1c76bacfcb870961",
+"15779c404ba8095649381204ac71ebbcbc089bca23d5b47a27409a6fa9646880",
 "student/03_Primes_and_Divisors/17/17_Total_Number_of_Divisors.pdf"
 ],
 "03_Primes_and_Divisors/18/18_Shortest_Range_with_K_Primes.pdf": [
-"e37dd138b5a4064b0f7f540eb935508b7c08453a2e769ba256fc262ab186ad1f",
+"b1eb611421bc6ee1fd74cf85ec35e587bf83febc873e667e02cf83c164e1727b",
 "student/03_Primes_and_Divisors/18/18_Shortest_Range_with_K_Primes.pdf"
 ],
 "03_Primes_and_Divisors/19/19_Prime_Factor_Census.pdf": [
-"1cf6d7784384e3c57c6458e4c0f24df71ca72c8c56d498d5dbfc6b4558fa17c6",
+"a4224e28050beafc122f8e86f0a0528bfa2e3217d41ba6c116b819cae26948f9",
 "student/03_Primes_and_Divisors/19/19_Prime_Factor_Census.pdf"
 ],
 "03_Primes_and_Divisors/20/20_Given_GCD_and_LCM.pdf": [
-"98ebae8951bd3c07ba4b590565195621c89d750ac5bf9fc42ef2f5e783aa6004",
+"94ceae73a148dcb0021d4fa12ce1d61e7f860ea36ba0f7e9399fb6a3cb81231c",
 "student/03_Primes_and_Divisors/20/20_Given_GCD_and_LCM.pdf"
 ],
 "03_Primes_and_Divisors/21/21_Smallest_Factorial_Multiple.pdf": [
-"7f90a3bdc6aa157e0368ce31cd4ceb53f49c2db5d0b4686989e0052aaab8f134",
+"bac413035e1c1908a0c555729cccab0f527fe26fcd82006c91838f53a95e7b0a",
 "student/03_Primes_and_Divisors/21/21_Smallest_Factorial_Multiple.pdf"
 ],
 "03_Primes_and_Divisors/22/22_Largest_Prime_Gap.pdf": [
-"b053529034fd270510cd044df5bef6aca08b8ddd659c7bf8303312135923703f",
+"4beddc32307b123a548a5de445a71c93e7b85bc4eaad68dbea55783bd6b57ba0",
 "student/03_Primes_and_Divisors/22/22_Largest_Prime_Gap.pdf"
 ],
 "03_Primes_and_Divisors/Makefile": [
@@ -21927,7 +21927,7 @@
 "student/set_files/Makefile_22"
 ],
 "03_Primes_and_Divisors/Problems_03_Primes_and_Divisors.pdf": [
-"9b623c3d3ad0507ea6f08d34a97974d880ff01d22add429e297db43f66227f11",
+"6516426dd94b64098a116b38fd46e66e501ba242a96265a21017e20517f52726",
 "student/03_Primes_and_Divisors/Problems_03_Primes_and_Divisors.pdf"
 ],
 "03_Primes_and_Divisors/judge.bat": [
@@ -21935,103 +21935,103 @@
 "student/set_files/judge.bat"
 ],
 "04_Digits_and_Number_Bases/01/01_Even_and_Odd_Digits.pdf": [
-"fb109ed44da33d7ef433b8f516a44733a78aaab416f14a9d9b058b6bf4f943ab",
+"d94fda05978d43d97309ba03b4cfc71285046a8bc3149ba66c4ff6ea362fc7fa",
 "student/04_Digits_and_Number_Bases/01/01_Even_and_Odd_Digits.pdf"
 ],
 "04_Digits_and_Number_Bases/02/02_Swap_the_End_Digits.pdf": [
-"4b8aee14666ac5191e8e2b01f504b45690710832bd232ee3def3814b690f052a",
+"cc5ecdd40b24c8bbe23ba12ddede16c47b8e2cc493c23552475c9726bc51850d",
 "student/04_Digits_and_Number_Bases/02/02_Swap_the_End_Digits.pdf"
 ],
 "04_Digits_and_Number_Bases/03/03_Divisible_by_11.pdf": [
-"001ef87dbf4a3858118c760bfc88982d6b770b367a7ff273bf26f82d730dcbdb",
+"347bf2a2d331f6b9b4ba0cc3c750d028c0fe379c77e43bbd558acee986b90aec",
 "student/04_Digits_and_Number_Bases/03/03_Divisible_by_11.pdf"
 ],
 "04_Digits_and_Number_Bases/04/04_Climbing_Numbers.pdf": [
-"e151b7030c6cb654cdd9db14f374423cc66def5bdad4ec42be858bb91c622e9d",
+"e4fe211b0be2f719bded8ae8b4390eb31ccaf606e1d0028b5281dc6887b0c954",
 "student/04_Digits_and_Number_Bases/04/04_Climbing_Numbers.pdf"
 ],
 "04_Digits_and_Number_Bases/05/05_Odometer_Palindrome.pdf": [
-"3a6d637c19dba93853a12bafbe9f7e2a578cd1ed9774e263ee48773c774ba29c",
+"25be15c1b0b3418d02dfcf7cd337bad94940f0dcdb46e0410d71c1e838c3fa60",
 "student/04_Digits_and_Number_Bases/05/05_Odometer_Palindrome.pdf"
 ],
 "04_Digits_and_Number_Bases/06/06_Next_Harshad_Number.pdf": [
-"ee42563406f2732bf50f8cd0a0be7bf62584708d82080830b137b1eadc433eca",
+"675c822c256dc4bea1830b18c799adb50dae1c193a05f2ef3206610898da1b55",
 "student/04_Digits_and_Number_Bases/06/06_Next_Harshad_Number.pdf"
 ],
 "04_Digits_and_Number_Bases/07/07_Hamming_Distance.pdf": [
-"06187856c06b1a2490832edd31827e7bcd9f99ded6866de4e937f037616adfc9",
+"6d8a11643a7cf63ed6c00c3eea4f75abbabd140802e3ecfebd792c6e00bf4a3b",
 "student/04_Digits_and_Number_Bases/07/07_Hamming_Distance.pdf"
 ],
 "04_Digits_and_Number_Bases/08/08_Palindromic_Bases.pdf": [
-"052d2b135ad8a8c724b25ee66ff18b280750c472d3906c7a686db6e9a1064732",
+"f96b5f2987d6a6d9bf94a28052a930088c3f9f188e69bf8adc3cb8d4bd86ce2d",
 "student/04_Digits_and_Number_Bases/08/08_Palindromic_Bases.pdf"
 ],
 "04_Digits_and_Number_Bases/09/09_Multiply_the_Digits_Down.pdf": [
-"881cb013df61a7fa3578de2b1d067a2ea8c6dd8325755afa3fdffa6cb6d9ac62",
+"af6ed287aa51b2aa924e77354fc756e841955e9b91e6829f16c71032d4e218d5",
 "student/04_Digits_and_Number_Bases/09/09_Multiply_the_Digits_Down.pdf"
 ],
 "04_Digits_and_Number_Bases/10/10_Given_Length_and_Digit_Sum.pdf": [
-"7288fbd651c08e5efaed241ff3e16efa427acf622805da1bf46878b62ceea92e",
+"282f6f918049cf7f97d5bacdb22794b3bc6045e7eb070ec881b9d322052cd91f",
 "student/04_Digits_and_Number_Bases/10/10_Given_Length_and_Digit_Sum.pdf"
 ],
 "04_Digits_and_Number_Bases/11/11_Next_Number_with_the_Same_Digits.pdf": [
-"face77198fc7fe09c8244f6c6bdfa3820a860867f48fd4be0a488cc465504fa6",
+"297b9d92d9cec63c764b486e734cbbf0a24947d2f675f4d6fcf4e3a60a52cdfd",
 "student/04_Digits_and_Number_Bases/11/11_Next_Number_with_the_Same_Digits.pdf"
 ],
 "04_Digits_and_Number_Bases/12/12_Swapped_Parcel_Code.pdf": [
-"050a1e8870b69b7529bf382e7f1075b5981239dc1e746c3b7852a31808f8b0bc",
+"75cbef47da8ec4d556520c127cd91eb87ccdc37190250a3767876c1795fd8ff3",
 "student/04_Digits_and_Number_Bases/12/12_Swapped_Parcel_Code.pdf"
 ],
 "04_Digits_and_Number_Bases/13/13_Sum_of_Pairwise_XOR.pdf": [
-"d6f0d0cd521a3eae01b97c43e7fed30d07f9b91774dcb3869da4ca6d3ad6f9ed",
+"c12dc8b7f0d834f0bdf9a1fe8a96ce6a48c7957a536998609f472d50e20980cf",
 "student/04_Digits_and_Number_Bases/13/13_Sum_of_Pairwise_XOR.pdf"
 ],
 "04_Digits_and_Number_Bases/14/14_Repdigit_Base.pdf": [
-"b8245271c9e77419b102304a239c6da9e38ae466061f6670e464bb093d31d73d",
+"bcbef3e6fae84d911eb3b657a9afbd293a57c6e903ef46260b46eea39632c738",
 "student/04_Digits_and_Number_Bases/14/14_Repdigit_Base.pdf"
 ],
 "04_Digits_and_Number_Bases/15/15_Kth_Symbol_of_the_Counting_String.pdf": [
-"81d88903641f2c8f04ad4f620bb6bdf1c7348b50de7dd88bf50a4d79b478e51a",
+"2962e40d00750be8e147a7130608560597cd68c60210d41ac54f2a347cd04899",
 "student/04_Digits_and_Number_Bases/15/15_Kth_Symbol_of_the_Counting_String.pdf"
 ],
 "04_Digits_and_Number_Bases/16/16_MiddleSquare_Generator.pdf": [
-"cf64bfbaac54d3db6bcf608d41e867c00217585b3e0a7aa60def6c3588c17d68",
+"1a7d0bc937d293096ee4a88f3c22600de090723f986046e2ac32e343df488a9b",
 "student/04_Digits_and_Number_Bases/16/16_MiddleSquare_Generator.pdf"
 ],
 "04_Digits_and_Number_Bases/17/17_Counting_Palindromes_in_Base_b.pdf": [
-"7d8ad8d153a71f5e8a595364e3d67498096cdf2ca4af44e704e897211c6782de",
+"a9cfafc24bf96c02ff7ec2a5ee97bbc02e0a6937e7f24b5df6cc2045a70c93a7",
 "student/04_Digits_and_Number_Bases/17/17_Counting_Palindromes_in_Base_b.pdf"
 ],
 "04_Digits_and_Number_Bases/18/18_Rotating_the_Bits.pdf": [
-"f0e8073889e9738b5cd8888b53f4db2883d1091fd556efde0e1d63abcc6bc6b3",
+"33457cbef7a6432867b0b0af23b4f33f2e411e2d415b2601c3c7ac1d91cbd087",
 "student/04_Digits_and_Number_Bases/18/18_Rotating_the_Bits.pdf"
 ],
 "04_Digits_and_Number_Bases/19/19_Divisible_Rotations.pdf": [
-"abc5e1d0de100167c9d509a8214b898fc38ae786c34d3a2cd97ca483fe8e9b74",
+"4739a707c0025db95236561a1376df79873559c8e6f1aa18c4109b487e4570bb",
 "student/04_Digits_and_Number_Bases/19/19_Divisible_Rotations.pdf"
 ],
 "04_Digits_and_Number_Bases/20/20_Wheel_Counter.pdf": [
-"d52865f58720830d57f25d28f791fa0bd3987159b47ed48e5b9a3918f5442ce5",
+"119288810ecc5975e426b6a7391db3015a69372cd1ca13e2281656f39d0018ce",
 "student/04_Digits_and_Number_Bases/20/20_Wheel_Counter.pdf"
 ],
 "04_Digits_and_Number_Bases/21/21_Spreadsheet_Column_Names.pdf": [
-"b6152476eac6af5a8b5c95cfff7eb20b47ddf246d2d5c1dcf79c4d8a1975206d",
+"d6758eaf6a325f4e2368d7bce2aa16aa2ef3c755ad7e322f10a28ae9ac5b46ab",
 "student/04_Digits_and_Number_Bases/21/21_Spreadsheet_Column_Names.pdf"
 ],
 "04_Digits_and_Number_Bases/22/22_Account_Code_Check_Digits.pdf": [
-"4d7058d4595c15e7ae59a02d32f0d5e33dfbf8c35b651d719224c6a8d744d2bb",
+"3803b643f2d0d4a3b732f73ec4fea17bee9ddb4c02e87442d69456a30f96233a",
 "student/04_Digits_and_Number_Bases/22/22_Account_Code_Check_Digits.pdf"
 ],
 "04_Digits_and_Number_Bases/23/23_Fibonacci_Base.pdf": [
-"79b7814d09eef2e0e40f93a423e98225190860d83d0dade762e264f10637940f",
+"26fef84160502ca890c0a310d9ab0be4e10a0f95d51acaf0ae180076d0342e45",
 "student/04_Digits_and_Number_Bases/23/23_Fibonacci_Base.pdf"
 ],
 "04_Digits_and_Number_Bases/24/24_All_Ones.pdf": [
-"a1c06fe012ea5888fdeef4fc813676074f1f187c6c924e85f528f5bcb70c56e4",
+"72437baef78a278d8c46942d02ac29bd688ef781d446962df0530810ca36d3f4",
 "student/04_Digits_and_Number_Bases/24/24_All_Ones.pdf"
 ],
 "04_Digits_and_Number_Bases/25/25_Gray_Code.pdf": [
-"1672c9894559134afe3ba2c2d7e0a821940abacd054ececc9848c3c68c167b4e",
+"c40062536314cd2db5a0a7ea2deaed5a4299e3b39430f36f405f9c8c03f204eb",
 "student/04_Digits_and_Number_Bases/25/25_Gray_Code.pdf"
 ],
 "04_Digits_and_Number_Bases/Makefile": [
@@ -22039,7 +22039,7 @@
 "student/set_files/Makefile_25"
 ],
 "04_Digits_and_Number_Bases/Problems_04_Digits_and_Number_Bases.pdf": [
-"7e522bcb4e432885418e0b3c9c65c0feafccdd932c22c01425c6ca0cdcb8dc24",
+"26f6d19d3686ed6b92f2e5d9902e24a66ec3426586fbda896b0ee74a0347c222",
 "student/04_Digits_and_Number_Bases/Problems_04_Digits_and_Number_Bases.pdf"
 ],
 "04_Digits_and_Number_Bases/judge.bat": [
@@ -22047,103 +22047,103 @@
 "student/set_files/judge.bat"
 ],
 "05_One_Dimensional_Arrays/01/01_Bus_Passengers.pdf": [
-"2920c732d3f191ec4adbc155738fdf2450f8c93ed20cd531162c4f95f5a9b28e",
+"6f9c6b1debffd961bfb7e04a93fb9ef53e6d13884c3ff3dbe0f2b9a8627a4fd9",
 "student/05_One_Dimensional_Arrays/01/01_Bus_Passengers.pdf"
 ],
 "05_One_Dimensional_Arrays/02/02_Missing_Ticket.pdf": [
-"2114ebde8ff705fa8022566413a079160672d5d1bb4cb076378d6b53d010c106",
+"e62e67e307a586fbbb9af44a729c3f2d2cac612f4f90dff6d3dfa2dc2185027a",
 "student/05_One_Dimensional_Arrays/02/02_Missing_Ticket.pdf"
 ],
 "05_One_Dimensional_Arrays/03/03_Biggest_OneDay_Jump.pdf": [
-"f2a75f7eb3753fe6dffea89fbd99b94f7cf3207e8343f473369ab9813e7a9627",
+"e9a53fac27970abc1bf742ab0ee8686f371c2018f0c57203e301d3ce6f1018e3",
 "student/05_One_Dimensional_Arrays/03/03_Biggest_OneDay_Jump.pdf"
 ],
 "05_One_Dimensional_Arrays/04/04_Odd_and_Even_Lines.pdf": [
-"c65aad42e16754ba0183c792cc30bdc60f17c31f55fe9072768c713f6ff4164b",
+"c2b7b9f87a357f1d2d57f3d7b48b3ab2697f993436d3d4f4f004aa1a9097ad4e",
 "student/05_One_Dimensional_Arrays/04/04_Odd_and_Even_Lines.pdf"
 ],
 "05_One_Dimensional_Arrays/05/05_Smoothing_the_Readings.pdf": [
-"8ec5b2152778d3bbfa9aeb8b800ff7f20ae6dfd9ac5b9440385b6e6aa224464e",
+"8394f4fdb3f38fd8e6ffd43f5e96d5aefbd8d72de1abded3643975a53541e5f3",
 "student/05_One_Dimensional_Arrays/05/05_Smoothing_the_Readings.pdf"
 ],
 "05_One_Dimensional_Arrays/06/06_Shoe_Pairs.pdf": [
-"e51cca32119884bdac3b7f7cfc0923e01218d9e8a97a6eeedd86879ee0e621d6",
+"f613e3ddf51e3ccfd83869bc2f32e27ed9ac168aced3b5d4b7c54299f647ed53",
 "student/05_One_Dimensional_Arrays/06/06_Shoe_Pairs.pdf"
 ],
 "05_One_Dimensional_Arrays/07/07_Rotating_an_Array.pdf": [
-"3f477f72b5500d44b66136a69f8b74ef7ce25f1a457f8bfb146c799bcc547b4b",
+"be4a86eaf8a776cb18a74cee19489067be81c220a3a803b9eff211beceefb909",
 "student/05_One_Dimensional_Arrays/07/07_Rotating_an_Array.pdf"
 ],
 "05_One_Dimensional_Arrays/08/08_Equal_Shares.pdf": [
-"9832c0f3c7987812383add20dc5bb2b58184a37acc62f910ef4a04771325574c",
+"a57af4b82991ce2a92ae25f889ed6a4242ad06fe379e6979025a2672f758b527",
 "student/05_One_Dimensional_Arrays/08/08_Equal_Shares.pdf"
 ],
 "05_One_Dimensional_Arrays/09/09_Splitting_the_Line.pdf": [
-"bd50a857647766f04e6911eb0f9a3fe89dcf2acf8b94adb77d2cb6c4e0caa759",
+"ac538c5857e4629441d34f6fc469bb8c1bc08176c92428990f463197c5792d89",
 "student/05_One_Dimensional_Arrays/09/09_Splitting_the_Line.pdf"
 ],
 "05_One_Dimensional_Arrays/10/10_Hiking_Ascent.pdf": [
-"976dad737db1d30c1e7734009449d54d8e06478f40fb664524609078e0a09107",
+"118ad97a909781986a42afa964826fcdd44bfa5dffab6d7c9e3b40bb0fba4394",
 "student/05_One_Dimensional_Arrays/10/10_Hiking_Ascent.pdf"
 ],
 "05_One_Dimensional_Arrays/11/11_Longest_Arithmetic_Segment.pdf": [
-"b6c98467a4f9350bd1f2f81c620d87fe2ade7e669b447def10d6ed309e622163",
+"510b4cf58587e615f606ce757d9a878d1f9dab4a859327957aeda2454e0b2cf1",
 "student/05_One_Dimensional_Arrays/11/11_Longest_Arithmetic_Segment.pdf"
 ],
 "05_One_Dimensional_Arrays/12/12_Circular_Parking_Lot.pdf": [
-"49863690510cfbd4551a67df6306571beca74f8726a609db0361aa6affccadac",
+"249623dd20db1e31bec1b5679c23481d6ed9848f3f0f1cbe68d81d2673e27932",
 "student/05_One_Dimensional_Arrays/12/12_Circular_Parking_Lot.pdf"
 ],
 "05_One_Dimensional_Arrays/13/13_One_Swap_to_Sort.pdf": [
-"4a81993e36516d6ba7aeda20f303014f2f9b14103698c9fe2b1462b13f7fc72a",
+"843bc6e4f53eebf9ffbb7d709b97f1b48a2636e66f6a0e3b1e309acfa4906005",
 "student/05_One_Dimensional_Arrays/13/13_One_Swap_to_Sort.pdf"
 ],
 "05_One_Dimensional_Arrays/14/14_Dividing_Points.pdf": [
-"1acceaa4dd71840e22181a7d8194813a38cd2b3fc1fc633109c81a2c4ecbec36",
+"b97329753e22b4a8aaa1e07ff21b423f755ef3c30b1c252e1e8f4d35b14c1112",
 "student/05_One_Dimensional_Arrays/14/14_Dividing_Points.pdf"
 ],
 "05_One_Dimensional_Arrays/15/15_Varied_Playlist.pdf": [
-"e59bc838522de9f5a97495b5b6da5faa7c68a1bd867508d6fbcd9a40afe9ab95",
+"52d0ec48b50cfe0ff1293c34b4ea10976474ab15dc0aaf66f0bc000ef74d6f0f",
 "student/05_One_Dimensional_Arrays/15/15_Varied_Playlist.pdf"
 ],
 "05_One_Dimensional_Arrays/16/16_Sort_by_Frequency.pdf": [
-"858a7f6fec52e4811a3cf34279f23edc83fedaa52c972a6a39b1fea68a2b855b",
+"8b5093bc811fe32aa82268402e3c382f341a2afe81eafeba2935f49d9ec50f29",
 "student/05_One_Dimensional_Arrays/16/16_Sort_by_Frequency.pdf"
 ],
 "05_One_Dimensional_Arrays/17/17_Shop_Location.pdf": [
-"e87d3d247ff75f7e41a4602f74623ef7bbddb0fa231ea5dc37e99e11f02f90a8",
+"9bf121502b109e1ff66461a149f79a187afa8830b31f37abfd8bd823a3c1dd7e",
 "student/05_One_Dimensional_Arrays/17/17_Shop_Location.pdf"
 ],
 "05_One_Dimensional_Arrays/18/18_Shortest_Segment_Reaching_the_Target.pdf": [
-"79c053858adf7bd916fb26d1cad7e28efdab65004fe85eb3f267796f0234d116",
+"fc994f91b35758b896dc429b2adf8f7c3c11252bf56719f65b24ed62fb185ee0",
 "student/05_One_Dimensional_Arrays/18/18_Shortest_Segment_Reaching_the_Target.pdf"
 ],
 "05_One_Dimensional_Arrays/19/19_Three_Equal_Parts.pdf": [
-"e5878a9261da09cd03310e31a866431a79e58faa78704bddffbeee36aefaaf7e",
+"629c81ac0a29832d1dbb3032fac129c93446909b0d65229736b981e8d1e67fa5",
 "student/05_One_Dimensional_Arrays/19/19_Three_Equal_Parts.pdf"
 ],
 "05_One_Dimensional_Arrays/20/20_Fence_Painters.pdf": [
-"cd5ab55850b0ade7106fb0aeab981e0737b78d4b36a1b7568f1acf05e4b06e12",
+"745baeaf38e70bc54df12e647e31612ea75cf231e752fe907f8d67eb7afe61e8",
 "student/05_One_Dimensional_Arrays/20/20_Fence_Painters.pdf"
 ],
 "05_One_Dimensional_Arrays/21/21_Ring_Road_Trip.pdf": [
-"54c8f37bcf399a10df05c102521b8116e2fc9ae61cee230c5374dbd4b39d1c75",
+"a6a784011c16472b854373b5105c7de366c248547b6b66db53132e5447bac547",
 "student/05_One_Dimensional_Arrays/21/21_Ring_Road_Trip.pdf"
 ],
 "05_One_Dimensional_Arrays/22/22_Two_Gold_Trades.pdf": [
-"a3557addb808f08e30bafc53df5cc7557da3077fb3c6ca99ffbe1e52ab7f2f10",
+"8ad4418242e549b612df01cad5c5ab313d3322f966578aff9265b7a145207254",
 "student/05_One_Dimensional_Arrays/22/22_Two_Gold_Trades.pdf"
 ],
 "05_One_Dimensional_Arrays/23/23_TwoColour_Beads.pdf": [
-"cac40434fb00a6e9dbd6a95aa39f8aba5a43327767874bd3858c29c2f605f089",
+"a38b2bceb86a267280d5da6bdbbc1319b3df2693e1f6d8d3339f272d033a196a",
 "student/05_One_Dimensional_Arrays/23/23_TwoColour_Beads.pdf"
 ],
 "05_One_Dimensional_Arrays/24/24_Candy_by_Score.pdf": [
-"be3f2059fe73880a3792f8a06e3fc30388ab4ecc3e8d5c466627e690674268b3",
+"cfcf9dd3697ef0d1392843ab43a93bcbe113c748c96053d3262e433675270735",
 "student/05_One_Dimensional_Arrays/24/24_Candy_by_Score.pdf"
 ],
 "05_One_Dimensional_Arrays/25/25_Shelving_Books.pdf": [
-"2a263577595ee793652504e7a34e857e91b8876c50d4e603a2cc50bb2bbfb89f",
+"30a666667cb82fbfebc2af754481e612377547d91f1def3bdf5961b58bcd4e05",
 "student/05_One_Dimensional_Arrays/25/25_Shelving_Books.pdf"
 ],
 "05_One_Dimensional_Arrays/Makefile": [
@@ -22151,7 +22151,7 @@
 "student/set_files/Makefile_25"
 ],
 "05_One_Dimensional_Arrays/Problems_05_One_Dimensional_Arrays.pdf": [
-"30fd44dccf56e53c6c8186d9c77afc6e0b8cad07b3a8943ff959d020cac35eb1",
+"7744eb2f0013ea64edd17eff556559b220f59ba46c825e95722d72a80d1b849d",
 "student/05_One_Dimensional_Arrays/Problems_05_One_Dimensional_Arrays.pdf"
 ],
 "05_One_Dimensional_Arrays/judge.bat": [
@@ -22159,103 +22159,103 @@
 "student/set_files/judge.bat"
 ],
 "06_Grids_and_2D_Arrays/01/01_Weekly_Sales_Table.pdf": [
-"f2d1f4ed91eab34a28c44b0b7bb2e5258e35898c4e5b37d15cabf7d9ba0c89e7",
+"bf8341b421c2bc5ed4f8014668c00482386ff97dd1346864307e81afbd985fdd",
 "student/06_Grids_and_2D_Arrays/01/01_Weekly_Sales_Table.pdf"
 ],
 "06_Grids_and_2D_Arrays/02/02_Chessboard_Pattern_Check.pdf": [
-"38df307eeccceb3889fbf483c398b27005f8a54f86017247e28fa012f89fb818",
+"dcbe5d2a0a76880877c2c6500490d07de9c6e3bddf873eb8c999686f57fabf2b",
 "student/06_Grids_and_2D_Arrays/02/02_Chessboard_Pattern_Check.pdf"
 ],
 "06_Grids_and_2D_Arrays/03/03_Frame_and_Inside.pdf": [
-"00f7a30bf07dff2332f814ac11344b1c71aabc9f100f80152a78a9ca67eed106",
+"0a6190211c77a9aa31d05d00c9171d9569f2a2f3e7103707280b276a0ac485d8",
 "student/06_Grids_and_2D_Arrays/03/03_Frame_and_Inside.pdf"
 ],
 "06_Grids_and_2D_Arrays/04/04_Bingo_Card.pdf": [
-"003282f35c911cd787fe24ae2bc6df0d9580da33f20a02e8c5f796def17e66f9",
+"156e1f75a39b38a1cacd99f0f2dda1c17e78656530cba5b5e4545995a7e6d476",
 "student/06_Grids_and_2D_Arrays/04/04_Bingo_Card.pdf"
 ],
 "06_Grids_and_2D_Arrays/05/05_Enlarge_the_Picture.pdf": [
-"b93e3ba5632cc01b975a4ec402c73c2191457a55248cb91e457c41ccf54d089a",
+"499e4881110e46569099044f1c8ec02f0f075f19b6165e1072ab2dbdebe00e7a",
 "student/06_Grids_and_2D_Arrays/05/05_Enlarge_the_Picture.pdf"
 ],
 "06_Grids_and_2D_Arrays/06/06_Peaks_on_the_Map.pdf": [
-"4f3d36ea548e665aa7dad23011ac8678ad4ab4a447def7c758ea257092acfdd2",
+"1f25eb57387841ea7f3fa8624b32bdc9666b0300c03431946ab3b5be3b251e57",
 "student/06_Grids_and_2D_Arrays/06/06_Peaks_on_the_Map.pdf"
 ],
 "06_Grids_and_2D_Arrays/07/07_Cross_Cleaner.pdf": [
-"40c3d80571a1d15a25362a94a9f79703b8ff210cf4e0af87c5390c0f2add50ba",
+"58c55271ae64e7a338d61652eb3ef26c7d51214bd4d1a885a43216771c8d87df",
 "student/06_Grids_and_2D_Arrays/07/07_Cross_Cleaner.pdf"
 ],
 "06_Grids_and_2D_Arrays/08/08_Mirror_Pictures.pdf": [
-"217a765f94716d8cefece2f6017e1de0eb746549c91b44149d218a88b65e5131",
+"a8ca061c18c1c1a08795603c6f0ba4ec6017f068381b51ad8a12a1e72e6be3de",
 "student/06_Grids_and_2D_Arrays/08/08_Mirror_Pictures.pdf"
 ],
 "06_Grids_and_2D_Arrays/09/09_Diagonal_Sums.pdf": [
-"e0c866a2f297e28b955c371f0f9aad36856c5ed6ff98735ac9f19372ebedfecc",
+"228dd629e5354599ac2a2500fadc65e791ad4a041100ca157a66938dee484a48",
 "student/06_Grids_and_2D_Arrays/09/09_Diagonal_Sums.pdf"
 ],
 "06_Grids_and_2D_Arrays/10/10_Knights_Tour_Checker.pdf": [
-"1cf319836d00f88532922e1b1de59e2bb984dc85809765a31d5bfd722fc5a06c",
+"1c6beb8f9998633d8021e8ca0212d3423468ddad9f50bd956ca3b9e5c8389822",
 "student/06_Grids_and_2D_Arrays/10/10_Knights_Tour_Checker.pdf"
 ],
 "06_Grids_and_2D_Arrays/11/11_Gallery_Guards.pdf": [
-"7a463a9b8727ecaa974c1e61cc584e01981ac0b2f3bbbcb7f6a9c8dce14009d0",
+"b1de1c46d81029b83921691e78b28ffdca9e11e22c8f3271970e0357a9b5b094",
 "student/06_Grids_and_2D_Arrays/11/11_Gallery_Guards.pdf"
 ],
 "06_Grids_and_2D_Arrays/12/12_Painting_the_Wall.pdf": [
-"192ed05d95d74577634d40f045e6960a36e89b8ddc7553a1a10f9fbf6aff6539",
+"4e74b7e7c1eb6ce222146169b3d8ec793655af1108a6d51e631d87f1d75b8c76",
 "student/06_Grids_and_2D_Arrays/12/12_Painting_the_Wall.pdf"
 ],
 "06_Grids_and_2D_Arrays/13/13_Laser_and_Mirrors.pdf": [
-"336cd9938bbfa4a05a2f43e4805df874850cae98ff0ea713241d7b86149b574c",
+"39eef2ceb4d61676290cbefeb8c0c9f559012d26eaa1b34268332aea3af132ac",
 "student/06_Grids_and_2D_Arrays/13/13_Laser_and_Mirrors.pdf"
 ],
 "06_Grids_and_2D_Arrays/14/14_Word_Search.pdf": [
-"e585ddb6ef220bd1a5f581d20aee996249e3b4d6b766aa869cd67e48298930f6",
+"bc0489593788b901f2d886f86155e24ba5612573f0dd906d3882cb4677b13e5f",
 "student/06_Grids_and_2D_Arrays/14/14_Word_Search.pdf"
 ],
 "06_Grids_and_2D_Arrays/15/15_Tilting_the_Sand_Box.pdf": [
-"afbc28e4e5b1de396ac31c5f23d424c00edbb2bd83115846777f7870c518d54c",
+"c0ca2c6b4d83218bf7cddc5e7d90acb89c87591a15f5519136b722f003193797",
 "student/06_Grids_and_2D_Arrays/15/15_Tilting_the_Sand_Box.pdf"
 ],
 "06_Grids_and_2D_Arrays/16/16_Spiral_Cipher.pdf": [
-"6b05024dcd68b2013f774bbb470d47f05adbf9b7ce6bb2b8b88495b1cc06cc91",
+"f3ad334398d79a90a964b72c6c70ae712601e2ec88baef2d723ae6b0b52ba5d8",
 "student/06_Grids_and_2D_Arrays/16/16_Spiral_Cipher.pdf"
 ],
 "06_Grids_and_2D_Arrays/17/17_Largest_Plus_Sign.pdf": [
-"ffbbde9ef0a1f91367e200dbccd6a72f482332e9088c451fd3aefe5e1075b677",
+"c58e237f13996f4650accc83200886c0c1ff61326fa48bc615240de45dcaab6d",
 "student/06_Grids_and_2D_Arrays/17/17_Largest_Plus_Sign.pdf"
 ],
 "06_Grids_and_2D_Arrays/18/18_Swap_and_Transpose.pdf": [
-"1d06b7dcfb066b46ee8f415278d1b1d7e78ef68ce0d4b6c8512919ff0010d22c",
+"b97857741d1253b404da79b88e9a7bf4b070cec28baa8700c418d4187c9c931b",
 "student/06_Grids_and_2D_Arrays/18/18_Swap_and_Transpose.pdf"
 ],
 "06_Grids_and_2D_Arrays/19/19_Largest_Clear_Plot.pdf": [
-"aa65106d8d8a91aaf08e5c867bcddb3b35f3763801b133036d041a2be21ba622",
+"74c12dc93142b049aa82168f24851af6f1879883ed51596df6ebd8a6f2d31e77",
 "student/06_Grids_and_2D_Arrays/19/19_Largest_Clear_Plot.pdf"
 ],
 "06_Grids_and_2D_Arrays/20/20_Empty_Rectangles.pdf": [
-"52312bfe7fe85484107590c76e88d3c976a46e8177883b7dbc5a2ddc83a86620",
+"8628e708106bb21c73bb832fd268c60df8b9fa7ed3eb6f0ce2e41ab241c7b6b5",
 "student/06_Grids_and_2D_Arrays/20/20_Empty_Rectangles.pdf"
 ],
 "06_Grids_and_2D_Arrays/21/21_Fractal_Stamp.pdf": [
-"d77353067544bfa8a6d9a620763083a72e12f3ca049626654de4e79438e91cb2",
+"c5bd8b14c240fde19c621a975c72d225d53caeed1ff7f9c09b9418612ff6487a",
 "student/06_Grids_and_2D_Arrays/21/21_Fractal_Stamp.pdf"
 ],
 "06_Grids_and_2D_Arrays/22/22_Fitting_the_Piece.pdf": [
-"eb18264135a9c8b26bf89a59710142de32ce0effaafe054dd4e606d1c1745c41",
+"87de1a68d1d81cfd759e1b292e300c6a4a1ffaa461696ef83e13cce8e0ce6de5",
 "student/06_Grids_and_2D_Arrays/22/22_Fitting_the_Piece.pdf"
 ],
 "06_Grids_and_2D_Arrays/23/23_Rotating_Rings.pdf": [
-"7108ab1652812844bcaa9fb819449e0cd514446c082ed8588cb1e76376d9e7dc",
+"9bcd0ebe86cc66cb849652a05018027dbf51ecbac0bcb1dea626ebefcd133c13",
 "student/06_Grids_and_2D_Arrays/23/23_Rotating_Rings.pdf"
 ],
 "06_Grids_and_2D_Arrays/24/24_Fold_and_Punch.pdf": [
-"510e5445e198b34908da015de94c8ce8d9a43b38226ff856d8fcdf66f34643bf",
+"b48a25268316fec23a9aed426ecb3aafcf6b297881313682b66bfcf204219a6a",
 "student/06_Grids_and_2D_Arrays/24/24_Fold_and_Punch.pdf"
 ],
 "06_Grids_and_2D_Arrays/25/25_Lights_Out.pdf": [
-"b73b137f23b3a2f5c80e15f82ba0e05fc362da1791b5a98ea71ed2c07a95696f",
+"9d7f1f147c7dab8f5876f957f8f6980edd29dfa7a4d907bc99ceda14aca67c15",
 "student/06_Grids_and_2D_Arrays/25/25_Lights_Out.pdf"
 ],
 "06_Grids_and_2D_Arrays/Makefile": [
@@ -22263,7 +22263,7 @@
 "student/set_files/Makefile_25"
 ],
 "06_Grids_and_2D_Arrays/Problems_06_Grids_and_2D_Arrays.pdf": [
-"77968047e43a5e7ab77051961d909f27302abb6c2d0abd6df86df8f4a7a893c1",
+"e9052ccc33d6072b431a0e536b38e8fc69b1a1595d7047ffdc3eec3578589b30",
 "student/06_Grids_and_2D_Arrays/Problems_06_Grids_and_2D_Arrays.pdf"
 ],
 "06_Grids_and_2D_Arrays/judge.bat": [
@@ -22271,99 +22271,99 @@
 "student/set_files/judge.bat"
 ],
 "07_Strings/01/01_Swap_the_Case.pdf": [
-"9fde989a7d8618d9739c08740b4d44fce3ca43c6b5b676db998eb7fd96883b32",
+"06f11a9f39b4337bf01d072a03b922aed8548178b85433a1a93f04c315f074d8",
 "student/07_Strings/01/01_Swap_the_Case.pdf"
 ],
 "07_Strings/02/02_Initials.pdf": [
-"5d9542ff1ce52f0c97e0bf90b0beebaf977b1fcb810711118c2bc40b8d957c10",
+"94b4778297dc6a3dcb5d98b29b450426134a618d7db37cf0d28297000c87105f",
 "student/07_Strings/02/02_Initials.pdf"
 ],
 "07_Strings/03/03_Reverse_Each_Word.pdf": [
-"64f8e6bcad0e6dbef895cfddfb82475308213e9323378ce5d63bd088be718760",
+"57b094cc1f55b00b639e88067d3b57206e049d0c42b927552279d19b88e470d8",
 "student/07_Strings/03/03_Reverse_Each_Word.pdf"
 ],
 "07_Strings/04/04_Longest_Word.pdf": [
-"1810c7249abd05c0072bc1e175fb931cd9489cb46f1e1cf85ac65928f1b8b6b6",
+"c8a5d2e9aee7e1dd0aac584e04d4ec72171f25d2cc170c6fd1529946d114ffbb",
 "student/07_Strings/04/04_Longest_Word.pdf"
 ],
 "07_Strings/05/05_Thousands_Separator.pdf": [
-"42e2b48ff935f99bc93b3361c4052988f620fe035533717dfa425e5f247b3671",
+"75cfb0e7b6d887b1982bc6551ed4941d3700f5a9f9fb8995180ab0803254a856",
 "student/07_Strings/05/05_Thousands_Separator.pdf"
 ],
 "07_Strings/06/06_Password_Checker.pdf": [
-"095a6269b60945a5e35520dd47eeb8f3c153b4863ce107d542c9ed9bfb4a7164",
+"9ec401f20ced519ef72ebd9b992112b01fb3d12bd78d9632e3440ed996401e8f",
 "student/07_Strings/06/06_Password_Checker.pdf"
 ],
 "07_Strings/07/07_Palindrome_Sentences.pdf": [
-"9d91e541af694efdccae34c3761fc4b07ee54dee1dcb5273c126fea8f31a4c57",
+"0d4a05c26da8656fc96e383d4b7c7b1e3a88db18a8726444fd2f880089f51f29",
 "student/07_Strings/07/07_Palindrome_Sentences.pdf"
 ],
 "07_Strings/08/08_Naming_Styles.pdf": [
-"a8801f19e900e3bd8090fefc3726e82f9abea0c16ef89e90b8380b870e7f35c1",
+"43b4ca4f56dcec83035b6427b6dd0629e4f597f71c2e46f0c38703acc68a5356",
 "student/07_Strings/08/08_Naming_Styles.pdf"
 ],
 "07_Strings/09/09_Keypad_Typing.pdf": [
-"575b2e297ccc6a13c52a705f2b5a43d8b924bc52399fa8487e010243a329c72f",
+"d3461f914c0b2f63797515ffeb02b96966f80bb4d9606cbd18d53c779b4aad1d",
 "student/07_Strings/09/09_Keypad_Typing.pdf"
 ],
 "07_Strings/10/10_Overlapping_Join.pdf": [
-"2e3fd71ff66999877fdef71a9ffc940bffcce10d3b8115db3c65c655df527278",
+"13140a78c5fb5416e400f516a5482b085e41d9cdab3891e0c6eb5cb6b2a5f225",
 "student/07_Strings/10/10_Overlapping_Join.pdf"
 ],
 "07_Strings/11/11_Hidden_Words.pdf": [
-"e3d1ae399c17fd9949f3afd564ddf8d7e7c357fb32f91f8b8cedee3f3ffef226",
+"12f3980eca2e5ceeef8e3177311b83c367c4abd9bfdbc9d1cf50b5317280c619",
 "student/07_Strings/11/11_Hidden_Words.pdf"
 ],
 "07_Strings/12/12_Version_Numbers.pdf": [
-"79b423418d3d38d0ef70c5efffec536b395b35e3e99fdd4e3586d9628064cede",
+"f5f5b248d7dbebb704c3cc5f19d3eda4102b3a8f16a19da921c2d847e2c8f991",
 "student/07_Strings/12/12_Version_Numbers.pdf"
 ],
 "07_Strings/13/13_Adding_Durations.pdf": [
-"b365883285c9060433c036af30c0b9fdd91bf90f9fdef0591e4d6764e313963b",
+"9dd384d7f1f5d933c2dc99fff277bc02c8f7288533bc9392cc6d5c1822a67e74",
 "student/07_Strings/13/13_Adding_Durations.pdf"
 ],
 "07_Strings/14/14_Alien_Dictionary_Order.pdf": [
-"96188f6ce5719421f2d942c047c7335603a830ee0fe226a288acfc0a92ee6038",
+"03f085d5c67ec08e6821eaf23fbe5c6ccfcd38f472adaa19fd5a7b8ef7c134e5",
 "student/07_Strings/14/14_Alien_Dictionary_Order.pdf"
 ],
 "07_Strings/15/15_Rearrange_into_a_Palindrome.pdf": [
-"eeedbb13d396e5df838a56db5876e9166c44001c18c76c0276a68f0646b2f1cd",
+"20bac53986f02459c3509e47b67231db3ff9e0b1365f902ca7b1d9074363e974",
 "student/07_Strings/15/15_Rearrange_into_a_Palindrome.pdf"
 ],
 "07_Strings/16/16_Sorting_Huge_Integers.pdf": [
-"3c1614151dd976dff1590879fdac1859c2fd35a899e630cc4b0899c8f664481a",
+"26eb9ae6b7c9abf8d9388304a1484c01f2d7e5e459fd1be2b923500835293d9d",
 "student/07_Strings/16/16_Sorting_Huge_Integers.pdf"
 ],
 "07_Strings/17/17_Base64_Decoding.pdf": [
-"1e69a4c8183f7380a48c78280edeaca00a8d15793c8f7634e2eb0795daa97977",
+"2433509e587cadd26fb7bfe28e0738b44a53a77082e902197d044dc976f4f447",
 "student/07_Strings/17/17_Base64_Decoding.pdf"
 ],
 "07_Strings/18/18_Shortest_Complete_Window.pdf": [
-"1b523d7e076220e6b06476a1e7017328088a0f7401797faeea78f36852966d4f",
+"9a766d32bb29098871af3ed1c2de184ad53586979e7cd526db0d7586ad1d2302",
 "student/07_Strings/18/18_Shortest_Complete_Window.pdf"
 ],
 "07_Strings/19/19_Balanced_Substrings.pdf": [
-"2feb4461a7e561f3ce584171c68b96ef5b4d1968a3ee8f9620c935ead365ca12",
+"de69c21f01f14e6968b89af8eb9ce33bfb94f292e5c53ffba264622a5d953f74",
 "student/07_Strings/19/19_Balanced_Substrings.pdf"
 ],
 "07_Strings/20/20_Make_It_Periodic.pdf": [
-"54c11c394373d90fe169ff6b7d542b787eccebe32a68bc7c9d704cc9c1c15ef0",
+"ec4f4f2d416994f6066b1a2053db89bc7b5baf25bf7ec720031c9bf62f048475",
 "student/07_Strings/20/20_Make_It_Periodic.pdf"
 ],
 "07_Strings/21/21_Word_Guessing.pdf": [
-"6daab68319e4cca18110aca95c5f77859de44ba628d6f2f0579ce71a3c7de6cb",
+"f7ca4c4e9b7041b381d3c4a1ad9b45f4f2a053aeb6564e8f843272fce6134b36",
 "student/07_Strings/21/21_Word_Guessing.pdf"
 ],
 "07_Strings/22/22_Bead_Necklaces.pdf": [
-"3aa3870c49cb8898d8bc93f4ab0f65976c8e163e05a269a399c2cd0640b7849f",
+"6666542d0a20f8e50473fd1cd0b18c5008c1bdf3d3aa453409baccc2493c952a",
 "student/07_Strings/22/22_Bead_Necklaces.pdf"
 ],
 "07_Strings/23/23_Rail_Fence_Decoder.pdf": [
-"1cfed0c769400e8b682040d10ae8963be2b6e29aa68ed866ca3d85dc65f419b8",
+"6473e1438fd020e220576ea5e4810d241b0864ad9a79d9adb54b9a2860ded101",
 "student/07_Strings/23/23_Rail_Fence_Decoder.pdf"
 ],
 "07_Strings/24/24_Nested_Expansion.pdf": [
-"13cc935b819fc597b66cb3a26806a6185c104fc678b3c8d4eea7a19b7250efe7",
+"97d8811e34afcb3122008066fddc4dbe976a2f8f4dfed340d6b4dd96da84f9b2",
 "student/07_Strings/24/24_Nested_Expansion.pdf"
 ],
 "07_Strings/Makefile": [
@@ -22371,7 +22371,7 @@
 "student/set_files/Makefile_24"
 ],
 "07_Strings/Problems_07_Strings.pdf": [
-"3ef23c47f2d48114d25eb363569c013436fbe9ac23cc2cd7dd5514505ea82942",
+"e01d0adeefe755ab81c616111cefa3f4425ac81bf2985af1d546e6258275272d",
 "student/07_Strings/Problems_07_Strings.pdf"
 ],
 "07_Strings/judge.bat": [
@@ -22379,103 +22379,103 @@
 "student/set_files/judge.bat"
 ],
 "08_Simulation_and_Calendars/01/01_Weekday_Countdown.pdf": [
-"bd2d9e7ab6855173b4a426dcbd68b84358a4b189afb08c6c14e62fdaf1394c4e",
+"a2440e83b97c2f9168aa0c80ad27d923f873ade1ea2c35a55082b07133b8ae94",
 "student/08_Simulation_and_Calendars/01/01_Weekday_Countdown.pdf"
 ],
 "08_Simulation_and_Calendars/02/02_Tomorrow_and_Yesterday.pdf": [
-"0a0da56e03b3a815755e78ac88d6e8a661a880bee13e88714c43d925a02ac330",
+"bfe266f764f4ddbf572288fb251043968948f62993f93c9559f4e5d234f96cbf",
 "student/08_Simulation_and_Calendars/02/02_Tomorrow_and_Yesterday.pdf"
 ],
 "08_Simulation_and_Calendars/03/03_Snail_in_the_Well.pdf": [
-"89010fdd72883643a13273abb346c23ce89342fb0f20fdf03528866d5bbf188a",
+"cafcdb9ef52092b39d94c32afd8ab0da37faf94f2fb411adff6033f37776f0d4",
 "student/08_Simulation_and_Calendars/03/03_Snail_in_the_Well.pdf"
 ],
 "08_Simulation_and_Calendars/04/04_Bouncing_Ball.pdf": [
-"a24423cf394e8cd9a5cde96f9ca2e492865c8cf177cc17cd83c9aee56927c90d",
+"c1a233ccc7b6df5a04dee245a69bfc0e9f49dba4e90a42cb39db4a32e6fd71a7",
 "student/08_Simulation_and_Calendars/04/04_Bouncing_Ball.pdf"
 ],
 "08_Simulation_and_Calendars/05/05_Study_Timer.pdf": [
-"672c58418351a601cb5ada0196d7428e12c9662f7510b0bf83ee9e409b4738b1",
+"483a5bcd11a449f18baed1f1cc400da33c5af3b7e5814afdf7d582bd9b211d41",
 "student/08_Simulation_and_Calendars/05/05_Study_Timer.pdf"
 ],
 "08_Simulation_and_Calendars/06/06_Arrival_Time.pdf": [
-"8933c03e32ff4477dc55f3eb6f4fe1802259ed0fc1cc40dbf0a5c99ff3bba560",
+"c7bcebe1d16494e48bd61a0617c52ef4615d50786da67c953372590d27aea4a9",
 "student/08_Simulation_and_Calendars/06/06_Arrival_Time.pdf"
 ],
 "08_Simulation_and_Calendars/07/07_Freight_Elevator.pdf": [
-"9a2bee62fd222f937a76b310afb4e35e52710b9ddef2947713c5be9bc308c931",
+"6b184cdbc6215c48b46ab3acaf2c17401073d697d0632f459370f0f87c720930",
 "student/08_Simulation_and_Calendars/07/07_Freight_Elevator.pdf"
 ],
 "08_Simulation_and_Calendars/08/08_Rainwater_Tank.pdf": [
-"c9249810a3428bfb99286f9a14a8db9617c6eef72d9955bf17d41d7a508b1492",
+"079ca14f27acb2e45f31d4bef7515dd57a28805099ba8999d2608a17f7b580e5",
 "student/08_Simulation_and_Calendars/08/08_Rainwater_Tank.pdf"
 ],
 "08_Simulation_and_Calendars/09/09_Traffic_Light.pdf": [
-"c6c4f75286e58bd430b8d9cdd5b272dac766e6f11b7c1e5536480623e9cc8b99",
+"3d53cfcd2a04dcbaee97d35154db346c1a853f63ec29bb4e76073dc8ffe327cd",
 "student/08_Simulation_and_Calendars/09/09_Traffic_Light.pdf"
 ],
 "08_Simulation_and_Calendars/10/10_Snakes_and_Ladders.pdf": [
-"2e7921f5e0d60a536d2382a3e074d97b287858af0bcd399e23c47bfd1e1e9204",
+"1ed6b7753cd03ef1205540ed3ace31453b79af08fdb869d89314f77e619c9b99",
 "student/08_Simulation_and_Calendars/10/10_Snakes_and_Ladders.pdf"
 ],
 "08_Simulation_and_Calendars/11/11_Library_Due_Date.pdf": [
-"a7780dc1c06fda2ae4111a44e3e9a6b32b7004f0b1db199af15ec88a4fb00207",
+"5042bc3e1fb126d893af4ff2e60eb3e55817232e8fa11b24b9ad99d8aded7f46",
 "student/08_Simulation_and_Calendars/11/11_Library_Due_Date.pdf"
 ],
 "08_Simulation_and_Calendars/12/12_Booking_Seats_Together.pdf": [
-"30dde29cea8dba0234f8a2fc5e1f17c04e568dc8268a33c43929ae72b3fc6792",
+"16124779694c2e170720ec741c9f481da12469dea9a9e66d2ac333015372f712",
 "student/08_Simulation_and_Calendars/12/12_Booking_Seats_Together.pdf"
 ],
 "08_Simulation_and_Calendars/13/13_Ring_of_Lamps.pdf": [
-"0f42298c9c753c014df0a8c2b8af53c416005038eeb3532796cecf8f3e34e3f8",
+"3cbae8abea357d446e9bbb414473624ed42652058d16431af78af2ae65ed57b5",
 "student/08_Simulation_and_Calendars/13/13_Ring_of_Lamps.pdf"
 ],
 "08_Simulation_and_Calendars/14/14_Alien_Calendar.pdf": [
-"a7e3907a95cac5c53c1cb0e0baa0ae6638547d73485a3e91084f57f5b408f58c",
+"b295d2f77db5953d77472bb36ca350edb4ad4c72dcf4e56d2caa2938bceb2ab4",
 "student/08_Simulation_and_Calendars/14/14_Alien_Calendar.pdf"
 ],
 "08_Simulation_and_Calendars/15/15_Phone_Bill.pdf": [
-"c6df7266046ce4639308591a689bc3e404db40ff4a189e5531820f9cfc1dcb65",
+"1edbba14a9a63b0410e78f383bb98a85a9072a05b995f88e65dcaacb11607535",
 "student/08_Simulation_and_Calendars/15/15_Phone_Bill.pdf"
 ],
 "08_Simulation_and_Calendars/16/16_TwoPile_Card_Game.pdf": [
-"9fa9c17d1e31e88a74d8ee8d07ac4b475ac830c4948ca60779b83326542448c6",
+"f918aed3de87fc28fa3a4f0f9c044e54393da264d2ae270e417ff99a5e3e2063",
 "student/08_Simulation_and_Calendars/16/16_TwoPile_Card_Game.pdf"
 ],
 "08_Simulation_and_Calendars/17/17_First_In_First_Out.pdf": [
-"8d58bf589be0b13c812c866d83963858a5c9dc7f52b67c6f91b26fa4ea6d64fa",
+"5948103605cdfe8538d9494e56887097a0290208de270163d2cf75242843150c",
 "student/08_Simulation_and_Calendars/17/17_First_In_First_Out.pdf"
 ],
 "08_Simulation_and_Calendars/18/18_Falling_Dominoes.pdf": [
-"5b01604c434d08a343f59f347c2c34e1c5f8a0c755893c554a9ef2e8f8acb94f",
+"51866990b9bc2283a3a160554815039199892afbb42d5276752fcec4d7054bea",
 "student/08_Simulation_and_Calendars/18/18_Falling_Dominoes.pdf"
 ],
 "08_Simulation_and_Calendars/19/19_Friday_the_13th.pdf": [
-"8fcd8252244f8bec3cf8f912773ccbcf7ac24212372c3fddbf9fe1a28508b580",
+"b171c5935fdd287c13d75b25c0b1b9e01345c533fc211abc6cb799f4e9fb3c59",
 "student/08_Simulation_and_Calendars/19/19_Friday_the_13th.pdf"
 ],
 "08_Simulation_and_Calendars/20/20_Flights_Across_Time_Zones.pdf": [
-"d870443a58c064fa5fa70e8327146cf36d05ca650ea8dacce462eda5ac1fe8d0",
+"370be844ef97ea20b927ec58d07ea31393d513630a427c669dee684132435a86",
 "student/08_Simulation_and_Calendars/20/20_Flights_Across_Time_Zones.pdf"
 ],
 "08_Simulation_and_Calendars/21/21_RoundRobin_CPU.pdf": [
-"2404efc4c8a87734d48959b49f259b0b51857a42053dc12ead0900240c52673c",
+"c30b447cc9e4369ba8bfa6fa33cb8033b2855aea5381fb9ef00b55028027fe02",
 "student/08_Simulation_and_Calendars/21/21_RoundRobin_CPU.pdf"
 ],
 "08_Simulation_and_Calendars/22/22_Transfer_Fares.pdf": [
-"819d07eb4c8a51ebe6af5394b66eac663fc6ad4fcc949c6824df1e141ee2f225",
+"efb8db0d897471ce98e8af84af9578ee11ee7ec49479265296e03b46eba7ec11",
 "student/08_Simulation_and_Calendars/22/22_Transfer_Fares.pdf"
 ],
 "08_Simulation_and_Calendars/23/23_Ants_on_a_Branch.pdf": [
-"4d085287df41cd2bf366a645f5958b97cd38da3c361351c04ec4606326146abc",
+"10696e37e73a9d627acf4034e40601a2b502c8d1577f8779ae1b79671053a62c",
 "student/08_Simulation_and_Calendars/23/23_Ants_on_a_Branch.pdf"
 ],
 "08_Simulation_and_Calendars/24/24_Falling_Pieces.pdf": [
-"ac184ee3772de7e83aeee0cf44f2b9962e31cacd881634536c1b3743e205069a",
+"6e3a795cdbd3a51547f5a1f21f6a23e1b52513066648f185326877da14274ad9",
 "student/08_Simulation_and_Calendars/24/24_Falling_Pieces.pdf"
 ],
 "08_Simulation_and_Calendars/25/25_Loop_Shuttle_Bus.pdf": [
-"7a905948335990cb9c3d846d16e5b1674aa5727560824adb7a3176571c0bdcc3",
+"c3750da49213fe0eb3d391a09b83330062f4595858fd20f00924de0a487a6cc5",
 "student/08_Simulation_and_Calendars/25/25_Loop_Shuttle_Bus.pdf"
 ],
 "08_Simulation_and_Calendars/Makefile": [
@@ -22483,7 +22483,7 @@
 "student/set_files/Makefile_25"
 ],
 "08_Simulation_and_Calendars/Problems_08_Simulation_and_Calendars.pdf": [
-"bd7491d422cc155f3b0c65a77660787606f705bebafb8a8cba6ac794c2eae203",
+"9defe80c9e5cd23109176088275bfd29e2aa414a016d349454cfc350ae393d46",
 "student/08_Simulation_and_Calendars/Problems_08_Simulation_and_Calendars.pdf"
 ],
 "08_Simulation_and_Calendars/judge.bat": [
@@ -22491,99 +22491,99 @@
 "student/set_files/judge.bat"
 ],
 "09_Sets_Matrices_and_Logic/01/01_Cartesian_Product.pdf": [
-"206f2983aac28f8a7ca451edf857c933e208026f672dd098c8bf3495abbbc3c6",
+"e8586ec116639264cf6a2d45cc5ac583b8e3df301528f5ef37cfb62c4abd5214",
 "student/09_Sets_Matrices_and_Logic/01/01_Cartesian_Product.pdf"
 ],
 "09_Sets_Matrices_and_Logic/02/02_Logic_Gates_in_a_Row.pdf": [
-"8c645927904b99cfddb02340077bffda1971b4680bf8c09a99a4ae8a703d930d",
+"9a1bc4fac3f4c0cd00cd9315ff8dc55b61de0db10f2b61677a6bd50c48e4bec3",
 "student/09_Sets_Matrices_and_Logic/02/02_Logic_Gates_in_a_Row.pdf"
 ],
 "09_Sets_Matrices_and_Logic/03/03_Add_and_Scale_Matrices.pdf": [
-"cd84ad824ba4f3f216b5e9fa85accc449342891d2329f806c855970051eb060c",
+"1bb00d662aef60c2d0ea6e700308a9570b5c6af5ec78d219b51bf42a6fa7bea5",
 "student/09_Sets_Matrices_and_Logic/03/03_Add_and_Scale_Matrices.pdf"
 ],
 "09_Sets_Matrices_and_Logic/04/04_OnetoOne_and_Onto.pdf": [
-"bfc05dcb2fefa6643847bed29ca05d8e82a4f071edaabfd2d96c96e6c9822656",
+"2d53b0348e19c21913ab3384fbd76324b935ffd074871d8ae03b9c9a3637842e",
 "student/09_Sets_Matrices_and_Logic/04/04_OnetoOne_and_Onto.pdf"
 ],
 "09_Sets_Matrices_and_Logic/05/05_Divisibility_Table.pdf": [
-"e60ddb910230844082e92d3bf6689c7ef742085e5a0bf60fb0d9eb2ce643bf95",
+"082ee3ba7ab57db24a2c50bcb22915de098c7f8aee9c745ebb5fb9d6aae7bfb6",
 "student/09_Sets_Matrices_and_Logic/05/05_Divisibility_Table.pdf"
 ],
 "09_Sets_Matrices_and_Logic/06/06_Subsets_with_Rules.pdf": [
-"79d0f6ff9da7845114530f2682749405e749ad51e7ea608f7bbb85266e12e68a",
+"2d00d754969b756c16a592f04fb2831387ffc947039cd96eea32ef0c4d6fea67",
 "student/09_Sets_Matrices_and_Logic/06/06_Subsets_with_Rules.pdf"
 ],
 "09_Sets_Matrices_and_Logic/07/07_Do_They_Commute.pdf": [
-"f8de2eb4dbad6a4a891c27a4cfafdd381ae746e795039b704c519cb16715ff20",
+"1ef5d7e0dc49157a6549cc6202e26d0be3e8bacdbb9be913b6e7141725837ee0",
 "student/09_Sets_Matrices_and_Logic/07/07_Do_They_Commute.pdf"
 ],
 "09_Sets_Matrices_and_Logic/08/08_For_All_and_There_Exists.pdf": [
-"b8c88fc21a061ad6f135b696f701b10cc1d6405b378a0be19e429617223e9d7d",
+"94beb5044ca7855f5005369fc5f126aaa6b7420b2852f8f91ac06acb82c8d080",
 "student/09_Sets_Matrices_and_Logic/08/08_For_All_and_There_Exists.pdf"
 ],
 "09_Sets_Matrices_and_Logic/09/09_Chained_Symmetric_Difference.pdf": [
-"817862024a26bea103e7b8c8e7840d40eb2b060ad70c847fb3248aed3dfd97f3",
+"d25872ed232e77bb1d37c9efe81386f0a37844f2b77a984d6c6760fc8f4c60f3",
 "student/09_Sets_Matrices_and_Logic/09/09_Chained_Symmetric_Difference.pdf"
 ],
 "09_Sets_Matrices_and_Logic/10/10_Trace_and_Total_of_a_Product.pdf": [
-"846849b761321ff44b4559fde11cc246786bc877426d293368806893d89e709e",
+"82b74c1b1a0a02a60d2cf0b61b514b015c333d1aa4b4397693f9e1d93458a84e",
 "student/09_Sets_Matrices_and_Logic/10/10_Trace_and_Total_of_a_Product.pdf"
 ],
 "09_Sets_Matrices_and_Logic/11/11_The_Missing_Function.pdf": [
-"0f5aed57e496e64e38bf023a5afc23d04de62944ebe872f62293df4a8e66826a",
+"3c2068e876812e9cfd70ee75faa6e7decb4f84c1a93934b0306a00a266442748",
 "student/09_Sets_Matrices_and_Logic/11/11_The_Missing_Function.pdf"
 ],
 "09_Sets_Matrices_and_Logic/12/12_Transform_Every_Point.pdf": [
-"eb47f018707819d55da09b46cf9b695c54b0bfeb7caa607fe480ee2e188b566f",
+"2012ce9be7555932cfd3dd0827861185a1a1e2795b37841ac4d10665dea639d5",
 "student/09_Sets_Matrices_and_Logic/12/12_Transform_Every_Point.pdf"
 ],
 "09_Sets_Matrices_and_Logic/13/13_Sets_Made_of_Ranges.pdf": [
-"ab8b8b661bd9419c7ac2e5b4dff41f3c2520030b5803b0a30f966a8e68f751a6",
+"adf56d95531075c47250284c8de0e9a9d84a93795200efc3ceb19b6ae03ce076",
 "student/09_Sets_Matrices_and_Logic/13/13_Sets_Made_of_Ranges.pdf"
 ],
 "09_Sets_Matrices_and_Logic/14/14_Zero_Determinant_Pairs.pdf": [
-"595fadd867fde7d34958a00c6d0aa4bf6ca0713785e1cbf02a03808e0358eef4",
+"01030eb4fbcbcd97ac6f77d7043fe67becad5d7e9da6d2bd40a5024f27202169",
 "student/09_Sets_Matrices_and_Logic/14/14_Zero_Determinant_Pairs.pdf"
 ],
 "09_Sets_Matrices_and_Logic/15/15_Covered_Toppings.pdf": [
-"cfaa444eae35d07bb39052109b47df03e017f373b4c5f5eab2381a774e122bbb",
+"66398919f25411e7cee759a08ae7dbabb18ba6987479011c9fb70f1ba5699f0b",
 "student/09_Sets_Matrices_and_Logic/15/15_Covered_Toppings.pdf"
 ],
 "09_Sets_Matrices_and_Logic/16/16_Three_Clubs.pdf": [
-"851f0bc9ebd557b2a9bca6a6da9c1e3b4417ca7327cb9080eacba01112dcd841",
+"4e63e72b75eb4fced826f0c61398084fc9c4b101052e0cfd6febf2c8a8309e93",
 "student/09_Sets_Matrices_and_Logic/16/16_Three_Clubs.pdf"
 ],
 "09_Sets_Matrices_and_Logic/17/17_Composing_Relations.pdf": [
-"f0ac53192027df16d52f87ec8633734c26c6336e290aadc4cfd1686659b73ed5",
+"213a589ac1b2a45e4c6ed51caaa6701fc499d8002d0e710b0abe89b7baa69cd2",
 "student/09_Sets_Matrices_and_Logic/17/17_Composing_Relations.pdf"
 ],
 "09_Sets_Matrices_and_Logic/18/18_Multiplying_Sparse_Matrices.pdf": [
-"ab577301137d8b9e463218a918a2d55e37ae9c8f674f91139bb137b383f946ae",
+"6922d6b474f8c83f9b8e91e7bb84b418c8256a14f5ea6fd937c7bdc63ebb7178",
 "student/09_Sets_Matrices_and_Logic/18/18_Multiplying_Sparse_Matrices.pdf"
 ],
 "09_Sets_Matrices_and_Logic/19/19_Deduction_in_Rounds.pdf": [
-"0a17f419a1d6b2d66976fcf4c5c82cfbe270053377ca8b33d073ff23549db43d",
+"0d951921536660aa376d12d620fd0642a05ca0d9bf7a6946e406f6f5f940d247",
 "student/09_Sets_Matrices_and_Logic/19/19_Deduction_in_Rounds.pdf"
 ],
 "09_Sets_Matrices_and_Logic/20/20_Back_to_the_Start.pdf": [
-"3341b468bbb8af990b76dee7dd37f5ce6234e45092f64a1bebe3e4597e8e88f2",
+"aeb4cceb057b0b47401819d923010dace65a1feb395239b1cef081465f299130",
 "student/09_Sets_Matrices_and_Logic/20/20_Back_to_the_Start.pdf"
 ],
 "09_Sets_Matrices_and_Logic/21/21_Monotone_and_SelfDual.pdf": [
-"5e255dbfe2141cac2df4fb37ef6ad8bbb501f735a6683b22cebc0573f8712f43",
+"c81bc47ba3742a053bca7dc81d58d2a8b6155322bde7b25255acb2d15b17dd96",
 "student/09_Sets_Matrices_and_Logic/21/21_Monotone_and_SelfDual.pdf"
 ],
 "09_Sets_Matrices_and_Logic/22/22_Matrix_Products_over_Ranges.pdf": [
-"44346afad8f52b6899d1c9c6604711d952fef88a026e5739f01e825d64184b6e",
+"20ecdc3239824aff13b1e2b544d9654e782370e43813ee9af2d5fb8a902e126a",
 "student/09_Sets_Matrices_and_Logic/22/22_Matrix_Products_over_Ranges.pdf"
 ],
 "09_Sets_Matrices_and_Logic/23/23_Covering_Pairs_of_Divisibility.pdf": [
-"377bcb0e856c5d7ad717a393dbd556d1718aa7742d571d57bd9e515044fbeb66",
+"f3b4e6e0ca2d768178f23dc85961dfeffabe6d61949b8fa0a4f2ef318753b780",
 "student/09_Sets_Matrices_and_Logic/23/23_Covering_Pairs_of_Divisibility.pdf"
 ],
 "09_Sets_Matrices_and_Logic/24/24_Equivalent_Statements.pdf": [
-"0aa71d319b27776f101620e4ed41b1aaa388ca288802a09fea94093dcd7a105e",
+"b6b8c8f0718b94e39b79a5ec95579665aef06d1195f33d8805f87546508a3914",
 "student/09_Sets_Matrices_and_Logic/24/24_Equivalent_Statements.pdf"
 ],
 "09_Sets_Matrices_and_Logic/Makefile": [
@@ -22591,7 +22591,7 @@
 "student/set_files/Makefile_24"
 ],
 "09_Sets_Matrices_and_Logic/Problems_09_Sets_Matrices_and_Logic.pdf": [
-"a3605668047c11fa553961c4cfe918647003d3d0fca206f4e0c6dc3bdc3a5cc0",
+"5771c2f386e32540b8f6ae79e33e15b4d96d15a4b697e1743b61b309dae60be6",
 "student/09_Sets_Matrices_and_Logic/Problems_09_Sets_Matrices_and_Logic.pdf"
 ],
 "09_Sets_Matrices_and_Logic/judge.bat": [
@@ -22599,95 +22599,95 @@
 "student/set_files/judge.bat"
 ],
 "10_Recurrences_and_Counting/01/01_Spreading_News.pdf": [
-"567dea27de76eaa2cfc92715a60012b0f1a94106109a6f2e0ae92de50be55895",
+"a4ed63a0b5f0b5a4fe8466905ad94d19d1fb51916db35c034f00a12ad0ec1679",
 "student/10_Recurrences_and_Counting/01/01_Spreading_News.pdf"
 ],
 "10_Recurrences_and_Counting/02/02_Outfit_Count.pdf": [
-"2a81a7ad0114e12fee684b9ea00aad729911ffd6e4949d16ec2b0ef88fc18436",
+"944b16e11f3ee2819f6ec56acfd5e6074979b60c7ea66b59770fffe74fb2c117",
 "student/10_Recurrences_and_Counting/02/02_Outfit_Count.pdf"
 ],
 "10_Recurrences_and_Counting/03/03_Growing_Triangle_of_Dots.pdf": [
-"a0702cd5c8e0fe1e1f98d9c895b9b871b7dc631b09b11f29d70cd9daeac914cf",
+"ca9bdb1ca4ecfb6fc6562bf3cc2498af3afa47839400e342603e579075dcc923",
 "student/10_Recurrences_and_Counting/03/03_Growing_Triangle_of_Dots.pdf"
 ],
 "10_Recurrences_and_Counting/04/04_Exact_Payment.pdf": [
-"cdba13c0df00adadff35fd87dd2a836f61e76cbd777280c3de5ee7a0bed6fec0",
+"427ee750d6743c14def00c6532d3c9753ed6385942a6fc9ef31789164b35bcbd",
 "student/10_Recurrences_and_Counting/04/04_Exact_Payment.pdf"
 ],
 "10_Recurrences_and_Counting/05/05_Counting_Function_Calls.pdf": [
-"b9ad8c2dde28ba41b8df404c03778de1475f012241293797905fe126a58fe07c",
+"ae0b68f796b575085d39f60573ebd9361008c3abd8bfe4fb2af89ab1d982b3fa",
 "student/10_Recurrences_and_Counting/05/05_Counting_Function_Calls.pdf"
 ],
 "10_Recurrences_and_Counting/06/06_The_Halving_Function.pdf": [
-"fb54575246c336a1b6161d0c44e6c5ee6bab0e6f1a8eb09413eaeddf00a3211c",
+"d9fdc6d33963abc3654de7ed182b7653e8e0214cf313c4f1aa49181b3c21d915",
 "student/10_Recurrences_and_Counting/06/06_The_Halving_Function.pdf"
 ],
 "10_Recurrences_and_Counting/07/07_Broken_Stairs.pdf": [
-"3840f905cc875783d20e4272e17686a1eeedb77d5f45f523d5195117bc73d6d6",
+"df0ef41473b45d3387af8de1dcb4d20bce18f19185d1662c414236fc1941d23c",
 "student/10_Recurrences_and_Counting/07/07_Broken_Stairs.pdf"
 ],
 "10_Recurrences_and_Counting/08/08_Triangles_from_One_Wire.pdf": [
-"651a0b7783f59cd162e63cc791020d934015f657ee02891e1d81189443b815ee",
+"d642910c6d5b77a82098b564a864149d0eef929586fac9be5e4f2993e24793bd",
 "student/10_Recurrences_and_Counting/08/08_Triangles_from_One_Wire.pdf"
 ],
 "10_Recurrences_and_Counting/09/09_Fibonacci_Strings.pdf": [
-"392b3d0d3a058d078e0ebf25de4a6634e5a087a00fc38a8dc48d724c4e13559e",
+"46c61aad8a65e4d9097a009200300d1f1dd63855722c3dd575f8cbe90b3c30ef",
 "student/10_Recurrences_and_Counting/09/09_Fibonacci_Strings.pdf"
 ],
 "10_Recurrences_and_Counting/10/10_Lucky_Tickets.pdf": [
-"4efdfc7a513ab7a14a8f8a02aeb1e75082c98920da5a70a272844f33ff944289",
+"6f30853b953713823f94c7ca28570700a49bf8908e28aead77f239894c0e100c",
 "student/10_Recurrences_and_Counting/10/10_Lucky_Tickets.pdf"
 ],
 "10_Recurrences_and_Counting/11/11_TwoTerm_Recurrence.pdf": [
-"c4308ca7240320b74645c904ff8390a4eed9679b12178bae18a4dca56356d58a",
+"818f4e926e84e20b53053bb1968b07c1d57526d11f1ee6787cd9f3ef1a66a734",
 "student/10_Recurrences_and_Counting/11/11_TwoTerm_Recurrence.pdf"
 ],
 "10_Recurrences_and_Counting/12/12_ShortLived_Rabbits.pdf": [
-"74dffb5506fb95905f458630c9e65f6d9969e88cda381616857d0f87ad2696a6",
+"53118925ea679dc975e7b77ef7574d473668612b7d0b13e245f126809ffd8661",
 "student/10_Recurrences_and_Counting/12/12_ShortLived_Rabbits.pdf"
 ],
 "10_Recurrences_and_Counting/13/13_Sweets_for_Three_Siblings.pdf": [
-"f3c782f7b121986c8534f2badfb5e23d20200b5e4a4e5ed3efa4bee1382d1ad4",
+"d198ef9e95ef3e9a8294d427d09862bce3f186252fcd6cb2721ab35eaf2f236e",
 "student/10_Recurrences_and_Counting/13/13_Sweets_for_Three_Siblings.pdf"
 ],
 "10_Recurrences_and_Counting/14/14_Gift_Exchange.pdf": [
-"92a65f82dfceffda0fce7e43f32c72bb86b6cb05482f7c54f8b00cf54b9c3eae",
+"3a143455af907dac304c83187f67c5805b0ee73a9ac854e14b9b43f17e497a12",
 "student/10_Recurrences_and_Counting/14/14_Gift_Exchange.pdf"
 ],
 "10_Recurrences_and_Counting/15/15_Carpet_of_Thirds.pdf": [
-"4b1c7bb6f47b1561fee91a17691edfeb3c708684d015488425cffc5cd0ad5348",
+"0c2bd71f2a520548f74871de4b2b7935a9c5b9db062c8edd38e0f8ee21f3e9bb",
 "student/10_Recurrences_and_Counting/15/15_Carpet_of_Thirds.pdf"
 ],
 "10_Recurrences_and_Counting/16/16_No_Twin_Neighbours.pdf": [
-"1ec7660bf5c91b9e51c748c125dd9f0c7c36f880ea07737b647847767b75f87d",
+"2fc67e08284728735b3de83e217b646a3c3082e313f65d9096fed20be6d8652b",
 "student/10_Recurrences_and_Counting/16/16_No_Twin_Neighbours.pdf"
 ],
 "10_Recurrences_and_Counting/17/17_Picking_a_Team.pdf": [
-"ddcf01fddb1619f1763bf5d240f009ab3eb2dd11c0565e4a4428ff7ad9452914",
+"2a2b5a93a4f62e008aff3a033f8983b96002b727920a51e92e68eb07d9b29d66",
 "student/10_Recurrences_and_Counting/17/17_Picking_a_Team.pdf"
 ],
 "10_Recurrences_and_Counting/18/18_ThreeColour_Passwords.pdf": [
-"00551fcc7f2ce3dc9e6c72695bc62ad26247b33b6930ab70b4e0df6ab3f3a49e",
+"7d47b03e0260192f804c4df9641c3db80fff0853843b7e40e17d77cccb5ec2de",
 "student/10_Recurrences_and_Counting/18/18_ThreeColour_Passwords.pdf"
 ],
 "10_Recurrences_and_Counting/19/19_Queens_on_a_Board_with_Holes.pdf": [
-"1595efa7b69a3f5dd32e0c953d996860a261421b990b98def7d298e9234af6a0",
+"c4922b33afe69db42c312278db66f9c88f77d0f53894d2712b2a09ad24d2c8eb",
 "student/10_Recurrences_and_Counting/19/19_Queens_on_a_Board_with_Holes.pdf"
 ],
 "10_Recurrences_and_Counting/20/20_Letter_Addition.pdf": [
-"004022b02c39ac199d0894e2940c3ed0b8b7122ea34d419cf1d653bc6829241d",
+"06db33d05ca347a4cca72be2dd215735102e98b67a2f8ee1e589a3f0710bb92a",
 "student/10_Recurrences_and_Counting/20/20_Letter_Addition.pdf"
 ],
 "10_Recurrences_and_Counting/21/21_Tiling_a_3Wide_Corridor.pdf": [
-"87572412dee0929a20058ec79bf7bfeed27f92ac099a8f8566f2277a9e945c56",
+"1731b2fd422eecc7d93bc702910defdc61fa7e052c3ecd665f9d45f0d04843cb",
 "student/10_Recurrences_and_Counting/21/21_Tiling_a_3Wide_Corridor.pdf"
 ],
 "10_Recurrences_and_Counting/22/22_Study_Groups.pdf": [
-"962982644dfd8b1e6cf44ac749e9bcb8a235507dc51621fb7751ffb7df1c8440",
+"0ef1a5730f63b6999c08e6752882bde352887ee6d114634e4771994925ff33f2",
 "student/10_Recurrences_and_Counting/22/22_Study_Groups.pdf"
 ],
 "10_Recurrences_and_Counting/23/23_Handshakes_Around_the_Table.pdf": [
-"848af2a72488a4c52cf3a7f310c55896f91b4cb7e44d7ed57265e880dd6bb500",
+"7e1e928f7e309a57a0ca54c08a38dab9169e60b57182d78d5ca4a04c411c1a4c",
 "student/10_Recurrences_and_Counting/23/23_Handshakes_Around_the_Table.pdf"
 ],
 "10_Recurrences_and_Counting/Makefile": [
@@ -22695,7 +22695,7 @@
 "student/set_files/Makefile_23"
 ],
 "10_Recurrences_and_Counting/Problems_10_Recurrences_and_Counting.pdf": [
-"684a7166a3ca310d5193a4d4bd129349bb07b41d0311fbd8b91a5a5c4db6402a",
+"10346816ad4f2e52a5a05ec20b923ab09ae9c41094a79f4a8b27b812b927e913",
 "student/10_Recurrences_and_Counting/Problems_10_Recurrences_and_Counting.pdf"
 ],
 "10_Recurrences_and_Counting/judge.bat": [
@@ -22703,87 +22703,87 @@
 "student/set_files/judge.bat"
 ],
 "11_Sorting/01/01_Parcel_Weights.pdf": [
-"9b81a3719e58f4b1c161e130350c1b17fa7e266c5035017c28cc7350585434bb",
+"5cba675c1eb5b18698c0796bc5e31873936201db4f46eedbc31eca4faeaa9545",
 "student/11_Sorting/01/01_Parcel_Weights.pdf"
 ],
 "11_Sorting/02/02_Pocket_Money_Snacks.pdf": [
-"5f9e12232b9b2902bad9107a7c5aebaff4e9c7e32ab2533c8b48773e94ec1309",
+"e29d42576bb69481eca83b9c9dbd02a4f6a484119b222f7af0bbe7033c8e2883",
 "student/11_Sorting/02/02_Pocket_Money_Snacks.pdf"
 ],
 "11_Sorting/03/03_Drop_the_Highest_and_Lowest.pdf": [
-"95ad8d558b3f6b28c71027cb976a8d9d9eb841b74267a7fc7346030a2f392267",
+"f0bca1ab72732129239dd3742963712d0708596266dada2a859dd203f61f2846",
 "student/11_Sorting/03/03_Drop_the_Highest_and_Lowest.pdf"
 ],
 "11_Sorting/04/04_Two_Bags_of_Marbles.pdf": [
-"04ebfef619187c57c79c363bb37a5e1542492decc4dd19665cd8f489fd7e2a93",
+"c9e4c5729410e860b9f18621f2015ad992ef5c86bb060cd56719dfebabe8d129",
 "student/11_Sorting/04/04_Two_Bags_of_Marbles.pdf"
 ],
 "11_Sorting/05/05_Bus_Gaps.pdf": [
-"567f5b00e8716fb9f063746578dc75b788e7871eaea7b58c5ff039f5f2c6e0ab",
+"731d1abd1fcc96a626813d6297e92795fc62ec49a7de23bfcc6cb76020955f2f",
 "student/11_Sorting/05/05_Bus_Gaps.pdf"
 ],
 "11_Sorting/06/06_Distance_Between_All_Houses.pdf": [
-"3d1e2d4cd8cf53d38da4341b99eff075a7c53de0aeef55dc035dcc3974a8afa4",
+"df86dcbc78e46bd5c0ffc1162b0655ea893745a8210fc061e8c1ab623230a0c3",
 "student/11_Sorting/06/06_Distance_Between_All_Houses.pdf"
 ],
 "11_Sorting/07/07_Class_Photo_Line.pdf": [
-"4a8aeedd79952b3ae99bce15596370dfc4ee585c2776370d7a7a48d81da1abcd",
+"b4e2f74d12b9d6a4ed4a24d5df0e4cb75f11016a261868ac6c04e09efaefbbad",
 "student/11_Sorting/07/07_Class_Photo_Line.pdf"
 ],
 "11_Sorting/08/08_Digit_Sum_Order.pdf": [
-"ee33ecf1e4300735d470f65e8296d70c5532c068745b478a925b087eba898090",
+"e3848d7e4b645884ef0f8941714c44d2aa906c6b6cfcb5389b54b67279df274e",
 "student/11_Sorting/08/08_Digit_Sum_Order.pdf"
 ],
 "11_Sorting/09/09_Kth_Highest_Score.pdf": [
-"40f2f8789a58d8e58577e81e142af064efdb5d76f7f3f7730b47e681aaa4f71a",
+"a8f49ab2a4ae04907836a93def1f15d826afd718840a3462a0691bef6ebbb6fa",
 "student/11_Sorting/09/09_Kth_Highest_Score.pdf"
 ],
 "11_Sorting/10/10_Score_Levels.pdf": [
-"fe5c0e573d1c9560c4b9a580b6562e7f18fb78a575021dfa8e6966f1a247efe0",
+"86d34f1b5492e00576da52eb40e8c9824c841a64139f6d6007a176a8ddbf1725",
 "student/11_Sorting/10/10_Score_Levels.pdf"
 ],
 "11_Sorting/11/11_Closest_Prices.pdf": [
-"2e56f837bd38a6c59af40a756c39468b287e2d67f828ff0d3437551e2f04e975",
+"3a01b59fdeaacedb0c011ea94b42e646c62b4f2b0711c2a2fe497326fd56876c",
 "student/11_Sorting/11/11_Closest_Prices.pdf"
 ],
 "11_Sorting/12/12_Hotel_Peak.pdf": [
-"87909f46f651f3fafba581ccf4bd10eddb34a98541e8a0cafca29175d8392f61",
+"c3d733a224192be8dbf069df6a3a037dbdb521c7ca39824245b3536a3ee855ba",
 "student/11_Sorting/12/12_Hotel_Peak.pdf"
 ],
 "11_Sorting/13/13_HIndex.pdf": [
-"23d027bdb60dc6d69dc040af6a38231da9dfe395ba8bfc4dd2a4f322870cec92",
+"a226967fb4bc2d1b620a3ffaee4633833ef111477fe0aaa06eee426c34c783d2",
 "student/11_Sorting/13/13_HIndex.pdf"
 ],
 "11_Sorting/14/14_Dance_Partners.pdf": [
-"ba19709d80d714bec068d415b56afcebdc64407f95639c5d1b48e30cf60f2144",
+"adb46d07d030a27cc48cdd70640c0343571dff5e5eb9d2dc74f75dd224dcad9f",
 "student/11_Sorting/14/14_Dance_Partners.pdf"
 ],
 "11_Sorting/15/15_Longest_Run_of_Seat_Numbers.pdf": [
-"7cd39675e2745cb0440102bafdf2ee58dcad54a66aca2dc7345df77f50c7d5c0",
+"0dc6426f033375b42d2aa2312de47939aa4389fca08c33292a8c3d9f06b85f58",
 "student/11_Sorting/15/15_Longest_Run_of_Seat_Numbers.pdf"
 ],
 "11_Sorting/16/16_Laundry_Queue.pdf": [
-"e8e97b530989ecf0a1351002481626ff600f0801fb29457e83322625a4a2f76d",
+"936abb06a5658f38f7b1f32b72c8a38162371f3c4d77ba5c0c6c5a3c665ea9b0",
 "student/11_Sorting/16/16_Laundry_Queue.pdf"
 ],
 "11_Sorting/17/17_Spreadsheet_Sort.pdf": [
-"7adcde658d5714b83e398bd6b53716416354c183cfb960b503f9f7ad73d8f388",
+"07e44abc521b2139cba83d6d4d15b26a6a885d92007d02d2dc073f3735739860",
 "student/11_Sorting/17/17_Spreadsheet_Sort.pdf"
 ],
 "11_Sorting/18/18_Road_Repairs.pdf": [
-"ed486b8a6f54775a4ae15313902e5af0b78925acd59d97eb101687c534d1948b",
+"912fa5841b7b63ff74c466cb68d8a273fed6acaa15ece84d246733505455225b",
 "student/11_Sorting/18/18_Road_Repairs.pdf"
 ],
 "11_Sorting/19/19_Ferry_Boats.pdf": [
-"44b4136d3625dd63d42c37341cf22ebeb4bdba1d5ef5b4d37a0f07fc20028fce",
+"f208daddd2b46abfeaf7f730df7309f0b77fda2df968eccbd7ab71bae7eba8d1",
 "student/11_Sorting/19/19_Ferry_Boats.pdf"
 ],
 "11_Sorting/20/20_Fewest_Swaps.pdf": [
-"d36ce43da848842aa5dfeaa1623cd311450586949521205edd173c8d47d3c473",
+"d9a704226da7e47c09b68fed793121b0d8d93e00454d0e1132e6c26553391234",
 "student/11_Sorting/20/20_Fewest_Swaps.pdf"
 ],
 "11_Sorting/21/21_University_Admission.pdf": [
-"4b28bbf2f0f12f6d4c1dc4d084e932e19c3aafc74910d530e0c9a61371447b10",
+"3c4a683ae128a4f127addd4bf786602ffa8db59eca70e218fe5a3b086ac3f759",
 "student/11_Sorting/21/21_University_Admission.pdf"
 ],
 "11_Sorting/Makefile": [
@@ -22791,7 +22791,7 @@
 "student/set_files/Makefile_21"
 ],
 "11_Sorting/Problems_11_Sorting.pdf": [
-"05acf3ec0136a30e4330527a004025525668844baea74c44f008e02c08586cd0",
+"281b079c01e216fab2e2d68d399a326d44c49b19cc8526b3ee7957d30b02458b",
 "student/11_Sorting/Problems_11_Sorting.pdf"
 ],
 "11_Sorting/judge.bat": [
@@ -22799,51 +22799,51 @@
 "student/set_files/judge.bat"
 ],
 "12_Managing_Data_with_Arrays/01/01_Box_Pile_Height.pdf": [
-"59054e488ee54c48ed84934d5d0e1838852024262a971e82e6f16c9e7a9739b6",
+"109cdde047eeb3088983d2ac6ef77c035c2e9be7a3fc2da546924e3d02059f6d",
 "student/12_Managing_Data_with_Arrays/01/01_Box_Pile_Height.pdf"
 ],
 "12_Managing_Data_with_Arrays/02/02_Plate_Stack.pdf": [
-"c36fe39c732abb3ae8522fef3afabf6efd87a87ae14f80553b57fddd228fa02f",
+"159c144d2bb831ef8bf30c09dfda4ca1052530d77f8af9d51696c6ac2b2e8ed9",
 "student/12_Managing_Data_with_Arrays/02/02_Plate_Stack.pdf"
 ],
 "12_Managing_Data_with_Arrays/03/03_Backspace_Typing.pdf": [
-"fb220176b8702b6af4b72cfa97132c4627d67bb8ebc8b6b0afaa021a7d6c1a9a",
+"60980d13bf59a6d10fd2a23a0313ff9bedc903021163c1e3fd8e67b7c623aca7",
 "student/12_Managing_Data_with_Arrays/03/03_Backspace_Typing.pdf"
 ],
 "12_Managing_Data_with_Arrays/04/04_First_Lonely_Number.pdf": [
-"9cc73afcf4fd447d0ed0dd931711cbb578ac0c18d8d3ada5b3f0506598d9a2d8",
+"ccd4345ee66b92584182657d5eb1f5fd0aa7518ce2a5797cf8b36bde9ace32e9",
 "student/12_Managing_Data_with_Arrays/04/04_First_Lonely_Number.pdf"
 ],
 "12_Managing_Data_with_Arrays/05/05_Phone_Book.pdf": [
-"ca81bc88fb7509ab98c269db6fa7d930fa47aa7f275e80d2871ec0970def8908",
+"385dda707dccd3a4bd411110585d4c66f75adb90e2cd78ca221b314b1fc63997",
 "student/12_Managing_Data_with_Arrays/05/05_Phone_Book.pdf"
 ],
 "12_Managing_Data_with_Arrays/06/06_WordforWord_Translation.pdf": [
-"55a609af9df794f9bd93eec9f2e3cdc300e0b4c43832b7d4b812f62034f81d29",
+"92379ee45b71ec629c1a2e791c0199a0feee6af73a1941a60073f63596f7f94f",
 "student/12_Managing_Data_with_Arrays/06/06_WordforWord_Translation.pdf"
 ],
 "12_Managing_Data_with_Arrays/07/07_School_Lunch_Line.pdf": [
-"668ac4b053c83411dca931b49cd3d784094a1521a92a0c16eaa0fe881139718a",
+"f78c03cfe978787abeba25e468bd53a6c5b94061d765d36493ac9bce3537ae30",
 "student/12_Managing_Data_with_Arrays/07/07_School_Lunch_Line.pdf"
 ],
 "12_Managing_Data_with_Arrays/08/08_Robot_Footprints.pdf": [
-"41e294b6047862266dc3fdaeba099465dfbadca514f4ea4a339d739bae172acd",
+"6e699a22e701304468e7b00b8c1d471bf93167729f97c3684e71ba98a1bbf588",
 "student/12_Managing_Data_with_Arrays/08/08_Robot_Footprints.pdf"
 ],
 "12_Managing_Data_with_Arrays/09/09_Secret_Code_Pattern.pdf": [
-"df219724a639507ab135fd219c282c9f64b8432ccec1e179f5863be4390dd6c5",
+"034c36746ce07e928bcbbcb750f28d286975e3ec52806e2b0df2422a67fd59f7",
 "student/12_Managing_Data_with_Arrays/09/09_Secret_Code_Pattern.pdf"
 ],
 "12_Managing_Data_with_Arrays/10/10_Folder_Path.pdf": [
-"d8868d423d64385aba05b34dd39ba3502cc13ffd85fb9b97e53f0d83c230de9e",
+"5c29b5e89889b24b262b92140d1b152f87f0a4fc1305386abbc757d78ec04366",
 "student/12_Managing_Data_with_Arrays/10/10_Folder_Path.pdf"
 ],
 "12_Managing_Data_with_Arrays/11/11_Anagram_Groups.pdf": [
-"83649debfcf55a1b53bc86b0614a0c7f02bc19767a8288d3c91afc22b8821c7b",
+"525ffefb1f8c4f873fe84a8bcfb2d701d5dcb36815fe8f28b905f56a295e92f2",
 "student/12_Managing_Data_with_Arrays/11/11_Anagram_Groups.pdf"
 ],
 "12_Managing_Data_with_Arrays/12/12_Rotating_Line.pdf": [
-"40e48c3005cfab8b28984c323d67221601b57ff3fac429c8a3adcee27f4361d6",
+"3d31657e8b9fe27b02007ebe826079a27d6e0ca95aa2ab9bf38eac019012e3fa",
 "student/12_Managing_Data_with_Arrays/12/12_Rotating_Line.pdf"
 ],
 "12_Managing_Data_with_Arrays/Makefile": [
@@ -22851,7 +22851,7 @@
 "student/set_files/Makefile_12"
 ],
 "12_Managing_Data_with_Arrays/Problems_12_Managing_Data_with_Arrays.pdf": [
-"c14458af383692e382428817e45375ba9379224d8174ad4926e127a8fddd67a7",
+"e68bbef18ba9558ade3c3b3d753b1ac3c2157ac77dcebbdccfbfc038e8b573b5",
 "student/12_Managing_Data_with_Arrays/Problems_12_Managing_Data_with_Arrays.pdf"
 ],
 "12_Managing_Data_with_Arrays/judge.bat": [
@@ -25187,7 +25187,7 @@
 "": "core/",
 "problems/": "problems/"
 },
-"version": "4.3.0"
+"version": "4.4.0"
 },
 "managed": {
 ".vscode/settings.json": [

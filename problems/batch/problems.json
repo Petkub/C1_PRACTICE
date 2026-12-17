@@ -7,7 +7,7 @@
   "samples": 5
  },
  "102": {
-  "title": "เรียงสามจำนวน",
+  "title": "กำไรสามซุ้ม",
   "en": "Sort Three Numbers",
   "tier": 1,
   "dir": "01_Conditions_and_Arithmetic/2",
@@ -35,7 +35,7 @@
   "samples": 5
  },
  "106": {
-  "title": "นาฬิกาต่างดาว",
+  "title": "ข้ามดาวแต่ผิดเวลาทุกนัด",
   "en": "Alien Clock",
   "tier": 1,
   "dir": "01_Conditions_and_Arithmetic/6",
@@ -49,7 +49,7 @@
   "samples": 5
  },
  "108": {
-  "title": "ไฟกะพริบ",
+  "title": "ไฟกะพริบนิรันดร์",
   "en": "Blinking Light",
   "tier": 1,
   "dir": "01_Conditions_and_Arithmetic/8",
@@ -70,7 +70,7 @@
   "samples": 5
  },
  "111": {
-  "title": "เลขที่นั่งสลับทิศ",
+  "title": "เลขที่นั่งงูเลื้อย",
   "en": "Zigzag Seat Numbers",
   "tier": 1,
   "dir": "01_Conditions_and_Arithmetic/11",
@@ -595,7 +595,7 @@
   "samples": 6
  },
  "415": {
-  "title": "หลักที่ K ของสายเลขฐาน",
+  "title": "นับเลขต่อกันรอบวง",
   "en": "K-th Symbol of the Counting String",
   "tier": 1,
   "dir": "04_Digits_and_Number_Bases/15",
@@ -616,7 +616,7 @@
   "samples": 5
  },
  "418": {
-  "title": "หมุนเลขฐานสอง",
+  "title": "ป้ายไฟวิ่งที่เหลือแถวเดียว",
   "en": "Rotating the Bits",
   "tier": 2,
   "dir": "04_Digits_and_Number_Bases/18",
@@ -651,7 +651,7 @@
   "samples": 6
  },
  "423": {
-  "title": "เลขฐาน Fibonacci",
+  "title": "เลขลับของจอมโจร",
   "en": "Fibonacci Base",
   "tier": 2,
   "dir": "04_Digits_and_Number_Bases/23",
@@ -714,7 +714,7 @@
   "samples": 5
  },
  "507": {
-  "title": "หมุน array",
+  "title": "ราวแขวนผ้าหมุนได้",
   "en": "Rotating an Array",
   "tier": 1,
   "dir": "05_One_Dimensional_Arrays/7",
@@ -777,7 +777,7 @@
   "samples": 5
  },
  "516": {
-  "title": "เรียงตามความถี่",
+  "title": "ชั้นขนมของป้าแจ่ม",
   "en": "Sort by Frequency",
   "tier": 1,
   "dir": "05_One_Dimensional_Arrays/16",
@@ -1127,7 +1127,7 @@
   "samples": 5
  },
  "716": {
-  "title": "เรียงจำนวนยักษ์",
+  "title": "จำนวนยักษ์",
   "en": "Sorting Huge Integers",
   "tier": 2,
   "dir": "07_Strings/16",
@@ -1589,7 +1589,7 @@
   "samples": 6
  },
  "1009": {
-  "title": "string ต่อกันแบบ Fibonacci",
+  "title": "นกแก้วร้านตัดผม",
   "en": "Fibonacci Strings",
   "tier": 1,
   "dir": "10_Recurrences_and_Counting/9",
@@ -1694,7 +1694,7 @@
   "samples": 6
  },
  "1101": {
-  "title": "เรียงพัสดุตามน้ำหนัก",
+  "title": "พัสดุสามชิ้นที่เบาที่สุด",
   "en": "Parcel Weights",
   "tier": 1,
   "dir": "11_Sorting/1",
@@ -1799,14 +1799,14 @@
   "samples": 6
  },
  "1116": {
-  "title": "คิวเครื่องซักผ้า",
+  "title": "ร้านซักผ้าเครื่องเดียว",
   "en": "Laundry Queue",
   "tier": 2,
   "dir": "11_Sorting/16",
   "samples": 5
  },
  "1117": {
-  "title": "เรียงตารางคำนวณ",
+  "title": "จัดแถวตารางคำนวณ",
   "en": "Spreadsheet Sort",
   "tier": 2,
   "dir": "11_Sorting/17",
@@ -1827,7 +1827,7 @@
   "samples": 6
  },
  "1120": {
-  "title": "สลับบัตรให้เรียง",
+  "title": "สลับบัตรน้อยครั้งที่สุด",
   "en": "Fewest Swaps",
   "tier": 3,
   "dir": "11_Sorting/20",
