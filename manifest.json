@@ -61,7 +61,7 @@
 },
 "create_only": {},
 "files": {
-"CHANGELOG.txt": "b479752009f13c8355ab2b4230c55dc868be7ad3767b654a2988ddc8f1fb54da",
+"CHANGELOG.txt": "eaa0e19953ca65d45299d9819880f0c1136e207def3eda836bdb6297a3a2e39b",
 "README.txt": "2abfde4e2f61ce9349e766ab4ba930622bc6f1fc513ad5c756e9764335573521",
 "config.json": "ab65287d2a9fe234cb3c1e8055186604d02a5760a219e54c52de2bd250c48c40",
 "include/bits/stdc++.h": "1545f1f4b55b3acb866effca73203f3a9131773f147331cbf4e983ebf36d6cc9",
@@ -10243,7 +10243,7 @@
 "problems/batch/12_Managing_Data_with_Arrays/9/manifest.json": "2d8ececcad708e462c2bbe6133da7a4cc31c20d768cecd791036dfe83ff1451d",
 "problems/batch/problems.json": "f63d97ea32d7f5aa98d2458e57843ae9e5c22efd7bed80672655966f1d00e937",
 "problems/batch/sets.json": "ea18f89fe76818da2ffb5088e3990ecba1accd30aa4ae7e29167e7220a93e985",
-"report.py": "31a0b6ab4c4400ffaa944ef373eb1f1bce776a86dbe9c71b254854f7521f0c93",
+"report.py": "dc1c83fe95ce4ea7cbd2210abd0f0968c593e234effabac824fe367941c00030",
 "updater.py": "27a786f81a8309e609a3109152d1fb6f4e5c0854e74e6cc7a8f5c9a691ebd925"
 },
 "managed": {
@@ -11420,7 +11420,7 @@
 ]
 },
 "files": {
-"CHANGELOG.txt": "b479752009f13c8355ab2b4230c55dc868be7ad3767b654a2988ddc8f1fb54da",
+"CHANGELOG.txt": "eaa0e19953ca65d45299d9819880f0c1136e207def3eda836bdb6297a3a2e39b",
 "README.txt": "2abfde4e2f61ce9349e766ab4ba930622bc6f1fc513ad5c756e9764335573521",
 "config.json": "ab65287d2a9fe234cb3c1e8055186604d02a5760a219e54c52de2bd250c48c40",
 "include/bits/stdc++.h": "1545f1f4b55b3acb866effca73203f3a9131773f147331cbf4e983ebf36d6cc9",
@@ -21602,7 +21602,7 @@
 "problems/batch/12_Managing_Data_with_Arrays/9/manifest.json": "2d8ececcad708e462c2bbe6133da7a4cc31c20d768cecd791036dfe83ff1451d",
 "problems/batch/problems.json": "f63d97ea32d7f5aa98d2458e57843ae9e5c22efd7bed80672655966f1d00e937",
 "problems/batch/sets.json": "ea18f89fe76818da2ffb5088e3990ecba1accd30aa4ae7e29167e7220a93e985",
-"report.py": "31a0b6ab4c4400ffaa944ef373eb1f1bce776a86dbe9c71b254854f7521f0c93",
+"report.py": "dc1c83fe95ce4ea7cbd2210abd0f0968c593e234effabac824fe367941c00030",
 "updater.py": "27a786f81a8309e609a3109152d1fb6f4e5c0854e74e6cc7a8f5c9a691ebd925"
 },
 "managed": {
