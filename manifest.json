@@ -5,7 +5,7 @@
 "include/bits/stdc++.h": "1545f1f4b55b3acb866effca73203f3a9131773f147331cbf4e983ebf36d6cc9",
 "judge.cmd": "84038f11038804a85edc6df3e3c64f10a72891fad6b98ac7a7ae08e358ed7f44",
 "judge.py": "0d80e577f9fb8d0e35e71ba2bd7b1b0f50227918c775737d66520081812a12b2",
-"updater.py": "5f49a0d29f328856d5b4a8a0de809b629cb0a9860d6420515e7a014d9a0a877d"
+"updater.py": "27a786f81a8309e609a3109152d1fb6f4e5c0854e74e6cc7a8f5c9a691ebd925"
 },
 "full": {
 "bootstrap": true,
@@ -10244,7 +10244,7 @@
 "problems/batch/problems.json": "ea5a0be2636d60d97422063ac9ef45c25a1d02f369d53de30fe576497359873b",
 "problems/batch/sets.json": "ea18f89fe76818da2ffb5088e3990ecba1accd30aa4ae7e29167e7220a93e985",
 "report.py": "31a0b6ab4c4400ffaa944ef373eb1f1bce776a86dbe9c71b254854f7521f0c93",
-"updater.py": "5f49a0d29f328856d5b4a8a0de809b629cb0a9860d6420515e7a014d9a0a877d"
+"updater.py": "27a786f81a8309e609a3109152d1fb6f4e5c0854e74e6cc7a8f5c9a691ebd925"
 },
 "managed": {
 ".vscode/settings.json": [
@@ -21603,7 +21603,7 @@
 "problems/batch/problems.json": "ea5a0be2636d60d97422063ac9ef45c25a1d02f369d53de30fe576497359873b",
 "problems/batch/sets.json": "ea18f89fe76818da2ffb5088e3990ecba1accd30aa4ae7e29167e7220a93e985",
 "report.py": "31a0b6ab4c4400ffaa944ef373eb1f1bce776a86dbe9c71b254854f7521f0c93",
-"updater.py": "5f49a0d29f328856d5b4a8a0de809b629cb0a9860d6420515e7a014d9a0a877d"
+"updater.py": "27a786f81a8309e609a3109152d1fb6f4e5c0854e74e6cc7a8f5c9a691ebd925"
 },
 "managed": {
 ".vscode/settings.json": [
