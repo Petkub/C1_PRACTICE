@@ -204,7 +204,9 @@ Propose the design and wait for approval before writing it.
   old judge installs its view (new judge.py + updater.py, `"bootstrap": true`), restarts, and the new judge's
   `finish_bootstrap()` installs `full_v4` at once; then `follow_moves()` moves the written `Topic_K/N.cpp` files
   (`tools/moves/`) and `tidy_old_folders()` removes an old folder only when nothing of the student's is left (shipped
-  files, by `retired` hashes, go to `Judge/.backup/_package/`), else writes `README_MOVED.txt`. Regression
+  files, by `retired` hashes, go to `Judge/.backup/_package/`), else writes `README_MOVED.txt`. Only an empty file or
+  the exact template (its `#include <bits/stdc++.h>` / `using namespace std;` lines + the untouched main()) is a
+  starter (`is_starter`, strict since 4.2.1: a comment or function above main() is the student's code). Regression
   "From the Topic_K layout" updates real 3.3, 2.2 and 1.0 packages built from git (CI checks out the full history),
   with written files in kept, re-numbered, other-topic (13 -> 12, 4.1) and removed (-> old/) problems.
 - Only an installed package updates (`Judge/judge.py` and `Judge/manifest.json` exist); `core/` in the repo never.
