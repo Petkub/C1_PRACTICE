@@ -61,9 +61,9 @@
 },
 "create_only": {},
 "files": {
-"CHANGELOG.txt": "d650d8c17b64810f73ac14d1fc388f167f336b68c8e524b1965561bf4075c1de",
+"CHANGELOG.txt": "fd987aad3e07efdc45f3fc05c2fc166a839c3865663f22b6bacd3188ae71be5c",
 "README.txt": "2abfde4e2f61ce9349e766ab4ba930622bc6f1fc513ad5c756e9764335573521",
-"config.json": "97ec83b77a7a7eb13572508146f0ea20710eb8d5a5c46e2e7bde689a4d8374c5",
+"config.json": "ab65287d2a9fe234cb3c1e8055186604d02a5760a219e54c52de2bd250c48c40",
 "include/bits/stdc++.h": "1545f1f4b55b3acb866effca73203f3a9131773f147331cbf4e983ebf36d6cc9",
 "judge.cmd": "84038f11038804a85edc6df3e3c64f10a72891fad6b98ac7a7ae08e358ed7f44",
 "judge.py": "0d80e577f9fb8d0e35e71ba2bd7b1b0f50227918c775737d66520081812a12b2",
@@ -10264,7 +10264,7 @@
 "": "core/",
 "problems/": "problems/"
 },
-"version": "4.2.0"
+"version": "4.3.0"
 },
 "full_v4": {
 "bundles": {
@@ -11420,9 +11420,9 @@
 ]
 },
 "files": {
-"CHANGELOG.txt": "d650d8c17b64810f73ac14d1fc388f167f336b68c8e524b1965561bf4075c1de",
+"CHANGELOG.txt": "fd987aad3e07efdc45f3fc05c2fc166a839c3865663f22b6bacd3188ae71be5c",
 "README.txt": "2abfde4e2f61ce9349e766ab4ba930622bc6f1fc513ad5c756e9764335573521",
-"config.json": "97ec83b77a7a7eb13572508146f0ea20710eb8d5a5c46e2e7bde689a4d8374c5",
+"config.json": "ab65287d2a9fe234cb3c1e8055186604d02a5760a219e54c52de2bd250c48c40",
 "include/bits/stdc++.h": "1545f1f4b55b3acb866effca73203f3a9131773f147331cbf4e983ebf36d6cc9",
 "judge.cmd": "84038f11038804a85edc6df3e3c64f10a72891fad6b98ac7a7ae08e358ed7f44",
 "judge.py": "0d80e577f9fb8d0e35e71ba2bd7b1b0f50227918c775737d66520081812a12b2",
@@ -25187,7 +25187,7 @@
 "": "core/",
 "problems/": "problems/"
 },
-"version": "4.2.0"
+"version": "4.3.0"
 },
 "managed": {
 ".vscode/settings.json": [
