@@ -1,5 +1,8 @@
 POSN Practice Judge - changes
 
+4.2.1  Safer update from the old Topic_K folders (before 4.0): a file with your own functions or comments above an
+       untouched main() is your code, so it moves with its problem and is never removed with the old folder (only
+       an empty file or the untouched template is left out).
 4.2  Topics 7-12 fit Camp 1 too: smaller limits so plain loops and arrays in int solve every problem, no hints in
      the statements, the modulo dropped where it was only there for huge answers. Problem numbers and folders do
      not change; your files stay where they are. If you solved a changed problem before, judge it again: some

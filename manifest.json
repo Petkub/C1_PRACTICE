@@ -5,7 +5,7 @@
 "include/bits/stdc++.h": "1545f1f4b55b3acb866effca73203f3a9131773f147331cbf4e983ebf36d6cc9",
 "judge.cmd": "84038f11038804a85edc6df3e3c64f10a72891fad6b98ac7a7ae08e358ed7f44",
 "judge.py": "ae50c640df2e6bf708a6460504d56ff1a6b08549cf9a11149bf9f4da334ed2a4",
-"updater.py": "cfabc297c2c9b912441ed32b0ea3bdf0bff5751afb84253c9ec08d5e41eff476"
+"updater.py": "17896847cda7919152d0ab44d68127da173b8e9f1663f3c4bc1d5945d22bc2cf"
 },
 "full": {
 "bootstrap": true,
@@ -61,7 +61,7 @@
 },
 "create_only": {},
 "files": {
-"CHANGELOG.txt": "f49076ddbce3b9a8fb63a82cac3be19f70ba3e5178a18b720454a3f398353ff6",
+"CHANGELOG.txt": "d650d8c17b64810f73ac14d1fc388f167f336b68c8e524b1965561bf4075c1de",
 "README.txt": "5eb5b2a2fdd1fa06af3fe41efacd64130723d1e3527fc6edf04c7596571f6e44",
 "include/bits/stdc++.h": "1545f1f4b55b3acb866effca73203f3a9131773f147331cbf4e983ebf36d6cc9",
 "judge.cmd": "84038f11038804a85edc6df3e3c64f10a72891fad6b98ac7a7ae08e358ed7f44",
@@ -10242,7 +10242,7 @@
 "problems/batch/12_Managing_Data_with_Arrays/9/manifest.json": "2d8ececcad708e462c2bbe6133da7a4cc31c20d768cecd791036dfe83ff1451d",
 "problems/batch/problems.json": "ea5a0be2636d60d97422063ac9ef45c25a1d02f369d53de30fe576497359873b",
 "problems/batch/sets.json": "ea18f89fe76818da2ffb5088e3990ecba1accd30aa4ae7e29167e7220a93e985",
-"updater.py": "cfabc297c2c9b912441ed32b0ea3bdf0bff5751afb84253c9ec08d5e41eff476"
+"updater.py": "17896847cda7919152d0ab44d68127da173b8e9f1663f3c4bc1d5945d22bc2cf"
 },
 "managed": {
 ".vscode/settings.json": [
@@ -10262,7 +10262,7 @@
 "": "core/",
 "problems/": "problems/"
 },
-"version": "4.2.0"
+"version": "4.2.1"
 },
 "full_v4": {
 "bundles": {
@@ -11418,7 +11418,7 @@
 ]
 },
 "files": {
-"CHANGELOG.txt": "f49076ddbce3b9a8fb63a82cac3be19f70ba3e5178a18b720454a3f398353ff6",
+"CHANGELOG.txt": "d650d8c17b64810f73ac14d1fc388f167f336b68c8e524b1965561bf4075c1de",
 "README.txt": "5eb5b2a2fdd1fa06af3fe41efacd64130723d1e3527fc6edf04c7596571f6e44",
 "include/bits/stdc++.h": "1545f1f4b55b3acb866effca73203f3a9131773f147331cbf4e983ebf36d6cc9",
 "judge.cmd": "84038f11038804a85edc6df3e3c64f10a72891fad6b98ac7a7ae08e358ed7f44",
@@ -21599,7 +21599,7 @@
 "problems/batch/12_Managing_Data_with_Arrays/9/manifest.json": "2d8ececcad708e462c2bbe6133da7a4cc31c20d768cecd791036dfe83ff1451d",
 "problems/batch/problems.json": "ea5a0be2636d60d97422063ac9ef45c25a1d02f369d53de30fe576497359873b",
 "problems/batch/sets.json": "ea18f89fe76818da2ffb5088e3990ecba1accd30aa4ae7e29167e7220a93e985",
-"updater.py": "cfabc297c2c9b912441ed32b0ea3bdf0bff5751afb84253c9ec08d5e41eff476"
+"updater.py": "17896847cda7919152d0ab44d68127da173b8e9f1663f3c4bc1d5945d22bc2cf"
 },
 "managed": {
 ".vscode/settings.json": [
@@ -25183,7 +25183,7 @@
 "": "core/",
 "problems/": "problems/"
 },
-"version": "4.2.0"
+"version": "4.2.1"
 },
 "managed": {
 ".vscode/settings.json": [
